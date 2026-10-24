@@ -1496,6 +1496,28 @@ button, input, select, textarea {
   transform: translateY(-2px);
 }
 
+.btn-enquire-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(37, 63, 53, 0.2);
+  color: var(--color-primary);
+  padding: 14px 24px;
+  border-radius: 9999px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  text-decoration: none;
+}
+
+.btn-enquire-email:hover {
+  border-color: #2b7de9;
+  color: #2b7de9;
+  background: #fff;
+  transform: translateY(-2px);
+}
+
 @keyframes spin-anim {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }

@@ -25,6 +25,7 @@ const DEFAULT_DATA = {
     }
   },
   contact: {
+    email: "decorspot1@gmail.com",
     waNumber: "+91 88912 36399",
     waCleanNumber: "918891236399",
     waDefaultMsg: "Hello decorspot, I'd love to know more about a photography session.",
@@ -140,7 +141,8 @@ const DEFAULT_DATA = {
     { src: "family_joy.jpg", alt: "Joyful family maternity portrait with dad lifting daughter", category: "family", size: "col-span-6", caption: "boundless joy — family" },
     { src: "img5.JPG", alt: "Baby smiling in gentle dream in organic knit bonnet", category: "newborn", size: "col-span-6", caption: "gentle dream — bonnet portrait" },
     { src: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80", alt: "Pre-wedding cinematic portrait session", category: "prewedding", size: "col-span-6", caption: "golden hour vows — pre-wedding" },
-    { src: "img6.JPG", alt: "Mother gently cradling new baby in quiet morning light", category: "family", size: "col-span-6", caption: "motherhood quietude" }
+    { src: "img6.JPG", alt: "Mother gently cradling new baby in quiet morning light", category: "family", size: "col-span-6", caption: "motherhood quietude" },
+    { src: "studio_exterior.jpg", alt: "DecorSpot 2.0 Studio storefront at Parolil Building, Randarkara, Muvattupuzha", category: "commercial", size: "col-span-6", caption: "DecorSpot 2.0 Studio — Randarkara, Muvattupuzha" }
   ],
   packages: [
     {
@@ -342,6 +344,7 @@ function loadConfigFromStorage() {
         bookingNote: parsed.studio?.bookingNote || DEFAULT_DATA.studio.bookingNote,
         whatsappNumber: parsed.contact?.waNumber || DEFAULT_DATA.contact.waNumber,
         whatsappCleanNumber: parsed.contact?.waCleanNumber || DEFAULT_DATA.contact.waCleanNumber,
+        email: parsed.contact?.email || DEFAULT_DATA.contact.email,
         defaultWhatsAppMessage: parsed.contact?.waDefaultMsg || DEFAULT_DATA.contact.waDefaultMsg,
         instagramUrl: parsed.contact?.instaUrl || DEFAULT_DATA.contact.instaUrl,
         instagramTag: parsed.contact?.instaHandle || DEFAULT_DATA.contact.instaHandle,
@@ -366,6 +369,7 @@ function loadConfigFromStorage() {
     bookingNote: DEFAULT_DATA.studio.bookingNote,
     whatsappNumber: DEFAULT_DATA.contact.waNumber,
     whatsappCleanNumber: DEFAULT_DATA.contact.waCleanNumber,
+    email: DEFAULT_DATA.contact.email,
     defaultWhatsAppMessage: DEFAULT_DATA.contact.waDefaultMsg,
     instagramUrl: DEFAULT_DATA.contact.instaUrl,
     instagramTag: DEFAULT_DATA.contact.instaHandle,

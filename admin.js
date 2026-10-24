@@ -26,6 +26,7 @@ const DEFAULT_DATA = {
     }
   },
   contact: {
+    email: "decorspot1@gmail.com",
     waNumber: "+91 88912 36399",
     waCleanNumber: "918891236399",
     waDefaultMsg: "Hello decorspot, I'd love to know more about a photography session.",
@@ -382,6 +383,7 @@ function applyDataToForm() {
   document.getElementById('waDefaultMsg').value = currentData.contact.waDefaultMsg || '';
   document.getElementById('instaHandle').value = currentData.contact.instaHandle || '';
   document.getElementById('instaUrl').value = currentData.contact.instaUrl || '';
+  document.getElementById('contactEmail').value = currentData.contact.email || 'decorspot1@gmail.com';
   document.getElementById('locationDisplay').value = currentData.contact.locationDisplay || '';
   document.getElementById('mapsUrl').value = currentData.contact.mapsUrl || '';
   document.getElementById('workingHours').value = currentData.contact.workingHours || '';
@@ -1143,6 +1145,7 @@ function initAdmin() {
       currentData.contact.waDefaultMsg = document.getElementById('waDefaultMsg').value.trim();
       currentData.contact.instaHandle = document.getElementById('instaHandle').value.trim();
       currentData.contact.instaUrl = document.getElementById('instaUrl').value.trim();
+      currentData.contact.email = (document.getElementById('contactEmail') ? document.getElementById('contactEmail').value.trim() : '') || 'decorspot1@gmail.com';
       currentData.contact.locationDisplay = document.getElementById('locationDisplay').value.trim();
       currentData.contact.mapsUrl = document.getElementById('mapsUrl').value.trim();
       currentData.contact.workingHours = document.getElementById('workingHours').value.trim();
