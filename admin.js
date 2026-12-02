@@ -399,6 +399,13 @@ async function saveData(silent = false) {
         showLogin();
         return;
       }
+      if (res.status === 503) {
+        const errData = await res.json().catch(() => ({}));
+        if (errData.needsCloudStorage) {
+          if (!silent) showToast('Saved in this browser. Add KV_REST_API_URL & KV_REST_API_TOKEN on Vercel to sync live to all visitors.', 'info');
+          return;
+        }
+      }
       if (res.ok) {
         if (!silent) showToast('✓ Live server & website updated!', 'success');
         return;
@@ -1769,13 +1776,63 @@ window.requestLiveServerConfirm = requestSecurityConfirmation;
 window.requestSecurityConfirmation = requestSecurityConfirmation;
 
 /**
- * Server-Backed Authentication Handling (No client-side credentials)
+ * Server-Backed Authentication Handling (Vercel Serverless + Node server.js)
+ * Strictly local-only VS Code preview fallback on localhost/127.0.0.1/file: with Web Crypto SHA-256 (zero hardcoded credentials)
  */
+const LOCAL_DEV_AUTH_KEY = 'decorspot_local_dev_auth';
+const LOCAL_DEV_SESSION_KEY = 'decorspot_local_dev_session';
+
 const authState = {
   authenticated: false,
   needsSetup: false,
-  serverAvailable: false
+  needsEnvSetup: false,
+  serverAvailable: false,
+  localPreviewMode: false
 };
+
+function isLocalLoopbackEnv() {
+  if (typeof window === 'undefined') return false;
+  const host = (window.location.hostname || '').toLowerCase();
+  return window.location.protocol === 'file:' || host === 'localhost' || host === '127.0.0.1' || host === '';
+}
+
+async function hashLocalPasswordSha256(password, salt) {
+  const data = new TextEncoder().encode(`${salt}:${password}`);
+  if (window.crypto && window.crypto.subtle) {
+    const buf = await window.crypto.subtle.digest('SHA-256', data);
+    return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+  }
+  // Fallback deterministic mixing only if subtle crypto unavailable on insecure file: context
+  let h1 = 0xdeadbeef ^ data.length;
+  let h2 = 0x41c6ce57 ^ data.length;
+  for (let i = 0; i < data.length; i++) {
+    h1 = Math.imul(h1 ^ data[i], 2654435761);
+    h2 = Math.imul(h2 ^ data[i], 1597334677);
+  }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+  return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(16);
+}
+
+function getLocalDevAuthRecord() {
+  try {
+    const raw = localStorage.getItem(LOCAL_DEV_AUTH_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (parsed && parsed.email && parsed.salt && parsed.hash) return parsed;
+  } catch (e) {}
+  return null;
+}
+
+function randomHexSalt() {
+  const arr = new Uint8Array(16);
+  if (window.crypto && window.crypto.getRandomValues) {
+    window.crypto.getRandomValues(arr);
+  } else {
+    for (let i = 0; i < arr.length; i++) arr[i] = Math.floor(Math.random() * 256);
+  }
+  return Array.from(arr).map(b => b.toString(16).padStart(2, '0')).join('');
+}
 
 function clearLegacyClientCredentials() {
   try {
@@ -1793,11 +1850,27 @@ function updateLoginScreenMode() {
   const pwdInput = document.getElementById('loginPassword');
   const submitBtn = document.getElementById('loginSubmitBtn');
 
-  if (!authState.serverAvailable) {
+  if (authState.needsEnvSetup) {
+    if (titleEl) titleEl.textContent = 'Vercel Admin Setup';
+    if (subtitleEl) subtitleEl.textContent = 'Environment variables required on Vercel';
+    if (bannerEl) {
+      bannerEl.textContent = 'In Vercel Dashboard -> Settings -> Environment Variables, add ADMIN_EMAIL and ADMIN_PASSWORD (plus optional SESSION_SECRET), then redeploy to enable login.';
+      bannerEl.style.display = 'block';
+    }
+    if (confirmWrap) confirmWrap.style.display = 'none';
+    if (confirmInput) confirmInput.required = false;
+    if (submitBtn) {
+      submitBtn.textContent = 'Sign In After Vercel Setup';
+      submitBtn.disabled = false;
+    }
+    return;
+  }
+
+  if (!authState.serverAvailable && !authState.localPreviewMode) {
     if (titleEl) titleEl.textContent = 'Studio Admin Portal';
     if (subtitleEl) subtitleEl.textContent = 'Server authentication required';
     if (bannerEl) {
-      bannerEl.textContent = 'Start the backend server (node server.js) and open this page over http:// to sign in securely.';
+      bannerEl.textContent = 'Authentication API (/api/auth/status) is unavailable on this host. Ensure Vercel /api routes or node server.js are running.';
       bannerEl.style.display = 'block';
     }
     if (confirmWrap) confirmWrap.style.display = 'none';
@@ -1812,10 +1885,16 @@ function updateLoginScreenMode() {
   if (submitBtn) submitBtn.disabled = false;
 
   if (authState.needsSetup) {
-    if (titleEl) titleEl.textContent = 'Create Studio Admin';
-    if (subtitleEl) subtitleEl.textContent = 'First-time setup: configure your admin email & password';
+    if (titleEl) titleEl.textContent = authState.localPreviewMode ? 'VS Code Local Setup' : 'Create Studio Admin';
+    if (subtitleEl) {
+      subtitleEl.textContent = authState.localPreviewMode
+        ? 'Local preview setup: set a local email & password for this browser'
+        : 'First-time setup: configure your admin email & password';
+    }
     if (bannerEl) {
-      bannerEl.textContent = 'No hardcoded password exists in source code. Set your admin email and password once to secure the dashboard.';
+      bannerEl.textContent = authState.localPreviewMode
+        ? 'Running in VS Code / Local Preview mode (no Node backend detected on this port). Your password is stored hashed only in this browser.'
+        : 'No hardcoded password exists in source code. Set your admin email and password once to secure the dashboard.';
       bannerEl.style.display = 'block';
     }
     if (confirmWrap) confirmWrap.style.display = 'block';
@@ -1827,8 +1906,19 @@ function updateLoginScreenMode() {
     if (submitBtn) submitBtn.textContent = 'Create Admin & Sign In';
   } else {
     if (titleEl) titleEl.textContent = 'Studio Admin Portal';
-    if (subtitleEl) subtitleEl.textContent = 'Secure authentication for DecorSpot 2.0 Studio CMS';
-    if (bannerEl) bannerEl.style.display = 'none';
+    if (subtitleEl) {
+      subtitleEl.textContent = authState.localPreviewMode
+        ? 'VS Code Local Preview Mode (localhost)'
+        : 'Secure authentication for DecorSpot 2.0 Studio CMS';
+    }
+    if (bannerEl) {
+      if (authState.localPreviewMode) {
+        bannerEl.textContent = 'VS Code Local Preview mode active. Edits save in browser storage; run "node server.js" on port 3000 to sync data.json on disk.';
+        bannerEl.style.display = 'block';
+      } else {
+        bannerEl.style.display = 'none';
+      }
+    }
     if (confirmWrap) confirmWrap.style.display = 'none';
     if (confirmInput) {
       confirmInput.required = false;
@@ -1844,38 +1934,52 @@ function updateLoginScreenMode() {
 
 async function refreshAuthSession() {
   clearLegacyClientCredentials();
-  if (!window.location.protocol.startsWith('http')) {
-    authState.authenticated = false;
-    authState.needsSetup = false;
-    authState.serverAvailable = false;
-    updateLoginScreenMode();
-    showLogin();
-    return false;
+  if (window.location.protocol.startsWith('http')) {
+    try {
+      const res = await fetch('/api/auth/status?t=' + Date.now(), {
+        cache: 'no-store',
+        credentials: 'same-origin'
+      });
+      if (res.ok) {
+        const data = await res.json();
+        authState.serverAvailable = true;
+        authState.localPreviewMode = false;
+        authState.authenticated = !!data.authenticated;
+        authState.needsSetup = !!data.needsSetup;
+        authState.needsEnvSetup = !!data.needsEnvSetup;
+        updateLoginScreenMode();
+        if (authState.authenticated) {
+          showAdmin();
+        } else {
+          showLogin();
+        }
+        return authState.authenticated;
+      }
+    } catch (e) {}
   }
 
-  try {
-    const res = await fetch('/api/auth/status?t=' + Date.now(), {
-      cache: 'no-store',
-      credentials: 'same-origin'
-    });
-    if (res.ok) {
-      const data = await res.json();
-      authState.serverAvailable = true;
-      authState.authenticated = !!data.authenticated;
-      authState.needsSetup = !!data.needsSetup;
-      updateLoginScreenMode();
-      if (authState.authenticated) {
-        showAdmin();
-      } else {
-        showLogin();
-      }
-      return authState.authenticated;
+  // Strictly local loopback / VS Code preview fallback (NEVER enabled on public internet domains)
+  if (isLocalLoopbackEnv()) {
+    authState.serverAvailable = false;
+    authState.localPreviewMode = true;
+    authState.needsEnvSetup = false;
+    const rec = getLocalDevAuthRecord();
+    authState.needsSetup = !rec;
+    authState.authenticated = !!(rec && sessionStorage.getItem(LOCAL_DEV_SESSION_KEY) === rec.email);
+    updateLoginScreenMode();
+    if (authState.authenticated) {
+      showAdmin();
+    } else {
+      showLogin();
     }
-  } catch (e) {}
+    return authState.authenticated;
+  }
 
   authState.authenticated = false;
   authState.needsSetup = false;
+  authState.needsEnvSetup = false;
   authState.serverAvailable = false;
+  authState.localPreviewMode = false;
   updateLoginScreenMode();
   showLogin();
   return false;
@@ -1896,9 +2000,12 @@ function showLogin() {
 }
 
 window.logout = async function() {
-  try {
-    await fetch('/api/auth/logout', { method: 'POST', credentials: 'same-origin' });
-  } catch (e) {}
+  if (authState.serverAvailable) {
+    try {
+      await fetch('/api/auth/logout', { method: 'POST', credentials: 'same-origin' });
+    } catch (e) {}
+  }
+  try { sessionStorage.removeItem(LOCAL_DEV_SESSION_KEY); } catch (e) {}
   authState.authenticated = false;
   const pwdEl = document.getElementById('loginPassword');
   if (pwdEl) pwdEl.value = '';
@@ -1929,14 +2036,56 @@ async function initAdmin() {
   if (loginForm) {
     loginForm.addEventListener('submit', async (e) => {
       e.preventDefault();
-      if (!authState.serverAvailable) {
-        showToast('Server authentication is unavailable. Start node server.js to sign in.', 'error');
+      if (!authState.serverAvailable && !authState.localPreviewMode) {
+        showToast('Server authentication is unavailable on this host.', 'error');
         return;
       }
 
       const email = document.getElementById('loginEmail').value.trim().toLowerCase();
       const pwd = document.getElementById('loginPassword').value;
       const confirmPwd = document.getElementById('loginConfirmPassword') ? document.getElementById('loginConfirmPassword').value : '';
+
+      if (authState.localPreviewMode && !authState.serverAvailable) {
+        if (authState.needsSetup) {
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            showToast('Please enter a valid admin email address.', 'error');
+            return;
+          }
+          if (pwd.length < 6) {
+            showToast('Password must be at least 6 characters long.', 'error');
+            return;
+          }
+          if (pwd !== confirmPwd) {
+            showToast('Passwords do not match. Please re-enter.', 'error');
+            return;
+          }
+          const salt = randomHexSalt();
+          const hash = await hashLocalPasswordSha256(pwd, salt);
+          localStorage.setItem(LOCAL_DEV_AUTH_KEY, JSON.stringify({ email, salt, hash }));
+          sessionStorage.setItem(LOCAL_DEV_SESSION_KEY, email);
+          authState.authenticated = true;
+          authState.needsSetup = false;
+          document.getElementById('loginPassword').value = '';
+          if (document.getElementById('loginConfirmPassword')) document.getElementById('loginConfirmPassword').value = '';
+          updateLoginScreenMode();
+          showAdmin();
+          showToast('Local preview admin saved & signed in!', 'success');
+          return;
+        } else {
+          const rec = getLocalDevAuthRecord();
+          const attemptHash = rec ? await hashLocalPasswordSha256(pwd, rec.salt) : '';
+          if (rec && email === rec.email && attemptHash === rec.hash) {
+            sessionStorage.setItem(LOCAL_DEV_SESSION_KEY, rec.email);
+            authState.authenticated = true;
+            document.getElementById('loginPassword').value = '';
+            showAdmin();
+            showToast('Signed in (VS Code Local Preview mode)', 'success');
+          } else {
+            showToast('Invalid email or password.', 'error');
+          }
+          return;
+        }
+      }
 
       if (authState.needsSetup) {
         if (pwd.length < 6) {
@@ -1962,6 +2111,7 @@ async function initAdmin() {
           const wasSetup = authState.needsSetup;
           authState.authenticated = true;
           authState.needsSetup = false;
+          authState.needsEnvSetup = false;
           document.getElementById('loginPassword').value = '';
           if (document.getElementById('loginConfirmPassword')) document.getElementById('loginConfirmPassword').value = '';
           updateLoginScreenMode();
@@ -1971,6 +2121,10 @@ async function initAdmin() {
         } else {
           if (data.needsSetup) {
             authState.needsSetup = true;
+            updateLoginScreenMode();
+          }
+          if (data.needsEnvSetup) {
+            authState.needsEnvSetup = true;
             updateLoginScreenMode();
           }
           showToast(data.error || 'Invalid email or password. Please check your credentials.', 'error');
@@ -2672,6 +2826,26 @@ async function initAdmin() {
         ],
         confirmText: 'Update Password',
         onConfirm: async () => {
+          if (authState.localPreviewMode && !authState.serverAvailable) {
+            const rec = getLocalDevAuthRecord();
+            if (!rec) {
+              showToast('No local preview account configured.', 'error');
+              return;
+            }
+            const currHash = await hashLocalPasswordSha256(curr, rec.salt);
+            if (currHash !== rec.hash) {
+              showToast('Current password is incorrect.', 'error');
+              return;
+            }
+            const nextSalt = randomHexSalt();
+            const nextHash = await hashLocalPasswordSha256(p1, nextSalt);
+            localStorage.setItem(LOCAL_DEV_AUTH_KEY, JSON.stringify({ email: rec.email, salt: nextSalt, hash: nextHash }));
+            if (document.getElementById('currentPassword')) document.getElementById('currentPassword').value = '';
+            document.getElementById('newPassword').value = '';
+            document.getElementById('confirmPassword').value = '';
+            showToast('✓ Local preview password updated!', 'success');
+            return;
+          }
           try {
             const res = await fetch('/api/auth/change-password', {
               method: 'POST',
