@@ -44,14 +44,13 @@ Specializing in **all types of photoshoots**:
 A complete web-based Content Management System that allows the studio owner to edit all website details without writing code:
 
 ### How to Access:
-- **Local Node Server (`node server.js`):** Open `http://localhost:3000/admin.html`. On first launch, create your studio admin login through First-Time Setup; credentials are stored locally in `.admin-auth.json` (excluded from Git via `.gitignore`) using salted `scrypt` password hashes and `HttpOnly` session cookies.
-- **VS Code Live Server (`127.0.0.1:5500` / `localhost`):** Works in local preview mode with browser-hashed setup (`SHA-256`) and zero hardcoded passwords.
 - **Vercel Hosting (`/api/auth/*` & `/api/data`):**
   1. In **Vercel Dashboard → Project Settings → Environment Variables**, add:
      - `ADMIN_EMAIL` (your admin login email)
      - `ADMIN_PASSWORD` (or `ADMIN_PASSWORD_HASH` in `salt:hex` format)
      - `SESSION_SECRET` (any long random string)
   2. *(Optional for live CMS edits across devices on Vercel)* Connect **Upstash Redis / Vercel KV** and set `KV_REST_API_URL` and `KV_REST_API_TOKEN`, then redeploy.
+  3. Open `/admin` on your Vercel site and sign in directly with your Email and Password — no separate server needed.
 
 ### Admin Capabilities:
 1. **📬 Customer Inquiries & Leads**:
