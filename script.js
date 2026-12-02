@@ -38,91 +38,91 @@ const DEFAULT_DATA = {
   services: [
     {
       id: "newborn",
-      title: "Newborn & Baby Portraits",
-      category: "Signature Sanctuary",
-      badge: "Hospital-Grade Clean",
-      desc: "Our tranquil, 28°C climate-controlled haven for babies 5 to 21 days old and milestone sitters. Purely baby-led, unhurried, and extraordinarily safe.",
+      title: "Newborn & Baby Shoot",
+      category: "Signature Haven",
+      badge: "Safe & Sanitized",
+      desc: "Gentle, warm, and unhurried photo sessions for newborns and growing babies. We take all the time your baby needs for feeding and cuddles.",
       image: "img1.JPG",
       highlights: [
-        "Cozy 28°C climate-controlled newborn suite",
-        "Hospital-grade sanitized organic wraps & bonnets",
-        "100% baby-led pacing with feeding & cuddling pauses",
-        "Includes delicate parent & sibling cuddle portraits"
+        "Warm, baby-safe and comfortable studio setup",
+        "Clean wraps, cute outfits and props provided",
+        "Baby-led timing with feeding and resting breaks",
+        "Loving parent and sibling photos included"
       ],
       whatsappMsg: "Hello DecorSpot! I'd love to enquire about a Newborn / Baby Photoshoot."
     },
     {
       id: "maternity",
-      title: "Maternity & Motherhood",
-      category: "Motherhood Journey",
-      badge: "Designer Gowns",
-      desc: "Honoring the beauty, strength, and quiet glow of motherhood. Artful fine-art portraits celebrating your baby bump with your partner and family.",
+      title: "Maternity Photoshoot",
+      category: "Motherhood",
+      badge: "Studio & Outdoor",
+      desc: "Celebrate your pregnancy with graceful, natural portraits honoring you and your growing baby bump.",
       image: "maternity_arch.jpg",
       highlights: [
-        "Curated designer maternity gowns & flowing silk wraps",
-        "Artful studio lighting or golden-hour outdoor glow",
-        "Recommended between 28 to 34 weeks of pregnancy",
-        "Partner & older siblings warmly included in sessions"
+        "Soft studio lighting or scenic outdoor sunset shoots",
+        "Best scheduled between 28 to 34 weeks",
+        "Husband and children warmly included",
+        "Easy, guided posing so you feel comfortable"
       ],
       whatsappMsg: "Hello DecorSpot! I'd love to enquire about a Maternity Photoshoot."
     },
     {
       id: "prewedding",
-      title: "Pre-Wedding & Couples",
+      title: "Pre-Wedding & Couple Shoot",
       category: "Love Stories",
-      badge: "Cinematic & Candid",
-      desc: "Cinematic love stories crafted with genuine laughter, quiet intimacy, and romantic Kerala outdoor landscapes or minimalist editorial studio sets.",
+      badge: "Candid & Cinematic",
+      desc: "Romantic, fun, and natural photos capturing your real connection, laughter, and love story before the wedding.",
       image: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80",
       highlights: [
-        "Picturesque outdoor scenic spots or editorial studio backdrops",
-        "Direction that feels spontaneous, natural, and joyful",
-        "Multiple styling & wardrobe changes allowed",
-        "High-definition portrait edits & cinematic short reel"
+        "Scenic outdoor Kerala locations or modern studio sets",
+        "Natural candid direction with no stiff posing",
+        "Multiple outfit changes and style flexibility",
+        "High-resolution edited photos ready to share"
       ],
       whatsappMsg: "Hello DecorSpot! I'd love to enquire about a Pre-Wedding / Couple Photoshoot."
     },
     {
       id: "birthday",
       title: "Pre-Birthday Shoot",
-      category: "Pre-Birthday Magic",
-      badge: "Custom Theme Sets",
-      desc: "Pre-birthday milestone magic, custom theme backdrops, joyful festive setups, and lively milestone portraits for your growing little one.",
+      category: "Birthday Magic",
+      badge: "Custom Themes",
+      desc: "Celebrate your child's 1st, 2nd, or milestone birthday with playful theme setups, fun props, and joyful portraits.",
       image: "prebirthday_toddler.jpg",
       highlights: [
-        "Custom themed floral, balloon & vintage sets",
-        "Playful celebration sets & warm clean styling",
-        "Sibling & family celebratory portraits included",
-        "High-res digital gallery delivered within days"
+        "Creative themes (balloons, teepee, teddy & vintage setups)",
+        "Playful, stress-free session where kids can be themselves",
+        "Family, sibling, and cake-cutting photos included",
+        "Fast delivery of high-resolution digital pictures"
       ],
       whatsappMsg: "Hello DecorSpot! I'd love to enquire about a Pre-Birthday Shoot."
     },
     {
       id: "commercial",
-      title: "Commercial & Brand Imagery",
-      category: "Brand & Fashion",
+      title: "Commercial & Product Shoot",
+      category: "Brand & Business",
       badge: "Studio 4K Rig",
-      desc: "Impactful visual narratives for brands, fashion labels, jewellery, e-commerce, culinary arts, and professional executive profiles.",
+      desc: "Crisp, professional photography for clothing brands, jewellery, e-commerce products, and executive portraits.",
       image: "commercial_beauty.jpg",
       highlights: [
-        "Full studio strobe lighting & calibrated color profiles",
-        "Lookbook, flat-lay & high-fashion model shoots",
-        "High-volume e-commerce catalog turnaround",
+        "Pro strobe lighting with true-to-life color calibration",
+        "Model lookbooks, product flat-lays & catalog shoots",
+        "Fast turnaround tailored for online stores & ads",
         "Full commercial usage rights included"
       ],
       whatsappMsg: "Hello DecorSpot! I'd love to enquire about a Commercial / Brand / Product Shoot."
     },
     {
       id: "family",
-      title: "Family & Generational Portraits",
+      title: "Family Portraits",
       category: "Heirloom Stories",
       badge: "Timeless Keepsake",
-      desc: "Generations together under soft light. Documenting parents, children, and grandparents with honesty, warmth, and enduring grace.",
+      desc: "Meaningful portraits bringing parents, children, and grandparents together in genuine, loving moments.",
       image: "family_joy.jpg",
       highlights: [
-        "Generations gathered in natural, loving connection",
-        "Unhurried family pacing for kids & elders",
-        "Handcrafted fine art album options",
-        "Archival wall frames ready to hang"
+        "Sessions for both small families and large gatherings",
+        "Relaxed, patient pacing for young kids and elders",
+        "Framed wall portraits and fine-art album options",
+        "Lasting memories you will treasure for years"
       ],
       whatsappMsg: "Hello DecorSpot! I'd love to enquire about a Family Portrait session."
     }
@@ -131,7 +131,7 @@ const DEFAULT_DATA = {
     { src: "img1.JPG", alt: "Sleeping newborn wrapped in an oat-colored knit blanket", category: "newborn", size: "col-span-7-row-2", caption: "the quiet hour — newborn" },
     { src: "prebirthday_toddler.jpg", alt: "Little girl sitting on wicker chair with sunglasses in outdoor boho teepee set", category: "birthday", size: "col-span-5", caption: "boho explorer — pre-birthday" },
     { src: "maternity_arch.jpg", alt: "Radiant maternity portrait in olive gown with botanical floral arch", category: "maternity", size: "col-span-5", caption: "botanical bloom — maternity" },
-    { src: "img2.JPG", alt: "Newborn tiny feet resting softly on an ivory linen blanket", category: "details", size: "col-span-5", caption: "soft beginnings — tiny toes" },
+    { src: "img2.JPG", alt: "Newborn tiny feet resting softly on an ivory linen blanket", category: "newborn", size: "col-span-5", caption: "soft beginnings — tiny toes" },
     { src: "prebirthday_teddy.jpg", alt: "Giant plush teddy bear and macrame teepee celebration backdrop", category: "birthday", size: "col-span-6", caption: "teddy & teepee magic — pre-birthday" },
     { src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80", alt: "Romantic pre-wedding couple embracing in Kerala nature", category: "prewedding", size: "col-span-6", caption: "forever began here — pre-wedding" },
     { src: "prebirthday_cake.jpg", alt: "Bespoke milestone celebration cake with teddy bear toppers and cupcakes", category: "birthday", size: "col-span-6", caption: "sweet milestones — pre-birthday" },
@@ -141,146 +141,169 @@ const DEFAULT_DATA = {
     { src: "family_joy.jpg", alt: "Joyful family maternity portrait with dad lifting daughter", category: "family", size: "col-span-6", caption: "boundless joy — family" },
     { src: "img5.JPG", alt: "Baby smiling in gentle dream in organic knit bonnet", category: "newborn", size: "col-span-6", caption: "gentle dream — bonnet portrait" },
     { src: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80", alt: "Pre-wedding cinematic portrait session", category: "prewedding", size: "col-span-6", caption: "golden hour vows — pre-wedding" },
-    { src: "img6.JPG", alt: "Mother gently cradling new baby in quiet morning light", category: "family", size: "col-span-6", caption: "motherhood quietude" },
-    { src: "studio_exterior.jpg", alt: "DecorSpot 2.0 Studio storefront at Parolil Building, Randarkara, Muvattupuzha", category: "commercial", size: "col-span-6", caption: "DecorSpot 2.0 Studio — Randarkara, Muvattupuzha" }
+    { src: "img6.JPG", alt: "Mother gently cradling new baby in quiet morning light", category: "newborn", size: "col-span-6", caption: "motherhood quietude" }
   ],
   packages: [
     {
-      id: "pkg_newborn_mini",
+      id: "pkg_theme_mermaid",
       category: "newborn",
-      label: "Newborn Mini",
-      title: "Little Dreamer",
-      desc: "Ideal for parents seeking clean, classic newborn portraits of baby alone.",
-      highlights: ["1.5 to 2 unhurried hours in 28°C warm suite", "2 bespoke setups & sanitized organic wraps", "12 high-resolution retouched digital files", "Private online viewing gallery"],
-      ctaText: "Enquire on WhatsApp",
-      ctaStyle: "primary",
-      popular: false
-    },
-    {
-      id: "pkg_newborn_sig",
-      category: "newborn",
-      label: "Signature Newborn",
-      title: "Cherished Miracle",
-      desc: "Our complete family experience capturing baby, parents, and siblings together.",
-      highlights: ["2.5 to 3 unhurried hours", "4 bespoke setups + Parent & Sibling portraits", "25 high-resolution fine art retouched files", "Handcrafted premium keepsake photo album", "Priority WhatsApp scheduling"],
-      ctaText: "Enquire on WhatsApp",
+      label: "Newborn Theme",
+      title: "Little Mermaid Newborn",
+      price: "₹4,999",
+      image: "pkg_mermaid.jpg",
+      desc: "A dreamy ocean fairytale atmosphere crafted with soft coastal tones, warm cozy textures, and matching hand-knitted mermaid costumes — creating peaceful keepsakes for your little sea princess.",
+      ctaText: "Book This Theme",
       ctaStyle: "terracotta",
       popular: true
     },
     {
-      id: "pkg_maternity",
-      category: "maternity",
-      label: "Maternity Story",
-      title: "Bloom & Radiance",
-      desc: "Celebrate the maternal glow and the expectant parents' tender anticipation.",
-      highlights: ["2 hours indoor studio or outdoor golden hour", "2 designer gown changes & silk wraps provided", "18 fine-art edited digital portraits", "Partner & older siblings included", "Hair & makeup artist styling guidance"],
-      ctaText: "Enquire on WhatsApp",
+      id: "pkg_theme_embrace",
+      category: "family",
+      label: "Family & Newborn",
+      title: "Parent's Embrace Pose",
+      price: "₹4,499",
+      image: "pkg_embrace.jpg",
+      desc: "An intimate, calm studio atmosphere centered purely around quiet warmth and a parent's gentle embrace — capturing timeless minimalist frames filled with pure love and trust.",
+      ctaText: "Book This Theme",
       ctaStyle: "primary",
       popular: false
     },
     {
-      id: "pkg_prewedding",
-      category: "prewedding",
-      label: "Pre-Wedding Cinematic",
-      title: "The Eternal Love Story",
-      desc: "A romantic, editorial photo session telling your unique couple journey.",
-      highlights: ["Half-day shoot (Studio + Outdoor Scenic)", "3 wardrobe & styling changes", "35 signature retouched portraits", "Short cinematic 4K video teaser reel", "High-res gallery for wedding display"],
-      ctaText: "Enquire on WhatsApp",
+      id: "pkg_theme_football",
+      category: "newborn",
+      label: "Newborn Theme",
+      title: "Little Champion Football",
+      price: "₹5,499",
+      image: "pkg_football.jpg",
+      desc: "A spirited match-day studio ambience styled with moody arena-toned wood, matching sporty baby jerseys, mini stadium goal decor, and playful football props for future-champion memories.",
+      ctaText: "Book This Theme",
+      ctaStyle: "primary",
+      popular: false
+    },
+    {
+      id: "pkg_theme_orchid",
+      category: "newborn",
+      label: "Newborn Theme",
+      title: "Floral Orchid Nest",
+      price: "₹5,499",
+      image: "pkg_orchid.jpg",
+      desc: "A serene botanical garden mood bathed in gentle daylight, delicate pastel knit wraps, fresh orchid blooms, and rustic natural textures — cradling your baby in soft floral tranquility.",
+      ctaText: "Book This Theme",
       ctaStyle: "terracotta",
       popular: true
     },
     {
-      id: "pkg_birthday",
+      id: "pkg_theme_boho_bday",
       category: "birthday",
-      label: "Pre-Birthday",
-      title: "Pre-Birthday Milestone",
-      desc: "A fun-filled milestone celebration with bespoke festive sets and joyful portraits.",
-      highlights: ["1.5 hours in festive themed studio set", "Custom theme balloons & floral backdrop styling", "Fun milestone celebration setups & props", "20 retouched high-resolution images", "Family mini-portraits included"],
-      ctaText: "Enquire on WhatsApp",
-      ctaStyle: "primary",
-      popular: false
-    },
-    {
-      id: "pkg_commercial",
-      category: "commercial",
-      label: "Commercial & Brand",
-      title: "Brand Vision Studio",
-      desc: "Professional imagery tailored for e-commerce, lookbooks, and brand campaigns.",
-      highlights: ["Full day or half-day studio production", "Calibrated studio strobe lighting & cyclorama", "Product styling, flat-lays & model editorial", "Commercial licensing & 4K retouched deliverables", "Fast 48-hour turnarounds available"],
-      ctaText: "Enquire on WhatsApp",
-      ctaStyle: "primary",
-      popular: false
-    },
-    {
-      id: "pkg_custom",
-      category: "custom",
-      label: "Custom Made",
-      title: "Bespoke Creative Concept",
-      desc: "A tailor-made portrait experience crafted entirely around your unique creative vision, themes, and personal milestones.",
-      highlights: [
-        "Dedicated concept consultation & moodboard curation",
-        "Custom studio set building & specialized thematic props",
-        "Curated wardrobe styling guidance & luxury wraps",
-        "25 signature fine-art retouched deliverables",
-        "Private high-resolution online proofing gallery"
-      ],
-      ctaText: "Enquire on WhatsApp",
+      label: "Pre-Birthday Theme",
+      title: "Outdoor Boho Teepee",
+      price: "₹6,999",
+      image: "pkg_boho_bday.jpg",
+      desc: "A breezy sunlit outdoor celebration filled with warm earthy tones, handcrafted bohemian teepee decor, cozy rattan seating, plush companions, and playful candid smiles.",
+      ctaText: "Book This Theme",
       ctaStyle: "terracotta",
       popular: true
     },
     {
-      id: "pkg_outdoor",
-      category: "outdoor",
-      label: "Outdoors",
-      title: "Golden Hour Landscape",
-      desc: "Sun-drenched, natural light storytelling across scenic outdoor locations in Kerala—lush gardens, serene riversides, and golden fields.",
-      highlights: [
-        "2 to 3 unhurried golden-hour shooting hours",
-        "Handpicked scenic outdoor locations across Kerala",
-        "Spontaneous, candid and authentic interactive moments",
-        "30 high-resolution color-graded signature portraits",
-        "Full travel & equipment setup included"
-      ],
-      ctaText: "Enquire on WhatsApp",
+      id: "pkg_theme_teddy_bday",
+      category: "birthday",
+      label: "Pre-Birthday Theme",
+      title: "Teddy & Teepee Studio",
+      price: "₹6,499",
+      image: "pkg_teddy_bday.jpg",
+      desc: "A heartwarming storybook birthday ambience inside our studio, blending whimsical macramé teepee decor, cuddly giant teddy props, and relaxed joyful celebration vibes.",
+      ctaText: "Book This Theme",
+      ctaStyle: "primary",
+      popular: false
+    },
+    {
+      id: "pkg_theme_cake_bday",
+      category: "birthday",
+      label: "Pre-Birthday Theme",
+      title: "Sweet Milestone Cake Smash",
+      price: "₹7,499",
+      image: "pkg_cake_bday.jpg",
+      desc: "A joyful, laughter-filled birthday celebration atmosphere complete with coordinated milestone decor, charming party outfits, sweet cake-time styling, and lively candid expressions.",
+      ctaText: "Book This Theme",
+      ctaStyle: "primary",
+      popular: false
+    },
+    {
+      id: "pkg_theme_family",
+      category: "family",
+      label: "Family Theme",
+      title: "Family & Sibling Joy",
+      price: "₹6,499",
+      image: "pkg_family.jpg",
+      desc: "A sunlit, airy studio setting with soft neutral styling and natural movement — bringing parents, kids, and siblings together in genuine laughter and heartfelt closeness.",
+      ctaText: "Book This Theme",
+      ctaStyle: "primary",
+      popular: false
+    },
+    {
+      id: "pkg_theme_maternity",
+      category: "maternity",
+      label: "Maternity Theme",
+      title: "Botanical Arch Maternity",
+      price: "₹7,999",
+      image: "pkg_maternity.jpg",
+      desc: "An enchanting editorial motherhood atmosphere framed by lush bespoke floral arch decor, warm moody studio lighting, and graceful flowing silhouettes celebrating this glowing chapter.",
+      ctaText: "Book This Theme",
+      ctaStyle: "primary",
+      popular: false
+    },
+    {
+      id: "pkg_theme_prewedding",
+      category: "prewedding",
+      label: "Pre-Wedding Theme",
+      title: "Romantic Couple Story",
+      price: "₹14,999",
+      image: "pkg_prewedding.jpg",
+      desc: "A cinematic golden-hour romance atmosphere blending candid laughter, timeless editorial styling, and scenic natural backdrops — capturing effortless chemistry and real emotion together.",
+      ctaText: "Book This Theme",
+      ctaStyle: "terracotta",
+      popular: false
+    },
+    {
+      id: "pkg_theme_commercial",
+      category: "commercial",
+      label: "Commercial Theme",
+      title: "Brand & Editorial Shoot",
+      price: "₹8,999",
+      image: "pkg_commercial.jpg",
+      desc: "A polished high-craft studio production atmosphere with calibrated 4K lighting, styled stone textures, delicate floral accents, and refined art direction tailored to elevate your brand.",
+      ctaText: "Book This Theme",
       ctaStyle: "primary",
       popular: false
     }
   ],
   faqs: [
     {
-      q: "What types of photoshoots does DecorSpot 2.0 specialize in?",
-      a: "While we are widely celebrated for our specialized newborn sanctuary, DecorSpot 2.0 is a comprehensive boutique portrait studio! We specialize in: Newborn & Baby, Maternity & Motherhood, Pre-Wedding & Couples, Pre-Birthday celebrations, Custom Made / Bespoke concepts, Outdoors, Family Portraits, and Commercial / Brand / Product photography."
+      q: "When should we book?",
+      a: "Most families reach out during pregnancy and reserve a date between day 8 and week 10. If your baby is already here, message us—we will always look for a soft landing."
     },
     {
-      q: "When is the best time to book newborn vs maternity sessions?",
-      a: "For newborn sessions, we recommend booking during your second or third trimester; sessions are held between day 5 and week 4 for sweet sleepy poses. For maternity shoots, the golden window is between weeks 28 and 34, when your baby bump is beautifully rounded and you still feel energetic."
+      q: "What happens during a session?",
+      a: "We spend around two to three unhurried hours together. There is plenty of time for feeding, settling, cuddling, and changing the rhythm when your baby asks us to."
     },
     {
-      q: "How do Pre-Wedding and Couple shoots work?",
-      a: "We collaborate with couples to plan both indoor aesthetic studio concepts and outdoor picturesque locations around Kerala. We guide you into effortless, genuine interactions rather than stiff poses, delivering both intimate romance and editorial grandeur."
+      q: "Do you photograph older babies?",
+      a: "Yes. We love the growing seasons too—from tiny newborn days through sitter sessions and pre-birthday celebrations. Tell us what season you are in and we will suggest the right shape."
     },
     {
-      q: "What is included in a Pre-Birthday session?",
-      a: "Our pre-birthday sessions include custom-designed theme backdrops (balloons, florals, boho setups), clean milestone portraiture, playful celebration setups, and warm family portraits! We take care of all sanitization and styling."
+      q: "Do you provide newborn wardrobe and dresses?",
+      a: "Yes! We provide newborn wardrobe and theme-based baby dresses for photoshoots, along with sanitized organic wraps, handmade mohair bonnets, and theme props. Please note that we do not provide maternity wardrobe."
     },
     {
-      q: "Do you undertake commercial and product shoots?",
-      a: "Yes! We work with brands, fashion labels, e-commerce stores, jewellery designers, and corporate executives. Our studio is equipped with professional strobe lights, modifiers, product tables, and calibrated color workflows."
-    },
-    {
-      q: "Do you provide wardrobe, gowns, and newborn wraps?",
-      a: "Yes! We have an extensive wardrobe of luxury maternity gowns, sanitized baby wraps, handmade mohair bonnets, vintage bowls, and theme props. Everything is sterilized with hospital-grade, hypoallergenic protocols before every single session."
-    },
-    {
-      q: "How and when do we receive our final photos?",
-      a: "Within 48 hours of your session, you will receive a private digital proofing gallery to select your favorites. Final retouched high-resolution images are delivered within 10 to 14 days. Handcrafted heirloom albums and fine-art prints are dispatched within 3 to 4 weeks."
+      q: "Are parents and siblings included?",
+      a: "Absolutely. Family bonding is at the heart of DecorSpot 2.0. We guide parents and older siblings into natural, loving cuddles that reveal genuine emotion without awkward posing."
     }
   ]
 };
 
 let currentPackageFilter = 'all';
 
-const SCHEMA_VERSION = '3.0';
+const SCHEMA_VERSION = '4.4';
 
 function loadConfigFromStorage() {
   try {
@@ -288,47 +311,25 @@ function loadConfigFromStorage() {
     const stored = localStorage.getItem(STORAGE_KEY);
     if (stored) {
       let parsed = JSON.parse(stored);
-      const hasAllServices = parsed.services && parsed.services.length >= 6;
-      const hasAllPackages = parsed.packages && 
-        parsed.packages.some(p => p.category === 'prewedding') && 
-        parsed.packages.some(p => p.category === 'maternity') &&
-        parsed.packages.some(p => p.category === 'custom') &&
-        parsed.packages.some(p => p.category === 'outdoor');
-      const hasAllPhotos = parsed.photos && parsed.photos.some(p => p.category === 'commercial') && parsed.photos.some(p => p.category === 'prewedding');
-      const hasPreBirthday = parsed.services && parsed.services.some(s => s.id === 'birthday' && s.title && s.title.includes('Pre-Birthday'));
-      const hasPreBirthdayPhotos = parsed.photos && parsed.photos.some(p => p.category === 'birthday');
-      const hasPreBirthdayImg = parsed.services && parsed.services.some(s => s.id === 'birthday' && s.image && s.image.includes('prebirthday'));
 
-      if (!hasAllServices || !hasAllPackages || !hasAllPhotos || !hasPreBirthday || !hasPreBirthdayPhotos || !hasPreBirthdayImg || version !== SCHEMA_VERSION) {
+      // Preserve existing user customizations
+      const userFaqs = (parsed.faqs && Array.isArray(parsed.faqs) && parsed.faqs.length > 0) ? parsed.faqs : DEFAULT_DATA.faqs;
+      const userPhotos = (parsed.photos && Array.isArray(parsed.photos) && parsed.photos.length > 0) ? parsed.photos : DEFAULT_DATA.photos;
+      const hasCleanThemePackages = parsed.packages && Array.isArray(parsed.packages) && parsed.packages.some(p => p.price && p.image && (p.image.startsWith('pkg_') || p.image.startsWith('data:')));
+      const userPackages = (parsed.packages && Array.isArray(parsed.packages) && parsed.packages.length > 0 && (hasCleanThemePackages || version === SCHEMA_VERSION)) ? parsed.packages : DEFAULT_DATA.packages;
+      const userServices = (parsed.services && Array.isArray(parsed.services) && parsed.services.length > 0) ? parsed.services : DEFAULT_DATA.services;
+
+      if (version !== SCHEMA_VERSION) {
         parsed = {
           ...DEFAULT_DATA,
           ...parsed,
           studio: { ...DEFAULT_DATA.studio, ...(parsed.studio || {}) },
           contact: { ...DEFAULT_DATA.contact, ...(parsed.contact || {}) },
-          services: DEFAULT_DATA.services,
-          photos: DEFAULT_DATA.photos,
-          packages: DEFAULT_DATA.packages,
-          faqs: DEFAULT_DATA.faqs
+          services: userServices,
+          photos: userPhotos,
+          packages: userPackages,
+          faqs: userFaqs
         };
-        // Ensure new multi-photoshoot copy is used if old baby-only copy was stored
-        if (!parsed.studio.heroTagline || parsed.studio.heroTagline.includes("Gentle beginnings")) {
-          parsed.studio.heroTagline = DEFAULT_DATA.studio.heroTagline;
-          parsed.studio.heroEyebrow = DEFAULT_DATA.studio.heroEyebrow;
-          parsed.studio.heroDesc = DEFAULT_DATA.studio.heroDesc;
-          parsed.studio.subtitle = DEFAULT_DATA.studio.subtitle;
-        }
-        // Auto-migrate location if old location was stored
-        if (!parsed.contact.locationDisplay || !parsed.contact.locationDisplay.includes("Parolil") || !parsed.contact.mapsUrl || parsed.contact.mapsUrl.includes("L9ShESgWo64TBaLZA") || version !== SCHEMA_VERSION) {
-          parsed.contact.locationDisplay = DEFAULT_DATA.contact.locationDisplay;
-          parsed.contact.mapsUrl = DEFAULT_DATA.contact.mapsUrl;
-        }
-        if (!parsed.studio.heroDesc || !parsed.studio.heroDesc.includes("Parolil") || version !== SCHEMA_VERSION) {
-          parsed.studio.heroDesc = DEFAULT_DATA.studio.heroDesc;
-        }
-        // Auto-migrate default WhatsApp message
-        if (!parsed.contact.waDefaultMsg || parsed.contact.waDefaultMsg.includes("newborn") || parsed.contact.waDefaultMsg.includes("booking a photoshoot session") || version !== SCHEMA_VERSION) {
-          parsed.contact.waDefaultMsg = DEFAULT_DATA.contact.waDefaultMsg;
-        }
         try {
           localStorage.setItem(STORAGE_KEY, JSON.stringify(parsed));
           localStorage.setItem('decorspot_schema_version', SCHEMA_VERSION);
@@ -351,10 +352,10 @@ function loadConfigFromStorage() {
         city: parsed.contact?.locationDisplay || DEFAULT_DATA.contact.locationDisplay,
         googleMapsUrl: parsed.contact?.mapsUrl || DEFAULT_DATA.contact.mapsUrl,
         features: parsed.studio?.features || DEFAULT_DATA.studio.features,
-        services: parsed.services && parsed.services.length ? parsed.services : DEFAULT_DATA.services,
-        photos: parsed.photos && parsed.photos.length ? parsed.photos : DEFAULT_DATA.photos,
-        packages: parsed.packages && parsed.packages.length ? parsed.packages : DEFAULT_DATA.packages,
-        faqs: parsed.faqs && parsed.faqs.length ? parsed.faqs : DEFAULT_DATA.faqs
+        services: userServices,
+        photos: userPhotos,
+        packages: userPackages,
+        faqs: userFaqs
       };
     }
   } catch (e) {
@@ -386,6 +387,38 @@ function loadConfigFromStorage() {
 let DECORS_CONFIG = loadConfigFromStorage();
 
 /**
+ * Resolves local image/asset paths whether the page is at root or in a subfolder (e.g. /services/, /gallery/)
+ */
+function getAssetPath(url) {
+  if (!url) return '';
+  // If external URL or data URI, return as-is
+  if (/^(?:https?:)?\/\/|^data:/i.test(url)) {
+    return url;
+  }
+
+  // Detect if current document is served from a subfolder
+  const isSubfolder = document.querySelector('link[href^="../"]') !== null ||
+                      document.querySelector('script[src^="../"]') !== null ||
+                      (typeof window !== 'undefined' && window.location.pathname && (
+                        /\/(?:services|gallery|packages)\//i.test(window.location.pathname) ||
+                        /\/(?:services|gallery|packages)$/i.test(window.location.pathname)
+                      ));
+
+  if (isSubfolder) {
+    if (url.startsWith('../')) return url;
+    if (url.startsWith('./')) return '../' + url.slice(2);
+    if (url.startsWith('/')) return '..' + url;
+    return '../' + url;
+  } else {
+    // Root level page
+    if (url.startsWith('../')) return url.slice(3);
+    if (url.startsWith('./')) return url.slice(2);
+    if (url.startsWith('/')) return url.slice(1);
+    return url;
+  }
+}
+
+/**
  * Builds a valid WhatsApp redirection link with optional custom encoded text
  */
 function getWhatsAppRedirectUrl(customMessage) {
@@ -396,10 +429,52 @@ function getWhatsAppRedirectUrl(customMessage) {
 /**
  * Navigation & Mobile Drawer
  */
+/**
+ * Remove any hash from the browser address bar without triggering a reload
+ */
+function removeHashFromUrl() {
+  if (window.location.hash) {
+    try {
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+    } catch (e) {
+      // In case of restricted environment
+    }
+  }
+}
+
+/**
+ * Smoothly scrolls to a target section or page top without leaving #hash in the URL
+ */
+function scrollToSection(targetId) {
+  if (!targetId || targetId === 'top') {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+    removeHashFromUrl();
+    return;
+  }
+
+  const targetEl = document.getElementById(targetId) || document.querySelector(`[name="${targetId}"]`);
+  if (targetEl) {
+    const header = document.querySelector('.site-header');
+    const headerHeight = header ? header.offsetHeight : 70;
+    const targetTop = targetEl.getBoundingClientRect().top + window.pageYOffset - headerHeight;
+
+    window.scrollTo({
+      top: Math.max(0, targetTop),
+      behavior: 'smooth'
+    });
+    removeHashFromUrl();
+  }
+}
+
+/**
+ * Navigation & Mobile Drawer with URL hash stripping
+ */
 function setupNavigation() {
   const menuBtn = document.getElementById("mobileMenuBtn");
   const menuDrawer = document.getElementById("mobileMenuDrawer");
-  const mobileLinks = document.querySelectorAll(".mobile-nav-link");
 
   if (menuBtn && menuDrawer) {
     menuBtn.addEventListener("click", () => {
@@ -420,10 +495,25 @@ function setupNavigation() {
           </svg>`;
       }
     });
+  }
 
-    mobileLinks.forEach(link => {
-      link.addEventListener("click", () => {
-        menuDrawer.classList.remove("open");
+  // Intercept all in-page hash links (nav items, logo, CTAs, footer links)
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+
+    const rawHref = link.getAttribute('href');
+    if (!rawHref || rawHref === '#' || rawHref.startsWith('https://wa.me')) return;
+
+    const targetId = rawHref.substring(1);
+    if (!targetId) return;
+
+    e.preventDefault();
+
+    // Close mobile menu if open
+    if (menuDrawer && menuDrawer.classList.contains("open")) {
+      menuDrawer.classList.remove("open");
+      if (menuBtn) {
         menuBtn.setAttribute("aria-expanded", "false");
         menuBtn.innerHTML = `
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -431,9 +521,87 @@ function setupNavigation() {
             <line x1="4" y1="6" x2="20" y2="6"></line>
             <line x1="4" y1="18" x2="20" y2="18"></line>
           </svg>`;
-      });
-    });
+      }
+    }
+
+    scrollToSection(targetId);
+  });
+}
+
+/**
+ * Monitors active section while scrolling, highlights nav links,
+ * and ensures the URL hash is removed when scrolling or selecting sections.
+ */
+function setupScrollSpyAndHashCleaner() {
+  // If the page was loaded with a hash in URL, smoothly scroll to it and remove the hash
+  if (window.location.hash) {
+    const initialId = window.location.hash.substring(1);
+    if (initialId) {
+      setTimeout(() => {
+        scrollToSection(initialId);
+      }, 100);
+    }
+    removeHashFromUrl();
   }
+
+  // Guard against any external or popstate hash change
+  window.addEventListener('hashchange', removeHashFromUrl);
+  window.addEventListener('popstate', removeHashFromUrl);
+
+  const sectionIds = ['story', 'services', 'gallery', 'packages', 'faq', 'enquire'];
+  const sections = sectionIds
+    .map(id => document.getElementById(id))
+    .filter(Boolean);
+
+  const desktopNavLinks = document.querySelectorAll('.desktop-nav .nav-item');
+  const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+  function updateActiveNav(activeId) {
+    desktopNavLinks.forEach(link => {
+      const href = link.getAttribute('href');
+      if (href === `#${activeId}`) {
+        link.classList.add('active');
+      } else {
+        link.classList.remove('active');
+      }
+    });
+
+    mobileNavLinks.forEach(link => {
+      const href = link.getAttribute('href');
+      if (href === `#${activeId}`) {
+        link.classList.add('active');
+      } else {
+        link.classList.remove('active');
+      }
+    });
+
+    // Keep URL clean whenever another section appears
+    removeHashFromUrl();
+  }
+
+  let isScrolling = false;
+  window.addEventListener('scroll', () => {
+    removeHashFromUrl();
+
+    if (!isScrolling) {
+      window.requestAnimationFrame(() => {
+        const scrollPosition = window.pageYOffset + 140;
+
+        let currentSectionId = '';
+        for (let i = sections.length - 1; i >= 0; i--) {
+          const section = sections[i];
+          if (section.offsetTop <= scrollPosition) {
+            currentSectionId = section.id;
+            break;
+          }
+        }
+
+        updateActiveNav(currentSectionId);
+        isScrolling = false;
+      });
+      isScrolling = true;
+    }
+  }, { passive: true });
 }
 
 /**
@@ -443,13 +611,16 @@ function setupHeaderScroll() {
   const header = document.querySelector(".site-header");
   if (!header) return;
 
-  window.addEventListener("scroll", () => {
+  const checkScroll = () => {
     if (window.scrollY > 40) {
       header.classList.add("scrolled");
     } else {
       header.classList.remove("scrolled");
     }
-  }, { passive: true });
+  };
+
+  window.addEventListener("scroll", checkScroll, { passive: true });
+  checkScroll();
 }
 
 /**
@@ -575,6 +746,16 @@ function setupEnquiryForm() {
   const whatsappSubmitBtn = document.getElementById("whatsappSubmitBtn");
 
   if (!form) return;
+
+  const phoneInputEl = document.getElementById("parentPhone");
+  if (phoneInputEl) {
+    phoneInputEl.addEventListener("keydown", (e) => {
+      // Disallow exponential characters and signs permitted in standard number inputs
+      if (["e", "E", "+", "-", "."].includes(e.key)) {
+        e.preventDefault();
+      }
+    });
+  }
 
   function recordLead(name, phone, session, notes) {
     try {
@@ -702,7 +883,7 @@ function renderServices(services) {
   grid.innerHTML = services.map(svc => `
     <article class="service-card" data-service-id="${svc.id}">
       <div class="service-card-media">
-        <img src="${svc.image}" alt="${svc.title}" class="service-card-img" loading="lazy" onerror="this.src='img1.JPG'" />
+        <img src="${getAssetPath(svc.image)}" alt="${svc.title}" class="service-card-img" loading="lazy" onerror="this.src='${getAssetPath('img1.JPG')}'" />
         <span class="service-badge-pill">${svc.category || 'Specialization'}</span>
         ${svc.badge ? `<span class="service-tag-pill">${svc.badge}</span>` : ''}
       </div>
@@ -745,16 +926,10 @@ function renderGallery(photos) {
 
   grid.innerHTML = photos.map(photo => `
     <figure class="gallery-item ${photo.size || 'col-span-6'}" data-category="${photo.category || 'newborn'}">
-      <img src="${photo.src}" alt="${photo.alt || 'DecorSpot Photography'}" class="gallery-img" loading="lazy" onerror="this.src='img1.JPG'" />
+      <img src="${getAssetPath(photo.src)}" alt="${photo.alt || 'DecorSpot Photography'}" class="gallery-img" loading="lazy" onerror="this.src='${getAssetPath('img1.JPG')}'" />
       <div class="gallery-vignette"></div>
       <figcaption class="gallery-caption">
         <span>${photo.caption || 'untitled story'}</span>
-        <svg class="gallery-zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="11" cy="11" r="8"></circle>
-          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          <line x1="11" y1="8" x2="11" y2="14"></line>
-          <line x1="8" y1="11" x2="14" y2="11"></line>
-        </svg>
       </figcaption>
     </figure>
   `).join('');
@@ -763,48 +938,65 @@ function renderGallery(photos) {
 }
 
 /**
- * Renders Packages with Category Filter
+ * Renders Theme-Based Packages
  */
-function renderPackages(packages, filter = 'all') {
+function renderPackages(packages) {
   const container = document.getElementById('packagesListGrid') || document.querySelector('#packages .process-grid');
   if (!container || !packages || !packages.length) return;
 
-  const filtered = filter === 'all' ? packages : packages.filter(p => (p.category || 'newborn') === filter);
+  container.innerHTML = packages.map(pkg => {
+    const priceDisplay = pkg.price || '₹4,999';
+    const bookMsg = `Hello DecorSpot Studio! I need to book the "${pkg.title}" theme package (${priceDisplay}). Please share available dates and booking details.`;
+    const offerMsg = `Hello DecorSpot Studio! I'd love to enquire for the best offers and custom options for the "${pkg.title}" theme.`;
 
-  if (filtered.length === 0) {
-    container.innerHTML = `
-      <div style="grid-column: 1 / -1; text-align: center; padding: 48px 20px; background: rgba(255,255,255,0.7); border-radius: 20px; border: 1px dashed rgba(37,63,53,0.2);">
-        <p style="font-family: var(--font-display); font-size: 1.4rem; color: var(--color-primary);">Custom Bespoke Collection</p>
-        <p style="margin-top: 8px; font-size: 0.92rem; color: var(--color-text-muted);">We create custom tailored packages for this category. Contact us on WhatsApp for a personalized quotation!</p>
-        <div style="margin-top: 24px;">
-          <a href="${getWhatsAppRedirectUrl(`Hello DecorSpot! I'd love a custom quote for a ${filter} photoshoot session.`)}" target="_blank" rel="noopener noreferrer" class="btn-primary-whatsapp" style="display:inline-flex;">
-            <span>Request Custom Quote</span>
-          </a>
+    return `
+      <article class="package-card ${pkg.popular ? 'popular' : ''}">
+        <div class="package-card-media">
+          <img src="${getAssetPath(pkg.image || 'img1.JPG')}" alt="${pkg.title}" class="package-card-img" loading="lazy" onerror="this.src='${getAssetPath('img1.JPG')}'" />
+          <span class="package-card-badge">${pkg.label || 'Theme'}</span>
+          ${pkg.popular ? '<span class="package-card-popular-tag">Popular Theme</span>' : ''}
         </div>
-      </div>
+        <div class="package-card-body">
+          <div>
+            <div class="package-card-top-row">
+              <h3 class="package-card-title">${pkg.title}</h3>
+              <div class="package-price-tag">
+                <span class="package-price-amount">${priceDisplay}</span>
+              </div>
+            </div>
+            <p class="package-card-desc">${pkg.desc}</p>
+          </div>
+          <div class="package-card-footer">
+            <a href="${getWhatsAppRedirectUrl(bookMsg)}" target="_blank" rel="noopener noreferrer" class="btn-primary-whatsapp ${pkg.ctaStyle === 'terracotta' ? 'btn-terracotta' : ''}" style="width: 100%; justify-content: center; font-size: 0.88rem; padding: 12px 18px;">
+              <span>${pkg.ctaText || 'Book This Theme'}</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+            <a href="${getWhatsAppRedirectUrl(offerMsg)}" target="_blank" rel="noopener noreferrer" class="btn-offer-enquiry">
+              <span>Enquire for Best Offers</span>
+            </a>
+          </div>
+        </div>
+      </article>
     `;
-    return;
-  }
+  }).join('');
 
-  container.innerHTML = filtered.map(pkg => `
-    <div style="background: ${pkg.popular ? '#fff' : 'rgba(255, 255, 255, 0.85)'}; border: ${pkg.popular ? '2px solid var(--color-terracotta)' : '1px solid rgba(37, 63, 53, 0.12)'}; border-radius: 24px; padding: 36px 30px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: ${pkg.popular ? 'var(--shadow-elevated)' : 'var(--shadow-soft)'}; position: relative;">
-      ${pkg.popular ? '<div style="position: absolute; top: -14px; right: 28px; background: var(--color-terracotta); color: #fff; font-family: var(--font-mono); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.15em; padding: 4px 14px; border-radius: 999px; font-weight: 700;">Most Cherished</div>' : ''}
-      <div>
-        <span style="font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.15em; color: ${pkg.ctaStyle === 'terracotta' ? 'var(--color-terracotta)' : 'var(--color-primary)'}; background: ${pkg.ctaStyle === 'terracotta' ? 'rgba(198, 133, 109, 0.12)' : 'rgba(37, 63, 53, 0.08)'}; padding: 4px 12px; border-radius: 999px;">${pkg.label}</span>
-        <h3 style="font-family: var(--font-display); font-size: 1.9rem; margin-top: 18px; color: var(--color-primary);">${pkg.title}</h3>
-        <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-top: 8px;">${pkg.desc}</p>
-        <ul style="margin-top: 24px; display: flex; flex-direction: column; gap: 12px; font-size: 0.88rem; color: var(--color-text-main); list-style: none;">
-          ${(pkg.highlights || []).map(h => `<li style="display: flex; align-items: center; gap: 8px;${h.startsWith('✓') ? ' font-weight: 600;' : ''}">${h.startsWith('✓') ? h : '✓ ' + h}</li>`).join('')}
-        </ul>
-      </div>
-      <div style="margin-top: 36px;">
-        <a href="${getWhatsAppRedirectUrl(`Hello DecorSpot Studio! I would love to enquire about the ${pkg.title} (${pkg.label}) Package.`)}" target="_blank" rel="noopener noreferrer" class="btn-primary-whatsapp" style="width: 100%; justify-content: center; ${pkg.ctaStyle === 'terracotta' ? 'background: var(--color-terracotta);' : ''} padding: ${pkg.ctaStyle === 'terracotta' ? '13px 20px' : '12px 20px'}; font-size: ${pkg.ctaStyle === 'terracotta' ? '0.88rem' : '0.85rem'};">
-          <span>${pkg.ctaText || 'Enquire on WhatsApp'}</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-        </a>
-      </div>
-    </div>
-  `).join('');
+  // Enable click-to-zoom lightbox on theme images
+  const modal = document.getElementById('lightboxModal');
+  const modalImg = document.getElementById('lightboxImg');
+  const modalCaption = document.getElementById('lightboxCaption');
+  if (modal && modalImg) {
+    container.querySelectorAll('.package-card-img').forEach((img, i) => {
+      img.addEventListener('click', () => {
+        modalImg.src = img.src;
+        modalImg.alt = img.alt;
+        if (modalCaption && packages[i]) {
+          modalCaption.textContent = `${packages[i].title} — ${packages[i].price || ''}`;
+        }
+        modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+  }
 }
 
 /**
@@ -890,15 +1082,48 @@ function applyConfigToDOM() {
   if (bookingNote) bookingNote.textContent = config.bookingNote;
 
   document.querySelectorAll('a[href^="https://wa.me/"]').forEach(link => {
-    link.href = getWhatsAppRedirectUrl();
+    const isGeneralEnquiry =
+      link.matches('.btn-nav-whatsapp, .mobile-whatsapp-btn, #heroWhatsAppBtn, .btn-enquire-whatsapp, #floatingWhatsAppBtn');
+    if (isGeneralEnquiry) {
+      link.href = getWhatsAppRedirectUrl();
+    } else if (config.whatsappCleanNumber) {
+      link.href = link.href.replace(/^https:\/\/wa\.me\/\d+/, `https://wa.me/${config.whatsappCleanNumber}`);
+    }
   });
+
+  if (config.whatsappNumber) {
+    document.querySelectorAll('.social-stat-item span').forEach(el => {
+      if (el.textContent.trim().startsWith('WhatsApp:')) {
+        el.textContent = `WhatsApp: ${config.whatsappNumber}`;
+      }
+    });
+    document.querySelectorAll('.footer-bottom-bar a[href^="https://wa.me/"]').forEach(el => {
+      el.textContent = config.whatsappNumber;
+    });
+  }
+
+  if (config.email) {
+    document.querySelectorAll('a[href^="mailto:"]').forEach(link => {
+      link.href = `mailto:${config.email}`;
+      if (link.closest('.footer-bottom-bar')) {
+        link.textContent = config.email;
+      } else {
+        const span = link.querySelector('span');
+        if (span) span.textContent = config.email;
+      }
+    });
+  }
 
   document.querySelectorAll('a[href*="instagram.com"]').forEach(link => {
     link.href = config.instagramUrl;
   });
 
-  document.querySelectorAll('.insta-handle-text, .footer-link[href*="instagram"]').forEach(el => {
+  document.querySelectorAll('.insta-handle-text, .footer-link[href*="instagram"], .footer-bottom-bar a[href*="instagram.com"]').forEach(el => {
     if (el.textContent.includes('@')) el.textContent = config.instagramTag;
+  });
+
+  document.querySelectorAll('.btn-enquire-insta span').forEach(el => {
+    el.textContent = `Visit Instagram (${config.instagramTag})`;
   });
 
   // Footer full location text
@@ -947,10 +1172,38 @@ window.addEventListener('decorspot-data-updated', () => {
 });
 
 // Document ready initialization
+async function syncFromServerIfAvailable() {
+  if (window.location.protocol.startsWith('http')) {
+    try {
+      const res = await fetch('/api/data?t=' + Date.now(), { cache: 'no-store' });
+      if (res.ok) {
+        const serverData = await res.json();
+        if (serverData && typeof serverData === 'object' && Array.isArray(serverData.services)) {
+          let localTs = 0;
+          try {
+            const existing = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+            localTs = existing._updatedAt || 0;
+          } catch (e) {}
+          const serverTs = serverData._updatedAt || 0;
+
+          if (!localStorage.getItem(STORAGE_KEY) || serverTs >= localTs) {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(serverData));
+            localStorage.setItem('decorspot_schema_version', SCHEMA_VERSION);
+            DECORS_CONFIG = loadConfigFromStorage();
+            applyConfigToDOM();
+          }
+        }
+      }
+    } catch (e) {}
+  }
+}
+
 function initDecorSpot() {
   DECORS_CONFIG = loadConfigFromStorage();
   applyConfigToDOM();
+  syncFromServerIfAvailable();
   setupNavigation();
+  setupScrollSpyAndHashCleaner();
   setupPackageFilters();
   setupFAQAccordion();
   setupGalleryFiltersAndLightbox();
@@ -964,3 +1217,13 @@ if (document.readyState === "loading") {
 } else {
   initDecorSpot();
 }
+
+// Clean .html extension from URL in browser address bar (when on HTTP/HTTPS)
+try {
+  if (window.location.protocol.startsWith('http') && window.location.pathname.endsWith('.html')) {
+    const clean = window.location.pathname.replace(/index\.html$/, '').replace(/\.html$/, '');
+    if (clean && clean !== window.location.pathname) {
+      window.history.replaceState(null, '', clean + window.location.search + window.location.hash);
+    }
+  }
+} catch(e) {}

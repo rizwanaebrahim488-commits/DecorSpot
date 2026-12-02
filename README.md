@@ -44,10 +44,10 @@ Specializing in **all types of photoshoots**:
 A complete web-based Content Management System that allows the studio owner to edit all website details without writing code:
 
 ### How to Access:
-- Click **"Studio Admin Panel ↗"** in the website header or footer, or open **`admin.html`** in your browser.
-- **Default Credentials:**
-  - **Email:** `decorspot1@gmail.com`
-  - **Password:** `Ashiq@123`
+- Open **`http://localhost:3000/admin.html`** (when running `node server.js`) and sign in with your studio administrator account.
+- **Server-Side Authentication:**
+  - Admin credentials are never stored in frontend files or committed to Git.
+  - On first launch with `node server.js` (or via environment variables `ADMIN_EMAIL` and `ADMIN_PASSWORD_HASH` / `ADMIN_PASSWORD`), create your studio admin login through First-Time Setup; credentials are stored locally in `.admin-auth.json` (excluded from Git via `.gitignore`) using salted `scrypt` password hashes and `HttpOnly` session cookies.
 
 ### Admin Capabilities:
 1. **📬 Customer Inquiries & Leads**:
@@ -69,19 +69,17 @@ A complete web-based Content Management System that allows the studio owner to e
 5. **🏛️ Studio Details & Hero Branding**:
    - Edit Studio Name, Subtitle, Hero Eyebrow, Hero Tagline, Hero Body, and Booking Note.
    - Toggle studio amenities (Sanitized suite, climate control, baby-led, luxury wardrobe, commercial rig, outdoor sets).
-6. **📱 Contact & Social Settings**:
-   - Update WhatsApp numbers, default message, Instagram URL/handle, address display, Google Maps URL, and working hours.
+6. **📱 WhatsApp Integration**:
+   - Update WhatsApp numbers and default enquiry messages across all site buttons.
 7. **❓ FAQs Manager**:
    - Add, edit, or delete questions and answers.
-8. **⚙️ Backup & Security**:
-   - **Download Full Backup (JSON)**: Export all website data to a file.
-   - **Restore From Backup (JSON)**: Restore full site data from a previously saved JSON file.
-   - **Change Admin Password**: Set a custom password.
-   - **Reset to Defaults**: Restore original factory DecorSpot 2.0 settings.
+8. **🔒 Password & Security**:
+   - **Change Admin Password**: Update your server-side administrator password using your current password.
 
 ---
 
 ## 🚀 How to Launch and View
 
-1. **Public Website**: Open **`index.html`** in any web browser.
-2. **Admin Panel**: Open **`admin.html`** in any web browser.
+1. **Start Local Server**: Run `node server.js` in the project directory.
+2. **Public Website**: Open `http://localhost:3000/` in your browser.
+3. **Admin Panel**: Open `http://localhost:3000/admin.html` in your browser.

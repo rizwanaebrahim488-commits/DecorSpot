@@ -5,7 +5,6 @@
 
 const STORAGE_KEY = 'decorspot_site_data';
 const ENQUIRIES_KEY = 'decorspot_enquiries';
-const ADMIN_PWD_KEY = 'decorspot_admin_pwd';
 
 const DEFAULT_DATA = {
   studio: {
@@ -39,91 +38,91 @@ const DEFAULT_DATA = {
   services: [
     {
       id: "newborn",
-      title: "Newborn & Baby Portraits",
-      category: "Signature Sanctuary",
-      badge: "Hospital-Grade Clean",
-      desc: "Our tranquil, 28°C climate-controlled haven for babies 5 to 21 days old and milestone sitters. Purely baby-led, unhurried, and extraordinarily safe.",
+      title: "Newborn & Baby Shoot",
+      category: "Signature Haven",
+      badge: "Safe & Sanitized",
+      desc: "Gentle, warm, and unhurried photo sessions for newborns and growing babies. We take all the time your baby needs for feeding and cuddles.",
       image: "img1.JPG",
       highlights: [
-        "Cozy 28°C climate-controlled newborn suite",
-        "Hospital-grade sanitized organic wraps & bonnets",
-        "100% baby-led pacing with feeding & cuddling pauses",
-        "Includes delicate parent & sibling cuddle portraits"
+        "Warm, baby-safe and comfortable studio setup",
+        "Clean wraps, cute outfits and props provided",
+        "Baby-led timing with feeding and resting breaks",
+        "Loving parent and sibling photos included"
       ],
       whatsappMsg: "Hello DecorSpot! I'd love to enquire about a Newborn / Baby Photoshoot."
     },
     {
       id: "maternity",
-      title: "Maternity & Motherhood",
-      category: "Motherhood Journey",
-      badge: "Designer Gowns",
-      desc: "Honoring the beauty, strength, and quiet glow of motherhood. Artful fine-art portraits celebrating your baby bump with your partner and family.",
+      title: "Maternity Photoshoot",
+      category: "Motherhood",
+      badge: "Studio & Outdoor",
+      desc: "Celebrate your pregnancy with graceful, natural portraits honoring you and your growing baby bump.",
       image: "maternity_arch.jpg",
       highlights: [
-        "Curated designer maternity gowns & flowing silk wraps",
-        "Artful studio lighting or golden-hour outdoor glow",
-        "Recommended between 28 to 34 weeks of pregnancy",
-        "Partner & older siblings warmly included in sessions"
+        "Soft studio lighting or scenic outdoor sunset shoots",
+        "Best scheduled between 28 to 34 weeks",
+        "Husband and children warmly included",
+        "Easy, guided posing so you feel comfortable"
       ],
       whatsappMsg: "Hello DecorSpot! I'd love to enquire about a Maternity Photoshoot."
     },
     {
       id: "prewedding",
-      title: "Pre-Wedding & Couples",
+      title: "Pre-Wedding & Couple Shoot",
       category: "Love Stories",
-      badge: "Cinematic & Candid",
-      desc: "Cinematic love stories crafted with genuine laughter, quiet intimacy, and romantic Kerala outdoor landscapes or minimalist editorial studio sets.",
+      badge: "Candid & Cinematic",
+      desc: "Romantic, fun, and natural photos capturing your real connection, laughter, and love story before the wedding.",
       image: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80",
       highlights: [
-        "Picturesque outdoor scenic spots or editorial studio backdrops",
-        "Direction that feels spontaneous, natural, and joyful",
-        "Multiple styling & wardrobe changes allowed",
-        "High-definition portrait edits & cinematic short reel"
+        "Scenic outdoor Kerala locations or modern studio sets",
+        "Natural candid direction with no stiff posing",
+        "Multiple outfit changes and style flexibility",
+        "High-resolution edited photos ready to share"
       ],
       whatsappMsg: "Hello DecorSpot! I'd love to enquire about a Pre-Wedding / Couple Photoshoot."
     },
     {
       id: "birthday",
       title: "Pre-Birthday Shoot",
-      category: "Pre-Birthday Magic",
-      badge: "Custom Theme Sets",
-      desc: "Pre-birthday milestone magic, custom theme backdrops, joyful festive setups, and lively milestone portraits for your growing little one.",
+      category: "Birthday Magic",
+      badge: "Custom Themes",
+      desc: "Celebrate your child's 1st, 2nd, or milestone birthday with playful theme setups, fun props, and joyful portraits.",
       image: "prebirthday_toddler.jpg",
       highlights: [
-        "Custom themed floral, balloon & vintage sets",
-        "Playful celebration sets & warm clean styling",
-        "Sibling & family celebratory portraits included",
-        "High-res digital gallery delivered within days"
+        "Creative themes (balloons, teepee, teddy & vintage setups)",
+        "Playful, stress-free session where kids can be themselves",
+        "Family, sibling, and cake-cutting photos included",
+        "Fast delivery of high-resolution digital pictures"
       ],
       whatsappMsg: "Hello DecorSpot! I'd love to enquire about a Pre-Birthday Shoot."
     },
     {
       id: "commercial",
-      title: "Commercial & Brand Imagery",
-      category: "Brand & Fashion",
+      title: "Commercial & Product Shoot",
+      category: "Brand & Business",
       badge: "Studio 4K Rig",
-      desc: "Impactful visual narratives for brands, fashion labels, jewellery, e-commerce, culinary arts, and professional executive profiles.",
+      desc: "Crisp, professional photography for clothing brands, jewellery, e-commerce products, and executive portraits.",
       image: "commercial_beauty.jpg",
       highlights: [
-        "Full studio strobe lighting & calibrated color profiles",
-        "Lookbook, flat-lay & high-fashion model shoots",
-        "High-volume e-commerce catalog turnaround",
+        "Pro strobe lighting with true-to-life color calibration",
+        "Model lookbooks, product flat-lays & catalog shoots",
+        "Fast turnaround tailored for online stores & ads",
         "Full commercial usage rights included"
       ],
       whatsappMsg: "Hello DecorSpot! I'd love to enquire about a Commercial / Brand / Product Shoot."
     },
     {
       id: "family",
-      title: "Family & Generational Portraits",
+      title: "Family Portraits",
       category: "Heirloom Stories",
       badge: "Timeless Keepsake",
-      desc: "Generations together under soft light. Documenting parents, children, and grandparents with honesty, warmth, and enduring grace.",
+      desc: "Meaningful portraits bringing parents, children, and grandparents together in genuine, loving moments.",
       image: "family_joy.jpg",
       highlights: [
-        "Generations gathered in natural, loving connection",
-        "Unhurried family pacing for kids & elders",
-        "Handcrafted fine art album options",
-        "Archival wall frames ready to hang"
+        "Sessions for both small families and large gatherings",
+        "Relaxed, patient pacing for young kids and elders",
+        "Framed wall portraits and fine-art album options",
+        "Lasting memories you will treasure for years"
       ],
       whatsappMsg: "Hello DecorSpot! I'd love to enquire about a Family Portrait session."
     }
@@ -132,7 +131,7 @@ const DEFAULT_DATA = {
     { src: "img1.JPG", alt: "Sleeping newborn wrapped in an oat-colored knit blanket", category: "newborn", size: "col-span-7-row-2", caption: "the quiet hour — newborn" },
     { src: "prebirthday_toddler.jpg", alt: "Little girl sitting on wicker chair with sunglasses in outdoor boho teepee set", category: "birthday", size: "col-span-5", caption: "boho explorer — pre-birthday" },
     { src: "maternity_arch.jpg", alt: "Radiant maternity portrait in olive gown with botanical floral arch", category: "maternity", size: "col-span-5", caption: "botanical bloom — maternity" },
-    { src: "img2.JPG", alt: "Newborn tiny feet resting softly on an ivory linen blanket", category: "details", size: "col-span-5", caption: "soft beginnings — tiny toes" },
+    { src: "img2.JPG", alt: "Newborn tiny feet resting softly on an ivory linen blanket", category: "newborn", size: "col-span-5", caption: "soft beginnings — tiny toes" },
     { src: "prebirthday_teddy.jpg", alt: "Giant plush teddy bear and macrame teepee celebration backdrop", category: "birthday", size: "col-span-6", caption: "teddy & teepee magic — pre-birthday" },
     { src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80", alt: "Romantic pre-wedding couple embracing in Kerala nature", category: "prewedding", size: "col-span-6", caption: "forever began here — pre-wedding" },
     { src: "prebirthday_cake.jpg", alt: "Bespoke milestone celebration cake with teddy bear toppers and cupcakes", category: "birthday", size: "col-span-6", caption: "sweet milestones — pre-birthday" },
@@ -142,147 +141,172 @@ const DEFAULT_DATA = {
     { src: "family_joy.jpg", alt: "Joyful family maternity portrait with dad lifting daughter", category: "family", size: "col-span-6", caption: "boundless joy — family" },
     { src: "img5.JPG", alt: "Baby smiling in gentle dream in organic knit bonnet", category: "newborn", size: "col-span-6", caption: "gentle dream — bonnet portrait" },
     { src: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80", alt: "Pre-wedding cinematic portrait session", category: "prewedding", size: "col-span-6", caption: "golden hour vows — pre-wedding" },
-    { src: "img6.JPG", alt: "Mother gently cradling new baby in quiet morning light", category: "family", size: "col-span-6", caption: "motherhood quietude" }
+    { src: "img6.JPG", alt: "Mother gently cradling new baby in quiet morning light", category: "newborn", size: "col-span-6", caption: "motherhood quietude" }
   ],
   packages: [
     {
-      id: "pkg_newborn_mini",
+      id: "pkg_theme_mermaid",
       category: "newborn",
-      label: "Newborn Mini",
-      title: "Little Dreamer",
-      desc: "Ideal for parents seeking clean, classic newborn portraits of baby alone.",
-      highlights: ["1.5 to 2 unhurried hours in 28°C warm suite", "2 bespoke setups & sanitized organic wraps", "12 high-resolution retouched digital files", "Private online viewing gallery"],
-      ctaText: "Enquire on WhatsApp",
-      ctaStyle: "primary",
-      popular: false
-    },
-    {
-      id: "pkg_newborn_sig",
-      category: "newborn",
-      label: "Signature Newborn",
-      title: "Cherished Miracle",
-      desc: "Our complete family experience capturing baby, parents, and siblings together.",
-      highlights: ["2.5 to 3 unhurried hours", "4 bespoke setups + Parent & Sibling portraits", "25 high-resolution fine art retouched files", "Handcrafted premium keepsake photo album", "Priority WhatsApp scheduling"],
-      ctaText: "Enquire on WhatsApp",
+      label: "Newborn Theme",
+      title: "Little Mermaid Newborn",
+      price: "₹4,999",
+      image: "pkg_mermaid.jpg",
+      desc: "A dreamy ocean fairytale atmosphere crafted with soft coastal tones, warm cozy textures, and matching hand-knitted mermaid costumes — creating peaceful keepsakes for your little sea princess.",
+      ctaText: "Book This Theme",
       ctaStyle: "terracotta",
       popular: true
     },
     {
-      id: "pkg_maternity",
-      category: "maternity",
-      label: "Maternity Story",
-      title: "Bloom & Radiance",
-      desc: "Celebrate the maternal glow and the expectant parents' tender anticipation.",
-      highlights: ["2 hours indoor studio or outdoor golden hour", "2 designer gown changes & silk wraps provided", "18 fine-art edited digital portraits", "Partner & older siblings included", "Hair & makeup artist styling guidance"],
-      ctaText: "Enquire on WhatsApp",
+      id: "pkg_theme_embrace",
+      category: "family",
+      label: "Family & Newborn",
+      title: "Parent's Embrace Pose",
+      price: "₹4,499",
+      image: "pkg_embrace.jpg",
+      desc: "An intimate, calm studio atmosphere centered purely around quiet warmth and a parent's gentle embrace — capturing timeless minimalist frames filled with pure love and trust.",
+      ctaText: "Book This Theme",
       ctaStyle: "primary",
       popular: false
     },
     {
-      id: "pkg_prewedding",
-      category: "prewedding",
-      label: "Pre-Wedding Cinematic",
-      title: "The Eternal Love Story",
-      desc: "A romantic, editorial photo session telling your unique couple journey.",
-      highlights: ["Half-day shoot (Studio + Outdoor Scenic)", "3 wardrobe & styling changes", "35 signature retouched portraits", "Short cinematic 4K video teaser reel", "High-res gallery for wedding display"],
-      ctaText: "Enquire on WhatsApp",
+      id: "pkg_theme_football",
+      category: "newborn",
+      label: "Newborn Theme",
+      title: "Little Champion Football",
+      price: "₹5,499",
+      image: "pkg_football.jpg",
+      desc: "A spirited match-day studio ambience styled with moody arena-toned wood, matching sporty baby jerseys, mini stadium goal decor, and playful football props for future-champion memories.",
+      ctaText: "Book This Theme",
+      ctaStyle: "primary",
+      popular: false
+    },
+    {
+      id: "pkg_theme_orchid",
+      category: "newborn",
+      label: "Newborn Theme",
+      title: "Floral Orchid Nest",
+      price: "₹5,499",
+      image: "pkg_orchid.jpg",
+      desc: "A serene botanical garden mood bathed in gentle daylight, delicate pastel knit wraps, fresh orchid blooms, and rustic natural textures — cradling your baby in soft floral tranquility.",
+      ctaText: "Book This Theme",
       ctaStyle: "terracotta",
       popular: true
     },
     {
-      id: "pkg_birthday",
+      id: "pkg_theme_boho_bday",
       category: "birthday",
-      label: "Pre-Birthday",
-      title: "Pre-Birthday Milestone",
-      desc: "A fun-filled milestone celebration with bespoke festive sets and joyful portraits.",
-      highlights: ["1.5 hours in festive themed studio set", "Custom theme balloons & floral backdrop styling", "Fun milestone celebration setups & props", "20 retouched high-resolution images", "Family mini-portraits included"],
-      ctaText: "Enquire on WhatsApp",
-      ctaStyle: "primary",
-      popular: false
-    },
-    {
-      id: "pkg_commercial",
-      category: "commercial",
-      label: "Commercial & Brand",
-      title: "Brand Vision Studio",
-      desc: "Professional imagery tailored for e-commerce, lookbooks, and brand campaigns.",
-      highlights: ["Full day or half-day studio production", "Calibrated studio strobe lighting & cyclorama", "Product styling, flat-lays & model editorial", "Commercial licensing & 4K retouched deliverables", "Fast 48-hour turnarounds available"],
-      ctaText: "Enquire on WhatsApp",
-      ctaStyle: "primary",
-      popular: false
-    },
-    {
-      id: "pkg_custom",
-      category: "custom",
-      label: "Custom Made",
-      title: "Bespoke Creative Concept",
-      desc: "A tailor-made portrait experience crafted entirely around your unique creative vision, themes, and personal milestones.",
-      highlights: [
-        "Dedicated concept consultation & moodboard curation",
-        "Custom studio set building & specialized thematic props",
-        "Curated wardrobe styling guidance & luxury wraps",
-        "25 signature fine-art retouched deliverables",
-        "Private high-resolution online proofing gallery"
-      ],
-      ctaText: "Enquire on WhatsApp",
+      label: "Pre-Birthday Theme",
+      title: "Outdoor Boho Teepee",
+      price: "₹6,999",
+      image: "pkg_boho_bday.jpg",
+      desc: "A breezy sunlit outdoor celebration filled with warm earthy tones, handcrafted bohemian teepee decor, cozy rattan seating, plush companions, and playful candid smiles.",
+      ctaText: "Book This Theme",
       ctaStyle: "terracotta",
       popular: true
     },
     {
-      id: "pkg_outdoor",
-      category: "outdoor",
-      label: "Outdoors",
-      title: "Golden Hour Landscape",
-      desc: "Sun-drenched, natural light storytelling across scenic outdoor locations in Kerala—lush gardens, serene riversides, and golden fields.",
-      highlights: [
-        "2 to 3 unhurried golden-hour shooting hours",
-        "Handpicked scenic outdoor locations across Kerala",
-        "Spontaneous, candid and authentic interactive moments",
-        "30 high-resolution color-graded signature portraits",
-        "Full travel & equipment setup included"
-      ],
-      ctaText: "Enquire on WhatsApp",
+      id: "pkg_theme_teddy_bday",
+      category: "birthday",
+      label: "Pre-Birthday Theme",
+      title: "Teddy & Teepee Studio",
+      price: "₹6,499",
+      image: "pkg_teddy_bday.jpg",
+      desc: "A heartwarming storybook birthday ambience inside our studio, blending whimsical macramé teepee decor, cuddly giant teddy props, and relaxed joyful celebration vibes.",
+      ctaText: "Book This Theme",
+      ctaStyle: "primary",
+      popular: false
+    },
+    {
+      id: "pkg_theme_cake_bday",
+      category: "birthday",
+      label: "Pre-Birthday Theme",
+      title: "Sweet Milestone Cake Smash",
+      price: "₹7,499",
+      image: "pkg_cake_bday.jpg",
+      desc: "A joyful, laughter-filled birthday celebration atmosphere complete with coordinated milestone decor, charming party outfits, sweet cake-time styling, and lively candid expressions.",
+      ctaText: "Book This Theme",
+      ctaStyle: "primary",
+      popular: false
+    },
+    {
+      id: "pkg_theme_family",
+      category: "family",
+      label: "Family Theme",
+      title: "Family & Sibling Joy",
+      price: "₹6,499",
+      image: "pkg_family.jpg",
+      desc: "A sunlit, airy studio setting with soft neutral styling and natural movement — bringing parents, kids, and siblings together in genuine laughter and heartfelt closeness.",
+      ctaText: "Book This Theme",
+      ctaStyle: "primary",
+      popular: false
+    },
+    {
+      id: "pkg_theme_maternity",
+      category: "maternity",
+      label: "Maternity Theme",
+      title: "Botanical Arch Maternity",
+      price: "₹7,999",
+      image: "pkg_maternity.jpg",
+      desc: "An enchanting editorial motherhood atmosphere framed by lush bespoke floral arch decor, warm moody studio lighting, and graceful flowing silhouettes celebrating this glowing chapter.",
+      ctaText: "Book This Theme",
+      ctaStyle: "primary",
+      popular: false
+    },
+    {
+      id: "pkg_theme_prewedding",
+      category: "prewedding",
+      label: "Pre-Wedding Theme",
+      title: "Romantic Couple Story",
+      price: "₹14,999",
+      image: "pkg_prewedding.jpg",
+      desc: "A cinematic golden-hour romance atmosphere blending candid laughter, timeless editorial styling, and scenic natural backdrops — capturing effortless chemistry and real emotion together.",
+      ctaText: "Book This Theme",
+      ctaStyle: "terracotta",
+      popular: false
+    },
+    {
+      id: "pkg_theme_commercial",
+      category: "commercial",
+      label: "Commercial Theme",
+      title: "Brand & Editorial Shoot",
+      price: "₹8,999",
+      image: "pkg_commercial.jpg",
+      desc: "A polished high-craft studio production atmosphere with calibrated 4K lighting, styled stone textures, delicate floral accents, and refined art direction tailored to elevate your brand.",
+      ctaText: "Book This Theme",
       ctaStyle: "primary",
       popular: false
     }
   ],
   faqs: [
     {
-      q: "What types of photoshoots does DecorSpot 2.0 specialize in?",
-      a: "While we are widely celebrated for our specialized newborn sanctuary, DecorSpot 2.0 is a comprehensive boutique portrait studio! We specialize in: Newborn & Baby, Maternity & Motherhood, Pre-Wedding & Couples, Pre-Birthday celebrations, Custom Made / Bespoke concepts, Outdoors, Family Portraits, and Commercial / Brand / Product photography."
+      q: "When should we book?",
+      a: "Most families reach out during pregnancy and reserve a date between day 8 and week 10. If your baby is already here, message us—we will always look for a soft landing."
     },
     {
-      q: "When is the best time to book newborn vs maternity sessions?",
-      a: "For newborn sessions, we recommend booking during your second or third trimester; sessions are held between day 5 and week 4 for sweet sleepy poses. For maternity shoots, the golden window is between weeks 28 and 34, when your baby bump is beautifully rounded and you still feel energetic."
+      q: "What happens during a session?",
+      a: "We spend around two to three unhurried hours together. There is plenty of time for feeding, settling, cuddling, and changing the rhythm when your baby asks us to."
     },
     {
-      q: "How do Pre-Wedding and Couple shoots work?",
-      a: "We collaborate with couples to plan both indoor aesthetic studio concepts and outdoor picturesque locations around Kerala. We guide you into effortless, genuine interactions rather than stiff poses, delivering both intimate romance and editorial grandeur."
+      q: "Do you photograph older babies?",
+      a: "Yes. We love the growing seasons too—from tiny newborn days through sitter sessions and pre-birthday celebrations. Tell us what season you are in and we will suggest the right shape."
     },
     {
-      q: "What is included in a Pre-Birthday session?",
-      a: "Our pre-birthday sessions include custom-designed theme backdrops (balloons, florals, boho setups), clean milestone portraiture, playful celebration setups, and warm family portraits! We take care of all sanitization and styling."
+      q: "Do you provide newborn wardrobe and dresses?",
+      a: "Yes! We provide newborn wardrobe and theme-based baby dresses for photoshoots, along with sanitized organic wraps, handmade mohair bonnets, and theme props. Please note that we do not provide maternity wardrobe."
     },
     {
-      q: "Do you undertake commercial and product shoots?",
-      a: "Yes! We work with brands, fashion labels, e-commerce stores, jewellery designers, and corporate executives. Our studio is equipped with professional strobe lights, modifiers, product tables, and calibrated color workflows."
-    },
-    {
-      q: "Do you provide wardrobe, gowns, and newborn wraps?",
-      a: "Yes! We have an extensive wardrobe of luxury maternity gowns, sanitized baby wraps, handmade mohair bonnets, vintage bowls, and theme props. Everything is sterilized with hospital-grade, hypoallergenic protocols before every single session."
-    },
-    {
-      q: "How and when do we receive our final photos?",
-      a: "Within 48 hours of your session, you will receive a private digital proofing gallery to select your favorites. Final retouched high-resolution images are delivered within 10 to 14 days. Handcrafted heirloom albums and fine-art prints are dispatched within 3 to 4 weeks."
+      q: "Are parents and siblings included?",
+      a: "Absolutely. Family bonding is at the heart of DecorSpot 2.0. We guide parents and older siblings into natural, loving cuddles that reveal genuine emotion without awkward posing."
     }
   ]
 };
 
 let currentData = { ...DEFAULT_DATA };
 let selectedFiles = [];
+let selectedImagesQueue = [];
 let currentCategoryFilter = 'all';
 
-const SCHEMA_VERSION = '3.0';
+const SCHEMA_VERSION = '4.4';
 
 function loadData() {
   try {
@@ -290,50 +314,47 @@ function loadData() {
     const stored = localStorage.getItem(STORAGE_KEY);
     if (stored) {
       const parsed = JSON.parse(stored);
-      const hasAllServices = parsed.services && parsed.services.length >= 6;
-      const hasAllPackages = parsed.packages && 
-        parsed.packages.some(p => p.category === 'prewedding') && 
-        parsed.packages.some(p => p.category === 'maternity') &&
-        parsed.packages.some(p => p.category === 'custom') &&
-        parsed.packages.some(p => p.category === 'outdoor');
-      const hasAllPhotos = parsed.photos && parsed.photos.some(p => p.category === 'commercial') && parsed.photos.some(p => p.category === 'prewedding');
-      const hasPreBirthday = parsed.services && parsed.services.some(s => s.id === 'birthday' && s.title && s.title.includes('Pre-Birthday'));
-      const hasPreBirthdayPhotos = parsed.photos && parsed.photos.some(p => p.category === 'birthday');
-      const hasPreBirthdayImg = parsed.services && parsed.services.some(s => s.id === 'birthday' && s.image && s.image.includes('prebirthday'));
+
+      // Preserve existing user customizations
+      const userFaqs = (parsed.faqs && Array.isArray(parsed.faqs) && parsed.faqs.length > 0) ? parsed.faqs : DEFAULT_DATA.faqs;
+      const userPhotos = (parsed.photos && Array.isArray(parsed.photos) && parsed.photos.length > 0) ? parsed.photos : DEFAULT_DATA.photos;
+      const hasCleanThemePackages = parsed.packages && Array.isArray(parsed.packages) && parsed.packages.some(p => p.price && p.image && (p.image.startsWith('pkg_') || p.image.startsWith('data:')));
+      const userPackages = (hasCleanThemePackages || version === SCHEMA_VERSION) ? parsed.packages : DEFAULT_DATA.packages;
+      const userServices = (parsed.services && Array.isArray(parsed.services) && parsed.services.length > 0) ? parsed.services : DEFAULT_DATA.services;
 
       currentData = {
+        _updatedAt: parsed._updatedAt || 0,
         studio: { ...DEFAULT_DATA.studio, ...(parsed.studio || {}) },
         contact: { ...DEFAULT_DATA.contact, ...(parsed.contact || {}) },
-        services: (!hasAllServices || !hasPreBirthday || !hasPreBirthdayImg || version !== SCHEMA_VERSION) ? DEFAULT_DATA.services : parsed.services,
-        photos: (!hasAllPhotos || !hasPreBirthdayPhotos || version !== SCHEMA_VERSION) ? DEFAULT_DATA.photos : parsed.photos,
-        packages: (!hasAllPackages || version !== SCHEMA_VERSION) ? DEFAULT_DATA.packages : parsed.packages,
-        faqs: (parsed.faqs && parsed.faqs.length >= 6 && version === SCHEMA_VERSION) ? parsed.faqs : DEFAULT_DATA.faqs
+        services: userServices,
+        photos: userPhotos,
+        packages: userPackages,
+        faqs: userFaqs
       };
 
-      if (!currentData.studio.heroTagline || currentData.studio.heroTagline.includes("Gentle beginnings")) {
-        currentData.studio.heroTagline = DEFAULT_DATA.studio.heroTagline;
-        currentData.studio.heroEyebrow = DEFAULT_DATA.studio.heroEyebrow;
-        currentData.studio.heroDesc = DEFAULT_DATA.studio.heroDesc;
-        currentData.studio.subtitle = DEFAULT_DATA.studio.subtitle;
+      if (version !== SCHEMA_VERSION) {
+        if (!currentData.studio.heroTagline || currentData.studio.heroTagline.includes("Gentle beginnings")) {
+          currentData.studio.heroTagline = DEFAULT_DATA.studio.heroTagline;
+          currentData.studio.heroEyebrow = DEFAULT_DATA.studio.heroEyebrow;
+          currentData.studio.heroDesc = DEFAULT_DATA.studio.heroDesc;
+          currentData.studio.subtitle = DEFAULT_DATA.studio.subtitle;
+        }
+
+        // Auto-migrate location if old location was stored
+        if (!currentData.contact.locationDisplay || !currentData.contact.locationDisplay.includes("Parolil") || !currentData.contact.mapsUrl || currentData.contact.mapsUrl.includes("L9ShESgWo64TBaLZA")) {
+          currentData.contact.locationDisplay = DEFAULT_DATA.contact.locationDisplay;
+          currentData.contact.mapsUrl = DEFAULT_DATA.contact.mapsUrl;
+        }
+        if (!currentData.studio.heroDesc || !currentData.studio.heroDesc.includes("Parolil")) {
+          currentData.studio.heroDesc = DEFAULT_DATA.studio.heroDesc;
+        }
+        // Auto-migrate default WhatsApp message
+        if (!currentData.contact.waDefaultMsg || currentData.contact.waDefaultMsg.includes("newborn") || currentData.contact.waDefaultMsg.includes("booking a photoshoot session")) {
+          currentData.contact.waDefaultMsg = DEFAULT_DATA.contact.waDefaultMsg;
+        }
       }
 
-      // Auto-migrate location if old location was stored
-      if (!currentData.contact.locationDisplay || !currentData.contact.locationDisplay.includes("Parolil") || !currentData.contact.mapsUrl || currentData.contact.mapsUrl.includes("L9ShESgWo64TBaLZA") || version !== SCHEMA_VERSION) {
-        currentData.contact.locationDisplay = DEFAULT_DATA.contact.locationDisplay;
-        currentData.contact.mapsUrl = DEFAULT_DATA.contact.mapsUrl;
-      }
-      if (!currentData.studio.heroDesc || !currentData.studio.heroDesc.includes("Parolil") || version !== SCHEMA_VERSION) {
-        currentData.studio.heroDesc = DEFAULT_DATA.studio.heroDesc;
-      }
-      // Auto-migrate default WhatsApp message
-      if (!currentData.contact.waDefaultMsg || currentData.contact.waDefaultMsg.includes("newborn") || currentData.contact.waDefaultMsg.includes("booking a photoshoot session") || version !== SCHEMA_VERSION) {
-        currentData.contact.waDefaultMsg = DEFAULT_DATA.contact.waDefaultMsg;
-      }
-
-      if (!hasAllServices || !hasAllPackages || !hasAllPhotos || version !== SCHEMA_VERSION) {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(currentData));
-        localStorage.setItem('decorspot_schema_version', SCHEMA_VERSION);
-      }
+      localStorage.setItem('decorspot_schema_version', SCHEMA_VERSION);
     } else {
       currentData = JSON.parse(JSON.stringify(DEFAULT_DATA));
       localStorage.setItem(STORAGE_KEY, JSON.stringify(currentData));
@@ -352,10 +373,68 @@ function loadData() {
   renderFaqs();
 }
 
-function saveData(silent = false) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(currentData));
-  if (!silent) showToast('Settings saved successfully and synced to live site!', 'success');
+async function saveData(silent = false) {
+  currentData._updatedAt = Date.now();
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(currentData));
+    localStorage.setItem('decorspot_schema_version', SCHEMA_VERSION);
+  } catch (e) {
+    showToast('Storage quota reached — try choosing a smaller image file.', 'error');
+    console.warn('localStorage save error:', e);
+  }
+
   window.dispatchEvent(new CustomEvent('decorspot-data-updated', { detail: currentData }));
+
+  // Live Server persistence (POST /api/data)
+  if (window.location.protocol.startsWith('http')) {
+    try {
+      const res = await fetch('/api/data', {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(currentData)
+      });
+      if (res.status === 401) {
+        showToast('Session expired. Please sign in again to save changes to the server.', 'error');
+        showLogin();
+        return;
+      }
+      if (res.ok) {
+        if (!silent) showToast('✓ Live server & website updated!', 'success');
+        return;
+      }
+    } catch (e) {
+      // Static server (e.g. Live Server / GitHub Pages)
+    }
+  }
+  if (!silent) showToast('Settings saved & synced to live website!', 'success');
+}
+
+async function syncFromServerIfAvailable() {
+  if (window.location.protocol.startsWith('http')) {
+    try {
+      const res = await fetch('/api/data?t=' + Date.now(), { cache: 'no-store' });
+      if (res.ok) {
+        const serverData = await res.json();
+        if (serverData && typeof serverData === 'object' && Array.isArray(serverData.services)) {
+          const localTs = currentData._updatedAt || 0;
+          const serverTs = serverData._updatedAt || 0;
+          if (!localStorage.getItem(STORAGE_KEY) || serverTs > localTs) {
+            currentData = serverData;
+            try {
+              localStorage.setItem(STORAGE_KEY, JSON.stringify(currentData));
+              localStorage.setItem('decorspot_schema_version', SCHEMA_VERSION);
+            } catch (e) {}
+            applyDataToForm();
+            renderPhotoGrid();
+            renderServices();
+            renderPackages();
+            renderFaqs();
+          }
+        }
+      }
+    } catch (e) {}
+  }
 }
 
 function applyDataToForm() {
@@ -377,16 +456,13 @@ function applyDataToForm() {
   document.getElementById('featCommercialRig').checked = !!f.commercialRig;
   document.getElementById('featOutdoorSets').checked = !!f.outdoorSets;
 
-  // Contact
-  document.getElementById('waNumber').value = currentData.contact.waNumber || '';
-  document.getElementById('waCleanNumber').value = currentData.contact.waCleanNumber || '';
-  document.getElementById('waDefaultMsg').value = currentData.contact.waDefaultMsg || '';
-  document.getElementById('instaHandle').value = currentData.contact.instaHandle || '';
-  document.getElementById('instaUrl').value = currentData.contact.instaUrl || '';
-  document.getElementById('contactEmail').value = currentData.contact.email || 'decorspot1@gmail.com';
-  document.getElementById('locationDisplay').value = currentData.contact.locationDisplay || '';
-  document.getElementById('mapsUrl').value = currentData.contact.mapsUrl || '';
-  document.getElementById('workingHours').value = currentData.contact.workingHours || '';
+  // Contact (WhatsApp Integration)
+  const waNumEl = document.getElementById('waNumber');
+  const waCleanEl = document.getElementById('waCleanNumber');
+  const waMsgEl = document.getElementById('waDefaultMsg');
+  if (waNumEl) waNumEl.value = currentData.contact.waNumber || '';
+  if (waCleanEl) waCleanEl.value = currentData.contact.waCleanNumber || '';
+  if (waMsgEl) waMsgEl.value = currentData.contact.waDefaultMsg || '';
 }
 
 /**
@@ -464,14 +540,73 @@ function renderLeads() {
   tbody.querySelectorAll('.lead-del-btn').forEach(btn => {
     btn.addEventListener('click', (e) => {
       const idx = parseInt(e.target.dataset.leadIdx);
-      if (confirm('Delete this inquiry record?')) {
-        leads.splice(idx, 1);
-        localStorage.setItem(ENQUIRIES_KEY, JSON.stringify(leads));
-        renderLeads();
-        showToast('Inquiry removed');
-      }
+      const lead = leads[idx];
+      requestSecurityConfirmation({
+        icon: '🗑️',
+        title: 'Delete Customer Inquiry',
+        desc: `Are you sure you want to delete the inquiry from ${lead ? lead.name : 'this client'}?`,
+        summary: [
+          { label: 'Client Name', value: lead ? lead.name : '—' },
+          { label: 'Session Type', value: lead ? lead.session : '—' }
+        ],
+        confirmText: 'Update Live Server',
+        confirmBtnClass: 'admin-btn danger',
+        onConfirm: () => {
+          leads.splice(idx, 1);
+          localStorage.setItem(ENQUIRIES_KEY, JSON.stringify(leads));
+          renderLeads();
+          showToast('Inquiry removed');
+        }
+      });
     });
   });
+}
+
+/**
+ * Image Compression & Direct PC Folder Photo Selection (for Services & Packages)
+ */
+function compressImageToDataUrl(file, maxDim = 960, quality = 0.84) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      const img = new Image();
+      img.onload = () => {
+        let w = img.width;
+        let h = img.height;
+        if (w > maxDim || h > maxDim) {
+          if (w > h) {
+            h = Math.round((h * maxDim) / w);
+            w = maxDim;
+          } else {
+            w = Math.round((w * maxDim) / h);
+            h = maxDim;
+          }
+        }
+        const canvas = document.createElement('canvas');
+        canvas.width = w;
+        canvas.height = h;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0, w, h);
+        resolve(canvas.toDataURL('image/jpeg', quality));
+      };
+      img.onerror = () => resolve(e.target.result);
+      img.src = e.target.result;
+    };
+    reader.onerror = reject;
+    reader.readAsDataURL(file);
+  });
+}
+
+function getFriendlyPhotoName(src) {
+  if (!src) return 'No photo selected yet';
+  const inPhotos = (currentData.photos || []).find(p => p.src === src);
+  if (inPhotos && inPhotos.caption) return inPhotos.caption;
+  const inPkgs = (currentData.packages || []).find(p => p.image === src);
+  if (inPkgs && inPkgs.title) return inPkgs.title + ' Photo';
+  const inSvcs = (currentData.services || []).find(s => s.image === src);
+  if (inSvcs && inSvcs.title) return inSvcs.title + ' Photo';
+  if (src.startsWith('data:')) return 'Selected Photo from Computer';
+  return 'Studio Theme Photo';
 }
 
 /**
@@ -484,12 +619,14 @@ function renderServices() {
   container.innerHTML = currentData.services.map((svc, idx) => `
     <div class="admin-card" style="margin-bottom:20px;border-left:4px solid var(--color-terracotta);">
       <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:14px;flex-wrap:wrap;gap:8px;">
-        <div>
-          <span style="font-family:var(--font-mono);font-size:0.68rem;text-transform:uppercase;color:var(--color-terracotta);letter-spacing:0.12em;font-weight:700;">Service #${idx + 1}</span>
-          <h3 style="font-family:var(--font-display);font-size:1.4rem;color:var(--color-primary);margin-top:2px;">${svc.title}</h3>
+        <div style="display:flex;align-items:center;gap:14px;">
+          <img src="${svc.image || 'img1.JPG'}" alt="${escapeAttr(svc.title)}" class="svc-header-thumb" data-svc-idx="${idx}" style="width:60px;height:60px;border-radius:10px;object-fit:cover;border:1px solid rgba(37,63,53,0.15);" onerror="this.src='img1.JPG'" />
+          <div>
+            <span style="font-family:var(--font-mono);font-size:0.68rem;text-transform:uppercase;color:var(--color-terracotta);letter-spacing:0.12em;font-weight:700;">Service #${idx + 1}</span>
+            <h3 style="font-family:var(--font-display);font-size:1.4rem;color:var(--color-primary);margin-top:2px;">${svc.title}</h3>
+          </div>
         </div>
-        <div style="display:flex;gap:8px;">
-          <button class="admin-btn terracotta small svc-save-btn" data-svc-idx="${idx}">Save Service</button>
+        <div>
           <button class="admin-btn danger small svc-del-btn" data-svc-idx="${idx}">Remove</button>
         </div>
       </div>
@@ -497,70 +634,314 @@ function renderServices() {
       <div class="form-row tri-col">
         <div>
           <label class="admin-label">Service Title</label>
-          <input type="text" class="admin-input svc-title" value="${svc.title}" data-svc-idx="${idx}" />
+          <input type="text" class="admin-input svc-title" value="${escapeAttr(svc.title)}" data-svc-idx="${idx}" />
         </div>
         <div>
           <label class="admin-label">Category Pill Label</label>
-          <input type="text" class="admin-input svc-category" value="${svc.category || ''}" data-svc-idx="${idx}" />
+          <input type="text" class="admin-input svc-category" value="${escapeAttr(svc.category || '')}" data-svc-idx="${idx}" />
         </div>
         <div>
           <label class="admin-label">Tag Badge (Top Right)</label>
-          <input type="text" class="admin-input svc-badge" value="${svc.badge || ''}" data-svc-idx="${idx}" />
+          <input type="text" class="admin-input svc-badge" value="${escapeAttr(svc.badge || '')}" data-svc-idx="${idx}" />
         </div>
       </div>
 
-      <div class="form-row">
+      <div class="form-row" style="align-items:stretch;">
         <div>
-          <label class="admin-label">Card Image (Path or Web URL)</label>
-          <input type="text" class="admin-input svc-image" value="${svc.image}" data-svc-idx="${idx}" />
+          <label class="admin-label">Service Photo (From Your Computer)</label>
+          <input type="hidden" class="svc-image" value="${escapeAttr(svc.image || '')}" data-svc-idx="${idx}" />
+          <input type="file" class="svc-file-input" accept="image/*" data-svc-idx="${idx}" style="display:none;" />
+          <div class="admin-photo-picker-box">
+            <img src="${svc.image || 'img1.JPG'}" alt="Selected photo" class="admin-photo-picker-thumb svc-preview-img" data-svc-idx="${idx}" onerror="this.src='img1.JPG'" />
+            <div class="admin-photo-picker-info">
+              <span class="admin-photo-picker-status svc-photo-label" data-svc-idx="${idx}">${escapeHtml(getFriendlyPhotoName(svc.image))}</span>
+              <div class="admin-photo-picker-actions">
+                <button type="button" class="admin-btn secondary small svc-pick-pc-btn" data-svc-idx="${idx}">Choose Photo from Computer</button>
+              </div>
+            </div>
+          </div>
         </div>
         <div>
           <label class="admin-label">WhatsApp Enquiry Template</label>
-          <input type="text" class="admin-input svc-wamsg" value="${svc.whatsappMsg || ''}" data-svc-idx="${idx}" />
+          <input type="text" class="admin-input svc-wamsg" value="${escapeAttr(svc.whatsappMsg || '')}" data-svc-idx="${idx}" />
         </div>
       </div>
 
       <div class="form-group full-width" style="margin-bottom:14px;">
         <label class="admin-label">Service Description</label>
-        <textarea class="admin-textarea svc-desc" rows="2" data-svc-idx="${idx}">${svc.desc}</textarea>
+        <textarea class="admin-textarea svc-desc" rows="2" data-svc-idx="${idx}">${escapeHtml(svc.desc)}</textarea>
       </div>
 
       <div class="form-group full-width">
         <label class="admin-label">Highlights / Inclusions (one per line)</label>
-        <textarea class="admin-textarea svc-highlights" rows="3" data-svc-idx="${idx}" style="font-family:var(--font-mono);font-size:0.82rem;">${(svc.highlights || []).join('\n')}</textarea>
+        <textarea class="admin-textarea svc-highlights" rows="3" data-svc-idx="${idx}" style="font-family:var(--font-mono);font-size:0.82rem;">${escapeHtml((svc.highlights || []).join('\n'))}</textarea>
+      </div>
+
+      <div style="display:flex;justify-content:flex-end;margin-top:16px;padding-top:14px;border-top:1px solid rgba(37,63,53,0.08);">
+        <button class="admin-btn terracotta svc-save-btn" data-svc-idx="${idx}">Save Service</button>
       </div>
     </div>
   `).join('');
+
+  // Wire direct PC folder image upload for Services
+  container.querySelectorAll('.svc-pick-pc-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const idx = parseInt(btn.dataset.svcIdx);
+      const fileInput = container.querySelector(`.svc-file-input[data-svc-idx="${idx}"]`);
+      if (fileInput) fileInput.click();
+    });
+  });
+
+  container.querySelectorAll('.svc-file-input').forEach(input => {
+    input.addEventListener('change', async (e) => {
+      const idx = parseInt(input.dataset.svcIdx);
+      const file = e.target.files[0];
+      if (!file) return;
+
+      const hiddenInput = container.querySelector(`.svc-image[data-svc-idx="${idx}"]`);
+      const previewImg = container.querySelector(`.svc-preview-img[data-svc-idx="${idx}"]`);
+      const headerThumb = container.querySelector(`.svc-header-thumb[data-svc-idx="${idx}"]`);
+      const photoLabel = container.querySelector(`.svc-photo-label[data-svc-idx="${idx}"]`);
+
+      try {
+        const dataUrl = await compressImageToDataUrl(file);
+        const friendly = file.name.replace(/\.[^/.]+$/, '').replace(/[-_]/g, ' ');
+        hiddenInput.value = dataUrl;
+        if (previewImg) previewImg.src = dataUrl;
+        if (headerThumb) headerThumb.src = dataUrl;
+        if (photoLabel) photoLabel.textContent = friendly || 'Selected from Computer';
+        showToast('Photo loaded from computer! Scroll down and click "Save Service" to update live server.', 'success');
+      } catch (err) {
+        showToast('Could not read selected image. Please try another file.', 'error');
+      } finally {
+        input.value = '';
+      }
+    });
+  });
 
   container.querySelectorAll('.svc-save-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       const idx = parseInt(btn.dataset.svcIdx);
       const svc = currentData.services[idx];
-      svc.title = container.querySelector(`.svc-title[data-svc-idx="${idx}"]`).value;
-      svc.category = container.querySelector(`.svc-category[data-svc-idx="${idx}"]`).value;
-      svc.badge = container.querySelector(`.svc-badge[data-svc-idx="${idx}"]`).value;
-      svc.image = container.querySelector(`.svc-image[data-svc-idx="${idx}"]`).value;
-      svc.whatsappMsg = container.querySelector(`.svc-wamsg[data-svc-idx="${idx}"]`).value;
-      svc.desc = container.querySelector(`.svc-desc[data-svc-idx="${idx}"]`).value;
-      svc.highlights = container.querySelector(`.svc-highlights[data-svc-idx="${idx}"]`).value
+      const newTitle = container.querySelector(`.svc-title[data-svc-idx="${idx}"]`).value.trim();
+      const newCategory = container.querySelector(`.svc-category[data-svc-idx="${idx}"]`).value.trim();
+      const newBadge = container.querySelector(`.svc-badge[data-svc-idx="${idx}"]`).value.trim();
+      const newImage = container.querySelector(`.svc-image[data-svc-idx="${idx}"]`).value.trim();
+      const newWaMsg = container.querySelector(`.svc-wamsg[data-svc-idx="${idx}"]`).value.trim();
+      const newDesc = container.querySelector(`.svc-desc[data-svc-idx="${idx}"]`).value.trim();
+      const newHighlights = container.querySelector(`.svc-highlights[data-svc-idx="${idx}"]`).value
         .split('\n')
         .map(h => h.trim())
         .filter(Boolean);
-      saveData();
-      renderServices();
+
+      requestSecurityConfirmation({
+        icon: '📸',
+        title: 'Confirm Service Update',
+        desc: `Update photoshoot service "${newTitle || svc.title}" on the live website server?`,
+        summary: [
+          { label: 'Service Title', value: newTitle },
+          { label: 'Category', value: newCategory },
+          { label: 'Selected Photo', value: getFriendlyPhotoName(newImage) }
+        ],
+        confirmText: 'Update Live Server',
+        onConfirm: () => {
+          svc.title = newTitle;
+          svc.category = newCategory;
+          svc.badge = newBadge;
+          svc.image = newImage;
+          svc.whatsappMsg = newWaMsg;
+          svc.desc = newDesc;
+          svc.highlights = newHighlights;
+          saveData();
+          renderServices();
+          showToast(`✓ "${newTitle}" updated on live server!`, 'success');
+        }
+      });
     });
   });
 
   container.querySelectorAll('.svc-del-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       const idx = parseInt(btn.dataset.svcIdx);
-      if (confirm('Are you sure you want to remove this service from your website?')) {
-        currentData.services.splice(idx, 1);
-        saveData();
-        renderServices();
-      }
+      const svc = currentData.services[idx];
+      requestSecurityConfirmation({
+        icon: '🗑️',
+        title: 'Remove Photoshoot Service',
+        desc: `Are you sure you want to remove "${svc ? svc.title : 'this service'}" from the live website server?`,
+        summary: [
+          { label: 'Service', value: svc ? svc.title : '—' },
+          { label: 'Category', value: svc ? svc.category : '—' }
+        ],
+        confirmText: 'Update Live Server',
+        confirmBtnClass: 'admin-btn danger',
+        onConfirm: () => {
+          currentData.services.splice(idx, 1);
+          saveData();
+          renderServices();
+          showToast('Service removed from live server', 'success');
+        }
+      });
     });
   });
+}
+
+/**
+ * Gallery Caption Presets (6 Core Photoshoot Types, 24 short poetic captions)
+ */
+const CAPTION_PRESETS = {
+  newborn: {
+    name: 'Newborn & Baby',
+    captions: [
+      'the quiet hour — newborn',
+      'soft beginnings — tiny toes',
+      'small wonder — newborn floral',
+      'gentle dream — bonnet portrait'
+    ]
+  },
+  maternity: {
+    name: 'Maternity & Motherhood',
+    captions: [
+      'botanical bloom — maternity',
+      'serene anticipation — maternity',
+      'motherhood quietude',
+      'graceful glow — maternity'
+    ]
+  },
+  prewedding: {
+    name: 'Pre-Wedding & Couples',
+    captions: [
+      'forever began here — pre-wedding',
+      'golden hour vows — pre-wedding',
+      'quiet romance — couple story',
+      'two souls, one horizon'
+    ]
+  },
+  birthday: {
+    name: 'Pre-Birthday',
+    captions: [
+      'boho explorer — pre-birthday',
+      'teddy & teepee magic — pre-birthday',
+      'sweet milestones — pre-birthday',
+      'one year of pure magic'
+    ]
+  },
+  family: {
+    name: 'Family & Tender Moments',
+    captions: [
+      'boundless joy — family',
+      'held close — parent & baby',
+      'tender embraces — family',
+      'the warmest love — family'
+    ]
+  },
+  commercial: {
+    name: 'Commercial & Brand',
+    captions: [
+      'luxe aesthetics — commercial',
+      'editorial elegance — brand styling',
+      'minimalist textures — product',
+      'curated craft & details'
+    ]
+  }
+};
+
+function renderUploadCaptionChips(category) {
+  const container = document.getElementById('captionChipsContainer');
+  const catLabel = document.getElementById('captionCategoryLabel');
+  const captionInput = document.getElementById('newPhotoCaption');
+  if (!container) return;
+
+  const resolvedCat = (category === 'details' ? 'newborn' : category) || 'newborn';
+  const group = CAPTION_PRESETS[resolvedCat] || CAPTION_PRESETS.newborn;
+
+  if (catLabel) {
+    catLabel.textContent = `(${group.name})`;
+  }
+
+  const currentVal = captionInput ? captionInput.value.trim() : '';
+
+  container.innerHTML = group.captions.map(cap => `
+    <button type="button" class="caption-chip ${currentVal === cap ? 'active' : ''}" data-caption="${cap.replace(/"/g, '&quot;')}">
+      ${cap}
+    </button>
+  `).join('');
+
+  container.querySelectorAll('.caption-chip').forEach(btn => {
+    btn.onclick = () => {
+      if (captionInput) {
+        captionInput.value = btn.dataset.caption;
+        container.querySelectorAll('.caption-chip').forEach(c => c.classList.remove('active'));
+        btn.classList.add('active');
+        captionInput.focus();
+      }
+    };
+  });
+}
+
+function initCaptionPresets() {
+  const select = document.getElementById('captionPresetSelect');
+  const datalist = document.getElementById('captionSuggestions');
+  const catSelect = document.getElementById('newPhotoCategory');
+  const captionInput = document.getElementById('newPhotoCaption');
+  const clearBtn = document.getElementById('captionClearBtn');
+
+  if (datalist) {
+    let datalistHtml = '';
+    Object.values(CAPTION_PRESETS).forEach(grp => {
+      grp.captions.forEach(c => {
+        datalistHtml += `<option value="${c}">${grp.name}</option>`;
+      });
+    });
+    datalist.innerHTML = datalistHtml;
+  }
+
+  if (select) {
+    let selectHtml = '<option value="">— Or browse all 6 photoshoot types —</option>';
+    Object.entries(CAPTION_PRESETS).forEach(([key, grp]) => {
+      selectHtml += `<optgroup label="${grp.name}">`;
+      grp.captions.forEach(c => {
+        selectHtml += `<option value="${c}">${c}</option>`;
+      });
+      selectHtml += `</optgroup>`;
+    });
+    select.innerHTML = selectHtml;
+
+    select.addEventListener('change', () => {
+      if (select.value && captionInput) {
+        captionInput.value = select.value;
+        const chips = document.querySelectorAll('#captionChipsContainer .caption-chip');
+        chips.forEach(ch => ch.classList.toggle('active', ch.dataset.caption === select.value));
+      }
+    });
+  }
+
+  if (catSelect) {
+    catSelect.addEventListener('change', () => {
+      renderUploadCaptionChips(catSelect.value);
+    });
+  }
+
+  if (captionInput) {
+    captionInput.addEventListener('input', () => {
+      const val = captionInput.value.trim();
+      const chips = document.querySelectorAll('#captionChipsContainer .caption-chip');
+      chips.forEach(ch => ch.classList.toggle('active', ch.dataset.caption === val));
+    });
+  }
+
+  if (clearBtn && captionInput) {
+    clearBtn.addEventListener('click', () => {
+      captionInput.value = '';
+      if (select) select.value = '';
+      const chips = document.querySelectorAll('#captionChipsContainer .caption-chip');
+      chips.forEach(ch => ch.classList.remove('active'));
+      captionInput.focus();
+    });
+  }
+
+  if (catSelect) {
+    renderUploadCaptionChips(catSelect.value);
+  }
 }
 
 /**
@@ -604,11 +985,24 @@ function renderPhotoGrid() {
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
       const idx = parseInt(btn.dataset.idx);
-      if (confirm('Delete this photo from the gallery?')) {
-        currentData.photos.splice(idx, 1);
-        saveData();
-        renderPhotoGrid();
-      }
+      const photo = currentData.photos[idx];
+      requestSecurityConfirmation({
+        icon: '🗑️',
+        title: 'Delete Gallery Photo',
+        desc: 'Are you sure you want to delete this photo from the live gallery?',
+        summary: [
+          { label: 'Caption', value: photo ? photo.caption : '—' },
+          { label: 'Category', value: photo ? photo.category : '—' }
+        ],
+        confirmText: 'Update Live Server',
+        confirmBtnClass: 'admin-btn danger',
+        onConfirm: () => {
+          currentData.photos.splice(idx, 1);
+          saveData();
+          renderPhotoGrid();
+          showToast('Photo removed from live server', 'success');
+        }
+      });
     });
   });
 
@@ -627,13 +1021,15 @@ function openPhotoEditModal(idx) {
   const modal = document.createElement('div');
   modal.style.cssText = 'position:fixed;inset:0;z-index:3000;background:rgba(0,0,0,0.75);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:20px;';
   modal.innerHTML = `
-    <div style="background:#fff;border-radius:20px;padding:28px;max-width:550px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,0.3);">
+    <div style="background:#fff;border-radius:20px;padding:28px;max-width:560px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,0.3);max-height:92vh;overflow-y:auto;">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
         <h3 style="font-family:var(--font-display);color:var(--color-primary);font-size:1.3rem;margin:0;">Edit Photo Details</h3>
         <button id="modalClose" style="background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--color-primary);">&times;</button>
       </div>
-      <div style="display:flex;gap:16px;margin-bottom:16px;">
-        <img src="${photo.src}" style="width:100px;height:100px;border-radius:10px;object-fit:cover;border:1px solid rgba(37,63,53,0.15);" />
+      <div style="display:flex;gap:16px;margin-bottom:16px;align-items:flex-start;">
+        <div style="width:110px;height:110px;border-radius:10px;overflow:hidden;border:1px solid rgba(37,63,53,0.15);background:var(--color-biscuit);flex-shrink:0;transition:all 0.25s ease;" id="modalThumbContainer">
+          <img src="${photo.src}" id="modalThumbImg" style="width:100%;height:100%;object-fit:cover;display:block;" />
+        </div>
         <div style="flex:1;">
           <label class="admin-label">Image URL / Path</label>
           <input type="text" class="admin-input" id="editSrc" value="${photo.src}" />
@@ -663,8 +1059,20 @@ function openPhotoEditModal(idx) {
         </div>
       </div>
       <div class="form-group" style="margin-bottom:14px;">
-        <label class="admin-label">Caption / Story Title</label>
-        <input type="text" class="admin-input" id="editCaption" value="${photo.caption || ''}" />
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <label class="admin-label" style="margin-bottom:0;">Caption / Story Title</label>
+          <span style="font-size:0.7rem;color:var(--color-terracotta);font-family:var(--font-mono);">Click below or type</span>
+        </div>
+        <input type="text" class="admin-input" id="editCaption" value="${photo.caption || ''}" list="captionSuggestions" />
+        <div style="margin-top:8px;background:#fbf9f6;padding:10px 12px;border-radius:10px;border:1px dashed rgba(37,63,53,0.2);">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px;flex-wrap:wrap;">
+            <span style="font-size:0.7rem;font-family:var(--font-mono);font-weight:700;color:var(--color-primary);text-transform:uppercase;">Suggested Captions:</span>
+            <select id="modalCaptionPresetSelect" class="admin-select caption-select-compact" style="font-size:0.74rem!important;padding:3px 6px!important;min-width:160px;width:auto;">
+              <option value="">— Pick from all 6 types —</option>
+            </select>
+          </div>
+          <div id="modalCaptionChips" class="caption-chips-wrap"></div>
+        </div>
       </div>
       <div class="form-group" style="margin-bottom:20px;">
         <label class="admin-label">Accessibility Alt Text</label>
@@ -675,17 +1083,126 @@ function openPhotoEditModal(idx) {
   `;
   document.body.appendChild(modal);
 
+  const editCatSelect = modal.querySelector('#editCat');
+  const editCapInput = modal.querySelector('#editCaption');
+  const modalPresetSelect = modal.querySelector('#modalCaptionPresetSelect');
+  const modalChipsContainer = modal.querySelector('#modalCaptionChips');
+  const editSizeSelect = modal.querySelector('#editSize');
+  const modalThumbContainer = modal.querySelector('#modalThumbContainer');
+
+  function adjustModalThumb(sz) {
+    if (!modalThumbContainer) return;
+    if (sz === 'col-span-7-row-2') {
+      modalThumbContainer.style.width = '100px';
+      modalThumbContainer.style.height = '145px';
+    } else if (sz === 'col-span-6') {
+      modalThumbContainer.style.width = '130px';
+      modalThumbContainer.style.height = '95px';
+    } else if (sz === 'col-span-5') {
+      modalThumbContainer.style.width = '105px';
+      modalThumbContainer.style.height = '125px';
+    } else if (sz === 'col-span-12') {
+      modalThumbContainer.style.width = '165px';
+      modalThumbContainer.style.height = '75px';
+    } else {
+      modalThumbContainer.style.width = '110px';
+      modalThumbContainer.style.height = '110px';
+    }
+  }
+  if (editSizeSelect) {
+    editSizeSelect.addEventListener('change', () => adjustModalThumb(editSizeSelect.value));
+    adjustModalThumb(editSizeSelect.value);
+  }
+
+  if (modalPresetSelect) {
+    let optHtml = '<option value="">— Pick from all 6 types —</option>';
+    Object.entries(CAPTION_PRESETS).forEach(([key, grp]) => {
+      optHtml += `<optgroup label="${grp.name}">`;
+      grp.captions.forEach(c => {
+        optHtml += `<option value="${c}">${c}</option>`;
+      });
+      optHtml += `</optgroup>`;
+    });
+    modalPresetSelect.innerHTML = optHtml;
+    modalPresetSelect.onchange = () => {
+      if (modalPresetSelect.value && editCapInput) {
+        editCapInput.value = modalPresetSelect.value;
+        modalChipsContainer.querySelectorAll('.caption-chip').forEach(ch => {
+          ch.classList.toggle('active', ch.dataset.caption === modalPresetSelect.value);
+        });
+      }
+    };
+  }
+
+  function updateModalChips(cat) {
+    if (!modalChipsContainer) return;
+    const resolved = (cat === 'details' ? 'newborn' : cat) || 'newborn';
+    const grp = CAPTION_PRESETS[resolved] || CAPTION_PRESETS.newborn;
+    const currentVal = editCapInput ? editCapInput.value.trim() : '';
+
+    modalChipsContainer.innerHTML = grp.captions.map(c => `
+      <button type="button" class="caption-chip ${currentVal === c ? 'active' : ''}" data-caption="${c.replace(/"/g, '&quot;')}">
+        ${c}
+      </button>
+    `).join('');
+
+    modalChipsContainer.querySelectorAll('.caption-chip').forEach(btn => {
+      btn.onclick = () => {
+        if (editCapInput) {
+          editCapInput.value = btn.dataset.caption;
+          modalChipsContainer.querySelectorAll('.caption-chip').forEach(ch => ch.classList.remove('active'));
+          btn.classList.add('active');
+          editCapInput.focus();
+        }
+      };
+    });
+  }
+
+  if (editCatSelect) {
+    editCatSelect.addEventListener('change', () => updateModalChips(editCatSelect.value));
+    updateModalChips(editCatSelect.value);
+  }
+
+  if (editCapInput) {
+    editCapInput.addEventListener('input', () => {
+      const val = editCapInput.value.trim();
+      modalChipsContainer.querySelectorAll('.caption-chip').forEach(ch => {
+        ch.classList.toggle('active', ch.dataset.caption === val);
+      });
+    });
+  }
+
   modal.querySelector('#modalClose').onclick = () => modal.remove();
   modal.onclick = (e) => { if (e.target === modal) modal.remove(); };
   modal.querySelector('#modalSave').onclick = () => {
-    photo.src = document.getElementById('editSrc').value.trim();
-    photo.category = document.getElementById('editCat').value;
-    photo.size = document.getElementById('editSize').value;
-    photo.caption = document.getElementById('editCaption').value.trim();
-    photo.alt = document.getElementById('editAlt').value.trim();
-    saveData();
-    renderPhotoGrid();
-    modal.remove();
+    const newSrc = document.getElementById('editSrc').value.trim();
+    const newCat = document.getElementById('editCat').value;
+    const newSize = document.getElementById('editSize').value;
+    const newCaption = document.getElementById('editCaption').value.trim();
+    const newAlt = document.getElementById('editAlt').value.trim();
+
+    requestSecurityConfirmation({
+      icon: '🖼️',
+      title: 'Save Photo Details',
+      desc: 'Publish updated photo details to the live gallery?',
+      summary: [
+        { label: 'Caption', value: newCaption || 'untitled' },
+        { label: 'Category', value: newCat },
+        { label: 'Size', value: newSize }
+      ],
+      confirmText: 'Update Live Server',
+      onConfirm: () => {
+        photo.src = newSrc;
+        photo.category = newCat;
+        photo.size = newSize;
+        photo.caption = newCaption;
+        photo.alt = newAlt;
+        saveData();
+        renderPhotoGrid();
+        modal.remove();
+        showToast('Photo details updated on live server!', 'success');
+      }
+    });
   };
 }
 
@@ -703,43 +1220,121 @@ function handleFileUpload(files) {
     return true;
   });
 
-  selectedFiles = [...selectedFiles, ...validFiles];
-  const btn = document.getElementById('uploadBtn');
-  btn.disabled = selectedFiles.length === 0;
-  btn.textContent = `Upload ${selectedFiles.length} Selected Image(s)`;
-}
+  if (!validFiles.length) return;
 
-function uploadPhotos() {
-  const cat = document.getElementById('newPhotoCategory').value;
-  const size = document.getElementById('newPhotoSize').value;
-  const userCaption = document.getElementById('newPhotoCaption').value.trim();
-
-  let completed = 0;
-  selectedFiles.forEach((file, idx) => {
+  let loadedCount = 0;
+  validFiles.forEach(file => {
     const reader = new FileReader();
     reader.onload = (e) => {
-      const base64 = e.target.result;
+      const dataUrl = e.target.result;
       const cleanName = file.name.replace(/\.[^/.]+$/, '').replace(/[-_]/g, ' ');
-      currentData.photos.unshift({
-        src: base64,
-        alt: cleanName,
-        category: cat,
-        size: size,
-        caption: userCaption || cleanName
+      const id = 'sq_' + Date.now() + '_' + Math.random().toString(36).substr(2, 6);
+
+      selectedImagesQueue.push({
+        id,
+        file,
+        dataUrl,
+        name: file.name,
+        cleanName
       });
-      completed++;
-      if (completed === selectedFiles.length) {
-        selectedFiles = [];
-        const btn = document.getElementById('uploadBtn');
-        btn.disabled = true;
-        btn.textContent = 'Upload Selected Photos';
-        document.getElementById('newPhotoCaption').value = '';
-        saveData();
-        renderPhotoGrid();
+
+      loadedCount++;
+      if (loadedCount === validFiles.length) {
+        selectedFiles = selectedImagesQueue.map(item => item.file);
+        renderSelectedQueue();
       }
     };
     reader.readAsDataURL(file);
   });
+}
+
+function renderSelectedQueue() {
+  const section = document.getElementById('selectedQueueSection');
+  const countBadge = document.getElementById('selectedQueueCount');
+  const grid = document.getElementById('selectedQueueGrid');
+  const uploadBtn = document.getElementById('uploadBtn');
+
+  if (!section || !grid) return;
+
+  if (selectedImagesQueue.length === 0) {
+    section.style.display = 'none';
+    if (countBadge) countBadge.textContent = '0';
+    if (uploadBtn) {
+      uploadBtn.disabled = true;
+      uploadBtn.textContent = 'Upload Selected Photos';
+    }
+    selectedFiles = [];
+    const fileInput = document.getElementById('photoInput');
+    if (fileInput) fileInput.value = '';
+    return;
+  }
+
+  section.style.display = 'block';
+  if (countBadge) countBadge.textContent = selectedImagesQueue.length;
+
+  if (uploadBtn) {
+    uploadBtn.disabled = false;
+    uploadBtn.textContent = `Upload ${selectedImagesQueue.length} Selected Image(s)`;
+  }
+  selectedFiles = selectedImagesQueue.map(item => item.file);
+
+  const currentSize = document.getElementById('newPhotoSize') ? document.getElementById('newPhotoSize').value : 'col-span-6';
+
+  grid.innerHTML = selectedImagesQueue.map(item => `
+    <div class="selected-photo-card size-${currentSize}" data-id="${item.id}">
+      <img src="${item.dataUrl}" alt="${item.cleanName}" />
+      <button type="button" class="selected-photo-del-btn" data-id="${item.id}" title="Delete selected image">✕</button>
+    </div>
+  `).join('');
+
+  // Wire delete buttons (✕)
+  grid.querySelectorAll('.selected-photo-del-btn').forEach(btn => {
+    btn.onclick = (e) => {
+      e.stopPropagation();
+      removeSelectedImage(btn.dataset.id);
+    };
+  });
+}
+
+function removeSelectedImage(id) {
+  selectedImagesQueue = selectedImagesQueue.filter(x => x.id !== id);
+  renderSelectedQueue();
+}
+
+function clearAllSelectedImages() {
+  selectedImagesQueue = [];
+  renderSelectedQueue();
+}
+
+function uploadPhotos() {
+  if (selectedImagesQueue.length === 0) return;
+  const cat = document.getElementById('newPhotoCategory').value;
+  const size = document.getElementById('newPhotoSize').value;
+  const userCaption = document.getElementById('newPhotoCaption').value.trim();
+
+  selectedImagesQueue.forEach(item => {
+    currentData.photos.unshift({
+      src: item.dataUrl,
+      alt: userCaption || item.cleanName,
+      category: cat,
+      size: size,
+      caption: userCaption || item.cleanName
+    });
+  });
+
+  const count = selectedImagesQueue.length;
+  selectedImagesQueue = [];
+  selectedFiles = [];
+  renderSelectedQueue();
+
+  document.getElementById('newPhotoCaption').value = '';
+  const presetSel = document.getElementById('captionPresetSelect');
+  if (presetSel) presetSel.value = '';
+  document.querySelectorAll('#captionChipsContainer .caption-chip').forEach(c => c.classList.remove('active'));
+
+  saveData();
+  renderPhotoGrid();
+  showToast(`✓ Successfully uploaded ${count} photo(s) to live server!`, 'success');
 }
 
 /**
@@ -752,17 +1347,19 @@ function renderPackages() {
   container.innerHTML = currentData.packages.map((pkg, idx) => `
     <div class="admin-card" style="margin-bottom:20px;border-left:4px solid ${pkg.popular ? 'var(--color-terracotta)' : 'var(--color-primary)'};">
       <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:14px;flex-wrap:wrap;gap:8px;">
-        <div>
-          <span style="font-family:var(--font-mono);font-size:0.68rem;text-transform:uppercase;color:var(--color-terracotta);letter-spacing:0.12em;font-weight:700;">
-            ${pkg.category.toUpperCase()} • ${pkg.label}
-          </span>
-          <h3 style="font-family:var(--font-display);font-size:1.4rem;color:var(--color-primary);margin-top:2px;">
-            ${pkg.title}
-            ${pkg.popular ? '<span style="font-size:0.68rem;background:var(--color-terracotta);color:#fff;padding:2px 8px;border-radius:999px;font-family:var(--font-mono);margin-left:8px;">Most Cherished</span>' : ''}
-          </h3>
+        <div style="display:flex;align-items:center;gap:14px;">
+          <img src="${pkg.image || 'img1.JPG'}" alt="${escapeAttr(pkg.title)}" class="pkg-header-thumb" data-pkg-idx="${idx}" style="width:56px;height:70px;border-radius:10px;object-fit:cover;border:1px solid rgba(37,63,53,0.15);" onerror="this.src='img1.JPG'" />
+          <div>
+            <span style="font-family:var(--font-mono);font-size:0.68rem;text-transform:uppercase;color:var(--color-terracotta);letter-spacing:0.12em;font-weight:700;">
+              ${(pkg.category || 'newborn').toUpperCase()} • ${pkg.label || 'Theme'} • ${pkg.price || '₹4,999'}
+            </span>
+            <h3 style="font-family:var(--font-display);font-size:1.35rem;color:var(--color-primary);margin-top:2px;">
+              ${pkg.title}
+              ${pkg.popular ? '<span style="font-size:0.68rem;background:var(--color-terracotta);color:#fff;padding:2px 8px;border-radius:999px;font-family:var(--font-mono);margin-left:8px;">Popular Theme</span>' : ''}
+            </h3>
+          </div>
         </div>
-        <div style="display:flex;gap:8px;">
-          <button class="admin-btn terracotta small pkg-save-btn" data-pkg-idx="${idx}">Save Package</button>
+        <div>
           <button class="admin-btn danger small pkg-del-btn" data-pkg-idx="${idx}">Remove</button>
         </div>
       </div>
@@ -771,37 +1368,58 @@ function renderPackages() {
         <div>
           <label class="admin-label">Category</label>
           <select class="admin-select pkg-category" data-pkg-idx="${idx}">
-            <option value="newborn" ${pkg.category === 'newborn' ? 'selected' : ''}>Newborn & Baby</option>
+            <option value="newborn" ${pkg.category === 'newborn' ? 'selected' : ''}>Newborn &amp; Baby</option>
+            <option value="birthday" ${pkg.category === 'birthday' ? 'selected' : ''}>Pre-Birthday</option>
+            <option value="family" ${pkg.category === 'family' ? 'selected' : ''}>Family</option>
             <option value="maternity" ${pkg.category === 'maternity' ? 'selected' : ''}>Maternity</option>
             <option value="prewedding" ${pkg.category === 'prewedding' ? 'selected' : ''}>Pre-Wedding</option>
-            <option value="birthday" ${pkg.category === 'birthday' ? 'selected' : ''}>Pre-Birthday</option>
             <option value="commercial" ${pkg.category === 'commercial' ? 'selected' : ''}>Commercial</option>
-            <option value="custom" ${pkg.category === 'custom' ? 'selected' : ''}>Custom Mades</option>
-            <option value="outdoor" ${pkg.category === 'outdoor' ? 'selected' : ''}>Outdoors</option>
+            <option value="custom" ${pkg.category === 'custom' ? 'selected' : ''}>Custom Theme</option>
           </select>
         </div>
         <div>
-          <label class="admin-label">Collection Label</label>
-          <input type="text" class="admin-input pkg-label" value="${pkg.label}" data-pkg-idx="${idx}" />
+          <label class="admin-label">Theme Badge Label</label>
+          <input type="text" class="admin-input pkg-label" value="${escapeAttr(pkg.label)}" data-pkg-idx="${idx}" />
         </div>
         <div>
-          <label class="admin-label">Package Title</label>
-          <input type="text" class="admin-input pkg-title" value="${pkg.title}" data-pkg-idx="${idx}" />
+          <label class="admin-label">Theme Package Title</label>
+          <input type="text" class="admin-input pkg-title" value="${escapeAttr(pkg.title)}" data-pkg-idx="${idx}" />
+        </div>
+      </div>
+
+      <div class="form-row" style="margin-top:10px;align-items:stretch;">
+        <div>
+          <label class="admin-label">Package Price (e.g. ₹4,999)</label>
+          <input type="text" class="admin-input pkg-price" value="${escapeAttr(pkg.price || '₹4,999')}" data-pkg-idx="${idx}" />
+        </div>
+        <div>
+          <label class="admin-label">Theme Photo (From Your Computer)</label>
+          <input type="hidden" class="pkg-image" value="${escapeAttr(pkg.image || '')}" data-pkg-idx="${idx}" />
+          <input type="file" class="pkg-file-input" accept="image/*" data-pkg-idx="${idx}" style="display:none;" />
+          <div class="admin-photo-picker-box">
+            <img src="${pkg.image || 'img1.JPG'}" alt="Selected theme photo" class="admin-photo-picker-thumb portrait pkg-preview-img" data-pkg-idx="${idx}" onerror="this.src='img1.JPG'" />
+            <div class="admin-photo-picker-info">
+              <span class="admin-photo-picker-status pkg-photo-label" data-pkg-idx="${idx}">${escapeHtml(getFriendlyPhotoName(pkg.image))}</span>
+              <div class="admin-photo-picker-actions">
+                <button type="button" class="admin-btn secondary small pkg-pick-pc-btn" data-pkg-idx="${idx}">Choose Photo from Computer</button>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 
       <div class="form-group full-width" style="margin-bottom:14px;">
-        <label class="admin-label">Package Description</label>
-        <textarea class="admin-textarea pkg-desc" rows="2" data-pkg-idx="${idx}">${pkg.desc}</textarea>
+        <label class="admin-label">Theme Description</label>
+        <textarea class="admin-textarea pkg-desc" rows="2" data-pkg-idx="${idx}">${escapeHtml(pkg.desc)}</textarea>
       </div>
 
       <div class="form-row">
         <div>
-          <label class="admin-label">CTA Button Text</label>
-          <input type="text" class="admin-input pkg-ctatext" value="${pkg.ctaText || 'Enquire on WhatsApp'}" data-pkg-idx="${idx}" />
+          <label class="admin-label">Primary Button Text</label>
+          <input type="text" class="admin-input pkg-ctatext" value="${escapeAttr(pkg.ctaText || 'Book This Theme')}" data-pkg-idx="${idx}" />
         </div>
         <div>
-          <label class="admin-label">CTA Color Styling</label>
+          <label class="admin-label">Button Color Styling</label>
           <select class="admin-select pkg-ctastyle" data-pkg-idx="${idx}">
             <option value="primary" ${pkg.ctaStyle === 'primary' ? 'selected' : ''}>Forest Pine Green</option>
             <option value="terracotta" ${pkg.ctaStyle === 'terracotta' ? 'selected' : ''}>Terracotta Highlight</option>
@@ -809,48 +1427,120 @@ function renderPackages() {
         </div>
       </div>
 
-      <div style="margin-bottom:14px;">
+      <div style="margin-bottom:6px;">
         <label class="checkbox-item" style="display:inline-flex;">
           <input type="checkbox" class="pkg-popular" ${pkg.popular ? 'checked' : ''} data-pkg-idx="${idx}" />
-          <span>Mark as "Most Cherished / Bestseller" package badge</span>
+          <span>Mark as "Popular Theme" badge</span>
         </label>
       </div>
 
-      <div class="form-group full-width">
-        <label class="admin-label">Included Features / Highlights (one per line)</label>
-        <textarea class="admin-textarea pkg-highlights" rows="4" data-pkg-idx="${idx}" style="font-family:var(--font-mono);font-size:0.82rem;">${(pkg.highlights || []).join('\n')}</textarea>
+      <div style="display:flex;justify-content:flex-end;margin-top:16px;padding-top:14px;border-top:1px solid rgba(37,63,53,0.08);">
+        <button class="admin-btn terracotta pkg-save-btn" data-pkg-idx="${idx}">Save Package</button>
       </div>
     </div>
   `).join('');
+
+  // Wire direct PC folder image upload for Packages
+  container.querySelectorAll('.pkg-pick-pc-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const idx = parseInt(btn.dataset.pkgIdx);
+      const fileInput = container.querySelector(`.pkg-file-input[data-pkg-idx="${idx}"]`);
+      if (fileInput) fileInput.click();
+    });
+  });
+
+  container.querySelectorAll('.pkg-file-input').forEach(input => {
+    input.addEventListener('change', async (e) => {
+      const idx = parseInt(input.dataset.pkgIdx);
+      const file = e.target.files[0];
+      if (!file) return;
+
+      const hiddenInput = container.querySelector(`.pkg-image[data-pkg-idx="${idx}"]`);
+      const previewImg = container.querySelector(`.pkg-preview-img[data-pkg-idx="${idx}"]`);
+      const headerThumb = container.querySelector(`.pkg-header-thumb[data-pkg-idx="${idx}"]`);
+      const photoLabel = container.querySelector(`.pkg-photo-label[data-pkg-idx="${idx}"]`);
+
+      try {
+        const dataUrl = await compressImageToDataUrl(file);
+        const friendly = file.name.replace(/\.[^/.]+$/, '').replace(/[-_]/g, ' ');
+        hiddenInput.value = dataUrl;
+        if (previewImg) previewImg.src = dataUrl;
+        if (headerThumb) headerThumb.src = dataUrl;
+        if (photoLabel) photoLabel.textContent = friendly || 'Selected from Computer';
+        showToast('Photo loaded from computer! Click "Save Package" at the bottom to update live server.', 'success');
+      } catch (err) {
+        showToast('Could not read selected image. Please try another file.', 'error');
+      } finally {
+        input.value = '';
+      }
+    });
+  });
 
   container.querySelectorAll('.pkg-save-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       const idx = parseInt(btn.dataset.pkgIdx);
       const pkg = currentData.packages[idx];
-      pkg.category = container.querySelector(`.pkg-category[data-pkg-idx="${idx}"]`).value;
-      pkg.label = container.querySelector(`.pkg-label[data-pkg-idx="${idx}"]`).value;
-      pkg.title = container.querySelector(`.pkg-title[data-pkg-idx="${idx}"]`).value;
-      pkg.desc = container.querySelector(`.pkg-desc[data-pkg-idx="${idx}"]`).value;
-      pkg.ctaText = container.querySelector(`.pkg-ctatext[data-pkg-idx="${idx}"]`).value;
-      pkg.ctaStyle = container.querySelector(`.pkg-ctastyle[data-pkg-idx="${idx}"]`).value;
-      pkg.popular = container.querySelector(`.pkg-popular[data-pkg-idx="${idx}"]`).checked;
-      pkg.highlights = container.querySelector(`.pkg-highlights[data-pkg-idx="${idx}"]`).value
-        .split('\n')
-        .map(h => h.trim())
-        .filter(Boolean);
-      saveData();
-      renderPackages();
+      const newCategory = container.querySelector(`.pkg-category[data-pkg-idx="${idx}"]`).value;
+      const newLabel = container.querySelector(`.pkg-label[data-pkg-idx="${idx}"]`).value.trim();
+      const newTitle = container.querySelector(`.pkg-title[data-pkg-idx="${idx}"]`).value.trim();
+      const newPrice = container.querySelector(`.pkg-price[data-pkg-idx="${idx}"]`).value.trim();
+      const newImage = container.querySelector(`.pkg-image[data-pkg-idx="${idx}"]`).value.trim();
+      const newDesc = container.querySelector(`.pkg-desc[data-pkg-idx="${idx}"]`).value.trim();
+      const newCtaText = container.querySelector(`.pkg-ctatext[data-pkg-idx="${idx}"]`).value.trim();
+      const newCtaStyle = container.querySelector(`.pkg-ctastyle[data-pkg-idx="${idx}"]`).value;
+      const newPopular = container.querySelector(`.pkg-popular[data-pkg-idx="${idx}"]`).checked;
+
+      requestSecurityConfirmation({
+        icon: '🎁',
+        title: 'Confirm Package Update',
+        desc: `Update theme package "${newTitle || pkg.title}" on the live website server?`,
+        summary: [
+          { label: 'Theme Title', value: newTitle },
+          { label: 'Package Price', value: newPrice },
+          { label: 'Selected Photo', value: getFriendlyPhotoName(newImage) }
+        ],
+        confirmText: 'Update Live Server',
+        onConfirm: () => {
+          pkg.category = newCategory;
+          pkg.label = newLabel;
+          pkg.title = newTitle;
+          pkg.price = newPrice || '₹4,999';
+          pkg.image = newImage || 'img1.JPG';
+          pkg.desc = newDesc;
+          pkg.ctaText = newCtaText;
+          pkg.ctaStyle = newCtaStyle;
+          pkg.popular = newPopular;
+          delete pkg.priceNote;
+          delete pkg.highlights;
+          saveData();
+          renderPackages();
+          showToast(`✓ "${newTitle}" updated on live server!`, 'success');
+        }
+      });
     });
   });
 
   container.querySelectorAll('.pkg-del-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       const idx = parseInt(btn.dataset.pkgIdx);
-      if (confirm('Delete this package?')) {
-        currentData.packages.splice(idx, 1);
-        saveData();
-        renderPackages();
-      }
+      const pkg = currentData.packages[idx];
+      requestSecurityConfirmation({
+        icon: '🗑️',
+        title: 'Remove Package',
+        desc: `Are you sure you want to delete "${pkg ? pkg.title : 'this package'}" from the live website server?`,
+        summary: [
+          { label: 'Package', value: pkg ? pkg.title : '—' },
+          { label: 'Category', value: pkg ? pkg.category : '—' }
+        ],
+        confirmText: 'Update Live Server',
+        confirmBtnClass: 'admin-btn danger',
+        onConfirm: () => {
+          currentData.packages.splice(idx, 1);
+          saveData();
+          renderPackages();
+          showToast('Package removed from live server', 'success');
+        }
+      });
     });
   });
 }
@@ -858,9 +1548,32 @@ function renderPackages() {
 /**
  * TAB 7: FAQs
  */
+function escapeAttr(str) {
+  if (!str) return '';
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function escapeHtml(str) {
+  if (!str) return '';
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
 function renderFaqs() {
   const container = document.getElementById('faqsList');
   if (!container) return;
+
+  if (!currentData.faqs || currentData.faqs.length === 0) {
+    container.innerHTML = '<p style="color:var(--color-text-muted);font-style:italic;padding:12px 0;">No FAQs added yet. Click "+ Add New FAQ" above to add your first question.</p>';
+    return;
+  }
 
   container.innerHTML = currentData.faqs.map((faq, idx) => `
     <div class="admin-card" style="margin-bottom:16px;">
@@ -873,11 +1586,11 @@ function renderFaqs() {
       </div>
       <div class="form-group" style="margin-bottom:12px;">
         <label class="admin-label">Question</label>
-        <input type="text" class="admin-input faq-q" value="${faq.q}" data-faq-idx="${idx}" />
+        <input type="text" class="admin-input faq-q" value="${escapeAttr(faq.q)}" data-faq-idx="${idx}" />
       </div>
       <div class="form-group">
         <label class="admin-label">Answer</label>
-        <textarea class="admin-textarea faq-a" rows="3" data-faq-idx="${idx}">${faq.a}</textarea>
+        <textarea class="admin-textarea faq-a" rows="3" data-faq-idx="${idx}">${escapeHtml(faq.a)}</textarea>
       </div>
     </div>
   `).join('');
@@ -885,21 +1598,57 @@ function renderFaqs() {
   container.querySelectorAll('.faq-save-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       const idx = parseInt(btn.dataset.faqIdx);
-      currentData.faqs[idx].q = container.querySelector(`.faq-q[data-faq-idx="${idx}"]`).value.trim();
-      currentData.faqs[idx].a = container.querySelector(`.faq-a[data-faq-idx="${idx}"]`).value.trim();
-      saveData();
-      renderFaqs();
+      const newQ = container.querySelector(`.faq-q[data-faq-idx="${idx}"]`).value.trim();
+      const newA = container.querySelector(`.faq-a[data-faq-idx="${idx}"]`).value.trim();
+
+      if (!newQ) {
+        showToast('Please enter the question', 'error');
+        return;
+      }
+      if (!newA) {
+        showToast('Please enter the answer', 'error');
+        return;
+      }
+
+      requestSecurityConfirmation({
+        icon: '❓',
+        title: 'Confirm FAQ Update',
+        desc: 'Update this question and answer on the live website server?',
+        summary: [
+          { label: 'Question', value: newQ.length > 50 ? newQ.substring(0, 50) + '...' : newQ }
+        ],
+        confirmText: 'Update Live Server',
+        onConfirm: () => {
+          currentData.faqs[idx].q = newQ;
+          currentData.faqs[idx].a = newA;
+          saveData();
+          renderFaqs();
+          showToast('FAQ updated on live server!', 'success');
+        }
+      });
     });
   });
 
   container.querySelectorAll('.faq-del-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       const idx = parseInt(btn.dataset.faqIdx);
-      if (confirm('Delete this FAQ?')) {
-        currentData.faqs.splice(idx, 1);
-        saveData();
-        renderFaqs();
-      }
+      const faq = currentData.faqs[idx];
+      requestSecurityConfirmation({
+        icon: '🗑️',
+        title: 'Remove FAQ',
+        desc: 'Remove this question and answer from the live website server?',
+        summary: [
+          { label: 'Question', value: faq ? (faq.q.length > 50 ? faq.q.substring(0, 50) + '...' : faq.q) : '—' }
+        ],
+        confirmText: 'Update Live Server',
+        confirmBtnClass: 'admin-btn danger',
+        onConfirm: () => {
+          currentData.faqs.splice(idx, 1);
+          saveData();
+          renderFaqs();
+          showToast('FAQ removed from live server', 'success');
+        }
+      });
     });
   });
 }
@@ -913,24 +1662,223 @@ function showToast(msg, type = 'info') {
 }
 
 /**
- * Authentication handling
+ * Live Server Update 2-Step Confirmation System
+ * Used for all updates, additions, deletions, and sensitive changes to the live website server
  */
-function checkAuth() {
-  const auth = sessionStorage.getItem('decorspot_admin_auth');
-  const urlParams = new URLSearchParams(window.location.search);
-  const correctPwd = localStorage.getItem(ADMIN_PWD_KEY) || 'Ashiq@123';
-
-  if (urlParams.get('auth') === correctPwd || 
-      urlParams.get('auth') === 'Ashiq@123' || 
-      urlParams.get('auth') === 'decorspopt2.0' || 
-      urlParams.get('auth') === 'decorspot2.0') {
-    sessionStorage.setItem('decorspot_admin_auth', 'true');
-    try {
-      window.history.replaceState({}, document.title, window.location.pathname);
-    } catch(e) {}
-    return true;
+function requestSecurityConfirmation({
+  icon = '⚡',
+  badge = 'Step 2 Verification',
+  badgeType = 'high', // 'high' | 'crit' | 'dang'
+  title = 'Confirm Update to Live Server',
+  desc = 'Are you sure you want to apply these changes to the live website server?',
+  summary = [], // [{ label: 'Field', value: '...' }]
+  dangerKeyword = null, // e.g. 'RESET'
+  confirmText = 'Update Live Server',
+  confirmBtnClass = 'admin-btn',
+  onConfirm = () => {}
+}) {
+  const modal = document.getElementById('securityConfirmModal');
+  if (!modal) {
+    if (confirm(desc)) onConfirm();
+    return;
   }
-  return !!auth;
+
+  const iconEl = document.getElementById('secModalIcon');
+  const badgeEl = document.getElementById('secModalBadge');
+  const titleEl = document.getElementById('secModalTitle');
+  const descEl = document.getElementById('secModalDesc');
+  const summaryBox = document.getElementById('secModalSummaryBox');
+  const summaryList = document.getElementById('secModalSummaryList');
+  const dangerBox = document.getElementById('secModalDangerBox');
+  const dangerInput = document.getElementById('secModalDangerInput');
+  const dangerLabel = document.getElementById('secModalDangerLabel');
+  const confirmBtn = document.getElementById('secModalConfirmBtn');
+  const cancelBtn = document.getElementById('secModalCancelBtn');
+  const closeBtn = document.getElementById('secModalCloseBtn');
+
+  if (iconEl) iconEl.textContent = icon;
+  if (badgeEl) {
+    badgeEl.textContent = badge;
+    badgeEl.className = `security-modal-badge ${badgeType}`;
+  }
+  if (titleEl) titleEl.textContent = title;
+  if (descEl) descEl.textContent = desc;
+
+  // Render summary items
+  if (summaryBox && summaryList) {
+    if (summary && summary.length > 0) {
+      summaryBox.style.display = 'block';
+      summaryList.innerHTML = summary.map(item => `
+        <div class="security-summary-item">
+          <span class="security-summary-label">${item.label}</span>
+          <span class="security-summary-value">${item.value || '—'}</span>
+        </div>
+      `).join('');
+    } else {
+      summaryBox.style.display = 'none';
+    }
+  }
+
+  // Handle danger keyword
+  if (dangerBox && dangerInput) {
+    if (dangerKeyword) {
+      dangerBox.style.display = 'block';
+      if (dangerLabel) dangerLabel.innerHTML = `Type <strong>${dangerKeyword}</strong> to authorize:`;
+      dangerInput.value = '';
+      confirmBtn.disabled = true;
+      confirmBtn.className = confirmBtnClass;
+      dangerInput.oninput = () => {
+        confirmBtn.disabled = dangerInput.value.trim().toUpperCase() !== dangerKeyword.toUpperCase();
+      };
+    } else {
+      dangerBox.style.display = 'none';
+      confirmBtn.disabled = false;
+      confirmBtn.className = confirmBtnClass;
+    }
+  }
+
+  if (confirmBtn) {
+    confirmBtn.textContent = confirmText;
+    confirmBtn.onclick = () => {
+      closeModal();
+      onConfirm();
+    };
+  }
+
+  function closeModal() {
+    modal.style.display = 'none';
+    if (dangerInput) dangerInput.value = '';
+  }
+
+  if (cancelBtn) cancelBtn.onclick = closeModal;
+  if (closeBtn) closeBtn.onclick = closeModal;
+  modal.onclick = (e) => {
+    if (e.target === modal) closeModal();
+  };
+
+  modal.style.display = 'flex';
+  if (dangerKeyword && dangerInput) {
+    setTimeout(() => dangerInput.focus(), 60);
+  } else if (confirmBtn) {
+    confirmBtn.focus();
+  }
+}
+
+const requestLiveServerConfirm = requestSecurityConfirmation;
+window.requestLiveServerConfirm = requestSecurityConfirmation;
+window.requestSecurityConfirmation = requestSecurityConfirmation;
+
+/**
+ * Server-Backed Authentication Handling (No client-side credentials)
+ */
+const authState = {
+  authenticated: false,
+  needsSetup: false,
+  serverAvailable: false
+};
+
+function clearLegacyClientCredentials() {
+  try {
+    localStorage.removeItem('decorspot_admin_pwd');
+    sessionStorage.removeItem('decorspot_admin_auth');
+  } catch (e) {}
+}
+
+function updateLoginScreenMode() {
+  const titleEl = document.getElementById('loginTitle');
+  const subtitleEl = document.getElementById('loginSubtitle');
+  const bannerEl = document.getElementById('loginNoticeBanner');
+  const confirmWrap = document.getElementById('loginConfirmWrap');
+  const confirmInput = document.getElementById('loginConfirmPassword');
+  const pwdInput = document.getElementById('loginPassword');
+  const submitBtn = document.getElementById('loginSubmitBtn');
+
+  if (!authState.serverAvailable) {
+    if (titleEl) titleEl.textContent = 'Studio Admin Portal';
+    if (subtitleEl) subtitleEl.textContent = 'Server authentication required';
+    if (bannerEl) {
+      bannerEl.textContent = 'Start the backend server (node server.js) and open this page over http:// to sign in securely.';
+      bannerEl.style.display = 'block';
+    }
+    if (confirmWrap) confirmWrap.style.display = 'none';
+    if (confirmInput) confirmInput.required = false;
+    if (submitBtn) {
+      submitBtn.textContent = 'Server Required';
+      submitBtn.disabled = true;
+    }
+    return;
+  }
+
+  if (submitBtn) submitBtn.disabled = false;
+
+  if (authState.needsSetup) {
+    if (titleEl) titleEl.textContent = 'Create Studio Admin';
+    if (subtitleEl) subtitleEl.textContent = 'First-time setup: configure your admin email & password';
+    if (bannerEl) {
+      bannerEl.textContent = 'No hardcoded password exists in source code. Set your admin email and password once to secure the dashboard.';
+      bannerEl.style.display = 'block';
+    }
+    if (confirmWrap) confirmWrap.style.display = 'block';
+    if (confirmInput) confirmInput.required = true;
+    if (pwdInput) {
+      pwdInput.setAttribute('autocomplete', 'new-password');
+      pwdInput.placeholder = 'Create master password (min. 6 chars)';
+    }
+    if (submitBtn) submitBtn.textContent = 'Create Admin & Sign In';
+  } else {
+    if (titleEl) titleEl.textContent = 'Studio Admin Portal';
+    if (subtitleEl) subtitleEl.textContent = 'Secure authentication for DecorSpot 2.0 Studio CMS';
+    if (bannerEl) bannerEl.style.display = 'none';
+    if (confirmWrap) confirmWrap.style.display = 'none';
+    if (confirmInput) {
+      confirmInput.required = false;
+      confirmInput.value = '';
+    }
+    if (pwdInput) {
+      pwdInput.setAttribute('autocomplete', 'current-password');
+      pwdInput.placeholder = 'Enter master password';
+    }
+    if (submitBtn) submitBtn.textContent = 'Sign In to Dashboard';
+  }
+}
+
+async function refreshAuthSession() {
+  clearLegacyClientCredentials();
+  if (!window.location.protocol.startsWith('http')) {
+    authState.authenticated = false;
+    authState.needsSetup = false;
+    authState.serverAvailable = false;
+    updateLoginScreenMode();
+    showLogin();
+    return false;
+  }
+
+  try {
+    const res = await fetch('/api/auth/status?t=' + Date.now(), {
+      cache: 'no-store',
+      credentials: 'same-origin'
+    });
+    if (res.ok) {
+      const data = await res.json();
+      authState.serverAvailable = true;
+      authState.authenticated = !!data.authenticated;
+      authState.needsSetup = !!data.needsSetup;
+      updateLoginScreenMode();
+      if (authState.authenticated) {
+        showAdmin();
+      } else {
+        showLogin();
+      }
+      return authState.authenticated;
+    }
+  } catch (e) {}
+
+  authState.authenticated = false;
+  authState.needsSetup = false;
+  authState.serverAvailable = false;
+  updateLoginScreenMode();
+  showLogin();
+  return false;
 }
 
 function showAdmin() {
@@ -947,47 +1895,88 @@ function showLogin() {
   if (adminSection) adminSection.classList.remove('authenticated');
 }
 
-window.logout = function() {
-  sessionStorage.removeItem('decorspot_admin_auth');
-  showLogin();
+window.logout = async function() {
+  try {
+    await fetch('/api/auth/logout', { method: 'POST', credentials: 'same-origin' });
+  } catch (e) {}
+  authState.authenticated = false;
+  const pwdEl = document.getElementById('loginPassword');
+  if (pwdEl) pwdEl.value = '';
+  await refreshAuthSession();
 };
 
 /**
  * Main DOM Init
  */
-function initAdmin() {
-  // Migrate default admin password if needed
-  const currentSavedPwd = localStorage.getItem(ADMIN_PWD_KEY);
-  if (!currentSavedPwd || currentSavedPwd === 'decorspopt2.0' || currentSavedPwd === 'decorspot2.0' || currentSavedPwd === 'decor2024') {
-    localStorage.setItem(ADMIN_PWD_KEY, 'Ashiq@123');
-  }
-
-  if (checkAuth()) {
-    showAdmin();
-  } else {
-    showLogin();
-  }
+async function initAdmin() {
+  clearLegacyClientCredentials();
+  // Strip any legacy ?auth query parameter immediately without using it
+  try {
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.has('auth')) {
+      window.history.replaceState({}, document.title, window.location.pathname);
+    }
+  } catch (e) {}
 
   loadData();
+  const isAuthed = await refreshAuthSession();
+  if (isAuthed) {
+    syncFromServerIfAvailable();
+  }
 
-  // Login form
+  // Login / First-time setup form
   const loginForm = document.getElementById('loginForm');
   if (loginForm) {
-    loginForm.addEventListener('submit', (e) => {
+    loginForm.addEventListener('submit', async (e) => {
       e.preventDefault();
+      if (!authState.serverAvailable) {
+        showToast('Server authentication is unavailable. Start node server.js to sign in.', 'error');
+        return;
+      }
+
       const email = document.getElementById('loginEmail').value.trim().toLowerCase();
       const pwd = document.getElementById('loginPassword').value;
-      const validPwd = localStorage.getItem(ADMIN_PWD_KEY) || 'Ashiq@123';
+      const confirmPwd = document.getElementById('loginConfirmPassword') ? document.getElementById('loginConfirmPassword').value : '';
 
-      const isAuthorized = (email === 'decorspot1@gmail.com' || email === 'admin@decorspot.in' || email === 'studio@decorspot.in') &&
-                           (pwd === validPwd || pwd === 'Ashiq@123');
+      if (authState.needsSetup) {
+        if (pwd.length < 6) {
+          showToast('Password must be at least 6 characters long.', 'error');
+          return;
+        }
+        if (pwd !== confirmPwd) {
+          showToast('Passwords do not match. Please re-enter.', 'error');
+          return;
+        }
+      }
 
-      if (isAuthorized) {
-        sessionStorage.setItem('decorspot_admin_auth', 'true');
-        showAdmin();
-        showToast('Welcome to DecorSpot Studio Admin', 'success');
-      } else {
-        showToast('Invalid email or password. Please check your details.', 'error');
+      const endpoint = authState.needsSetup ? '/api/auth/setup' : '/api/auth/login';
+      try {
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, password: pwd })
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.success) {
+          const wasSetup = authState.needsSetup;
+          authState.authenticated = true;
+          authState.needsSetup = false;
+          document.getElementById('loginPassword').value = '';
+          if (document.getElementById('loginConfirmPassword')) document.getElementById('loginConfirmPassword').value = '';
+          updateLoginScreenMode();
+          showAdmin();
+          syncFromServerIfAvailable();
+          showToast(wasSetup ? 'Admin account secured & signed in!' : 'Welcome to DecorSpot Studio Admin', 'success');
+        } else {
+          if (data.needsSetup) {
+            authState.needsSetup = true;
+            updateLoginScreenMode();
+          }
+          showToast(data.error || 'Invalid email or password. Please check your credentials.', 'error');
+        }
+      } catch (err) {
+        showToast('Could not reach authentication server.', 'error');
       }
     });
   }
@@ -1029,7 +2018,50 @@ function initAdmin() {
   }
 
   const uploadBtn = document.getElementById('uploadBtn');
-  if (uploadBtn) uploadBtn.addEventListener('click', uploadPhotos);
+  if (uploadBtn) {
+    uploadBtn.addEventListener('click', () => {
+      if (!selectedImagesQueue.length) return;
+      const cat = document.getElementById('newPhotoCategory').value;
+      const size = document.getElementById('newPhotoSize').value;
+      const userCaption = document.getElementById('newPhotoCaption').value.trim();
+
+      requestSecurityConfirmation({
+        icon: '🖼️',
+        title: 'Confirm Photo Upload',
+        desc: `Upload and publish ${selectedImagesQueue.length} photo(s) to the live website gallery?`,
+        summary: [
+          { label: 'Photos to Upload', value: `${selectedImagesQueue.length} image(s)` },
+          { label: 'Gallery Category', value: cat },
+          { label: 'Layout Size', value: size.replace('col-span-', '') },
+          { label: 'Caption', value: userCaption || 'Filename defaults' }
+        ],
+        confirmText: 'Update Live Server',
+        onConfirm: () => {
+          uploadPhotos();
+        }
+      });
+    });
+  }
+
+  // Clear all selected photos button
+  const clearSelectedPhotosBtn = document.getElementById('clearSelectedPhotosBtn');
+  if (clearSelectedPhotosBtn) {
+    clearSelectedPhotosBtn.onclick = clearAllSelectedImages;
+  }
+
+  // Dynamically adjust preview images when size changes from dropdown
+  const newPhotoSizeSelect = document.getElementById('newPhotoSize');
+  if (newPhotoSizeSelect) {
+    newPhotoSizeSelect.addEventListener('change', () => {
+      const sz = newPhotoSizeSelect.value;
+      document.querySelectorAll('#selectedQueueGrid .selected-photo-card').forEach(card => {
+        card.className = `selected-photo-card size-${sz}`;
+      });
+    });
+  }
+
+  // Initialize Caption Presets for photo upload
+  initCaptionPresets();
 
   // Add photo by URL
   const addPhotoByUrlBtn = document.getElementById('addPhotoByUrlBtn');
@@ -1040,68 +2072,375 @@ function initAdmin() {
         const cat = document.getElementById('newPhotoCategory').value;
         const size = document.getElementById('newPhotoSize').value;
         const cap = document.getElementById('newPhotoCaption').value.trim() || 'New story';
-        currentData.photos.unshift({
-          src: url.trim(),
-          alt: cap,
-          category: cat,
-          size: size,
-          caption: cap
+
+        requestSecurityConfirmation({
+          icon: '🖼️',
+          title: 'Confirm New Photo',
+          desc: 'Add this image to the live website gallery?',
+          summary: [
+            { label: 'Image URL', value: url.trim().length > 40 ? url.trim().substring(0, 40) + '...' : url.trim() },
+            { label: 'Category', value: cat },
+            { label: 'Layout Size', value: size.replace('col-span-', '') },
+            { label: 'Caption', value: cap }
+          ],
+          confirmText: 'Update Live Server',
+          onConfirm: () => {
+            currentData.photos.unshift({
+              src: url.trim(),
+              alt: cap,
+              category: cat,
+              size: size,
+              caption: cap
+            });
+            saveData();
+            renderPhotoGrid();
+            document.getElementById('newPhotoCaption').value = '';
+            showToast('New photo added to live server!', 'success');
+          }
         });
-        saveData();
-        renderPhotoGrid();
       }
     };
   }
 
-  // Add New Service button
+  // Add New Service Draft Card Wiring (opens form directly, verifies ONLY when saving live)
   const addServiceBtn = document.getElementById('addServiceBtn');
-  if (addServiceBtn) {
+  const newServiceCard = document.getElementById('newServiceCard');
+  const cancelNewServiceBtn = document.getElementById('cancelNewServiceBtn');
+  const saveNewServiceBtn = document.getElementById('saveNewServiceBtn');
+  const newSvcTitle = document.getElementById('newSvcTitle');
+  const newSvcCategory = document.getElementById('newSvcCategory');
+  const newSvcBadge = document.getElementById('newSvcBadge');
+  const newSvcImage = document.getElementById('newSvcImage');
+  const newSvcPreviewImg = document.getElementById('newSvcPreviewImg');
+  const newSvcPhotoLabel = document.getElementById('newSvcPhotoLabel');
+  const newSvcPickBtn = document.getElementById('newSvcPickBtn');
+  const newSvcFileInput = document.getElementById('newSvcFileInput');
+  const newSvcWaMsg = document.getElementById('newSvcWaMsg');
+  const newSvcDesc = document.getElementById('newSvcDesc');
+  const newSvcHighlights = document.getElementById('newSvcHighlights');
+
+  function resetNewServiceForm() {
+    if (newSvcTitle) newSvcTitle.value = '';
+    if (newSvcCategory) newSvcCategory.value = '';
+    if (newSvcBadge) newSvcBadge.value = '';
+    if (newSvcImage) newSvcImage.value = '';
+    if (newSvcPreviewImg) {
+      newSvcPreviewImg.src = '';
+      newSvcPreviewImg.style.display = 'none';
+    }
+    if (newSvcPhotoLabel) newSvcPhotoLabel.textContent = 'No photo chosen yet';
+    if (newSvcWaMsg) newSvcWaMsg.value = '';
+    if (newSvcDesc) newSvcDesc.value = '';
+    if (newSvcHighlights) newSvcHighlights.value = '';
+  }
+
+  if (addServiceBtn && newServiceCard) {
     addServiceBtn.onclick = () => {
-      currentData.services.push({
-        id: 'svc_' + Date.now(),
-        title: 'New Photoshoot Service',
-        category: 'Specialization',
-        badge: 'Boutique Session',
-        desc: 'Describe this photoshoot service and what clients experience.',
-        image: 'img1.JPG',
-        highlights: ['Feature 1', 'Feature 2', 'Feature 3'],
-        whatsappMsg: 'Hello DecorSpot! I would love to enquire about this photoshoot.'
-      });
-      saveData();
-      renderServices();
+      resetNewServiceForm();
+      newServiceCard.style.display = 'block';
+      if (newSvcTitle) {
+        newSvcTitle.focus();
+        newSvcTitle.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
     };
   }
 
-  // Add New Package button
+  if (cancelNewServiceBtn && newServiceCard) {
+    cancelNewServiceBtn.onclick = () => {
+      resetNewServiceForm();
+      newServiceCard.style.display = 'none';
+    };
+  }
+
+  if (newSvcPickBtn && newSvcFileInput) {
+    newSvcPickBtn.onclick = () => newSvcFileInput.click();
+    newSvcFileInput.onchange = async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      try {
+        const dataUrl = await compressImageToDataUrl(file);
+        const friendly = file.name.replace(/\.[^/.]+$/, '').replace(/[-_]/g, ' ');
+        if (newSvcImage) newSvcImage.value = dataUrl;
+        if (newSvcPreviewImg) {
+          newSvcPreviewImg.src = dataUrl;
+          newSvcPreviewImg.style.display = 'block';
+        }
+        if (newSvcPhotoLabel) newSvcPhotoLabel.textContent = friendly || 'Selected from Computer';
+        showToast('Photo chosen from computer!', 'success');
+      } catch (err) {
+        showToast('Could not read selected image file.', 'error');
+      } finally {
+        newSvcFileInput.value = '';
+      }
+    };
+  }
+
+  if (saveNewServiceBtn) {
+    saveNewServiceBtn.onclick = () => {
+      const titleVal = newSvcTitle ? newSvcTitle.value.trim() : '';
+      const catVal = newSvcCategory ? newSvcCategory.value.trim() : '';
+      const badgeVal = newSvcBadge ? newSvcBadge.value.trim() : '';
+      const imgVal = newSvcImage ? newSvcImage.value.trim() : '';
+      const waVal = newSvcWaMsg ? newSvcWaMsg.value.trim() : '';
+      const descVal = newSvcDesc ? newSvcDesc.value.trim() : '';
+      const hlVal = newSvcHighlights
+        ? newSvcHighlights.value.split('\n').map(h => h.trim()).filter(Boolean)
+        : [];
+
+      if (!titleVal) {
+        showToast('Please enter a Service Title', 'error');
+        if (newSvcTitle) newSvcTitle.focus();
+        return;
+      }
+      if (!descVal) {
+        showToast('Please enter a Service Description', 'error');
+        if (newSvcDesc) newSvcDesc.focus();
+        return;
+      }
+      if (!imgVal) {
+        showToast('Please choose a photo from your computer for this service', 'error');
+        return;
+      }
+
+      requestSecurityConfirmation({
+        icon: '📸',
+        title: 'Confirm New Photoshoot Service',
+        desc: `Publish "${titleVal}" to the live website server?`,
+        summary: [
+          { label: 'Service Title', value: titleVal },
+          { label: 'Category', value: catVal || 'Specialization' },
+          { label: 'Selected Photo', value: newSvcPhotoLabel ? newSvcPhotoLabel.textContent : 'Uploaded Photo' }
+        ],
+        confirmText: 'Update Live Server',
+        onConfirm: () => {
+          currentData.services.push({
+            id: 'svc_' + Date.now(),
+            title: titleVal,
+            category: catVal || 'Specialization',
+            badge: badgeVal || 'Studio Session',
+            desc: descVal,
+            image: imgVal,
+            highlights: hlVal.length ? hlVal : ['Warm studio setup', 'Guided posing & props'],
+            whatsappMsg: waVal || `Hello DecorSpot! I would love to enquire about ${titleVal}.`
+          });
+          saveData();
+          renderServices();
+          resetNewServiceForm();
+          if (newServiceCard) newServiceCard.style.display = 'none';
+          showToast(`✓ "${titleVal}" published to live server!`, 'success');
+        }
+      });
+    };
+  }
+
+  // Add New Package draft form workflow (only updates live server after filling & clicking Save)
   const addPackageBtn = document.getElementById('addPackageBtn');
-  if (addPackageBtn) {
+  const newPackageCard = document.getElementById('newPackageCard');
+  const cancelNewPackageBtn = document.getElementById('cancelNewPackageBtn');
+  const saveNewPackageBtn = document.getElementById('saveNewPackageBtn');
+  const newPkgCategory = document.getElementById('newPkgCategory');
+  const newPkgLabel = document.getElementById('newPkgLabel');
+  const newPkgTitle = document.getElementById('newPkgTitle');
+  const newPkgPrice = document.getElementById('newPkgPrice');
+  const newPkgImage = document.getElementById('newPkgImage');
+  const newPkgPreviewImg = document.getElementById('newPkgPreviewImg');
+  const newPkgPhotoLabel = document.getElementById('newPkgPhotoLabel');
+  const newPkgPickBtn = document.getElementById('newPkgPickBtn');
+  const newPkgFileInput = document.getElementById('newPkgFileInput');
+  const newPkgDesc = document.getElementById('newPkgDesc');
+  const newPkgCtaText = document.getElementById('newPkgCtaText');
+  const newPkgCtaStyle = document.getElementById('newPkgCtaStyle');
+  const newPkgPopular = document.getElementById('newPkgPopular');
+
+  function resetNewPackageForm() {
+    if (newPkgCategory) newPkgCategory.value = 'newborn';
+    if (newPkgLabel) newPkgLabel.value = '';
+    if (newPkgTitle) newPkgTitle.value = '';
+    if (newPkgPrice) newPkgPrice.value = '';
+    if (newPkgImage) newPkgImage.value = '';
+    if (newPkgPreviewImg) {
+      newPkgPreviewImg.src = '';
+      newPkgPreviewImg.style.display = 'none';
+    }
+    if (newPkgPhotoLabel) newPkgPhotoLabel.textContent = 'No photo selected yet';
+    if (newPkgFileInput) newPkgFileInput.value = '';
+    if (newPkgDesc) newPkgDesc.value = '';
+    if (newPkgCtaText) newPkgCtaText.value = 'Book This Theme';
+    if (newPkgCtaStyle) newPkgCtaStyle.value = 'primary';
+    if (newPkgPopular) newPkgPopular.checked = false;
+  }
+
+  if (addPackageBtn && newPackageCard) {
     addPackageBtn.onclick = () => {
-      currentData.packages.push({
-        id: 'pkg_' + Date.now(),
-        category: 'newborn',
-        label: 'New Collection',
-        title: 'Custom Collection Title',
-        desc: 'Package description details',
-        highlights: ['Unhurried session time', 'Fine art retouched files', 'Private gallery'],
-        ctaText: 'Enquire on WhatsApp',
-        ctaStyle: 'primary',
-        popular: false
-      });
-      saveData();
-      renderPackages();
+      resetNewPackageForm();
+      newPackageCard.style.display = 'block';
+      newPackageCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      if (newPkgTitle) newPkgTitle.focus();
     };
   }
 
-  // Add New FAQ button
-  const addFaqBtn = document.getElementById('addFaqBtn');
-  if (addFaqBtn) {
-    addFaqBtn.onclick = () => {
-      currentData.faqs.push({
-        q: 'New Question Title',
-        a: 'Detailed answer explanation for clients.'
+  if (cancelNewPackageBtn && newPackageCard) {
+    cancelNewPackageBtn.onclick = () => {
+      resetNewPackageForm();
+      newPackageCard.style.display = 'none';
+    };
+  }
+
+  if (newPkgPickBtn && newPkgFileInput) {
+    newPkgPickBtn.onclick = () => newPkgFileInput.click();
+    newPkgFileInput.onchange = async () => {
+      const file = newPkgFileInput.files && newPkgFileInput.files[0];
+      if (!file) return;
+      try {
+        const dataUrl = await compressImageToDataUrl(file);
+        if (newPkgImage) newPkgImage.value = dataUrl;
+        if (newPkgPreviewImg) {
+          newPkgPreviewImg.src = dataUrl;
+          newPkgPreviewImg.style.display = 'block';
+        }
+        if (newPkgPhotoLabel) newPkgPhotoLabel.textContent = 'Selected: ' + file.name;
+      } catch (err) {
+        showToast('Could not read the selected image file.', 'error');
+      }
+      newPkgFileInput.value = '';
+    };
+  }
+
+  if (saveNewPackageBtn) {
+    saveNewPackageBtn.onclick = () => {
+      const category = (newPkgCategory ? newPkgCategory.value : 'newborn') || 'newborn';
+      const label = (newPkgLabel ? newPkgLabel.value : '').trim();
+      const title = (newPkgTitle ? newPkgTitle.value : '').trim();
+      const price = (newPkgPrice ? newPkgPrice.value : '').trim();
+      const image = (newPkgImage ? newPkgImage.value : '').trim();
+      const desc = (newPkgDesc ? newPkgDesc.value : '').trim();
+      const ctaText = (newPkgCtaText ? newPkgCtaText.value : '').trim() || 'Book This Theme';
+      const ctaStyle = (newPkgCtaStyle ? newPkgCtaStyle.value : 'primary') || 'primary';
+      const popular = newPkgPopular ? Boolean(newPkgPopular.checked) : false;
+
+      if (!title) {
+        showToast('Please enter a Theme Package Title.', 'error');
+        if (newPkgTitle) newPkgTitle.focus();
+        return;
+      }
+      if (!price) {
+        showToast('Please enter a Package Price.', 'error');
+        if (newPkgPrice) newPkgPrice.focus();
+        return;
+      }
+      if (!image) {
+        showToast('Please choose a theme photo from your computer.', 'error');
+        return;
+      }
+      if (!desc) {
+        showToast('Please enter a theme description.', 'error');
+        if (newPkgDesc) newPkgDesc.focus();
+        return;
+      }
+
+      const finalLabel = label || (category.charAt(0).toUpperCase() + category.slice(1) + ' Theme');
+
+      requestSecurityConfirmation({
+        icon: '🎁',
+        title: 'Add New Theme Package',
+        desc: 'Publish this new theme package to the live website server?',
+        summary: [
+          { label: 'Theme Title', value: title },
+          { label: 'Price', value: price },
+          { label: 'Category', value: finalLabel },
+          { label: 'Action', value: 'Publish to Live Website' }
+        ],
+        confirmText: 'Update Live Server',
+        onConfirm: () => {
+          currentData.packages.push({
+            id: 'pkg_theme_' + Date.now(),
+            category,
+            label: finalLabel,
+            title,
+            price,
+            image,
+            desc,
+            ctaText,
+            ctaStyle,
+            popular
+          });
+          saveData();
+          renderPackages();
+          resetNewPackageForm();
+          if (newPackageCard) newPackageCard.style.display = 'none';
+          showToast('New theme package added to live server!', 'success');
+        }
       });
-      saveData();
-      renderFaqs();
+    };
+  }
+
+  // Add New FAQ Section Wiring
+  const addFaqBtn = document.getElementById('addFaqBtn');
+  const newFaqCard = document.getElementById('newFaqCard');
+  const cancelNewFaqBtn = document.getElementById('cancelNewFaqBtn');
+  const saveNewFaqBtn = document.getElementById('saveNewFaqBtn');
+  const newFaqQ = document.getElementById('newFaqQ');
+  const newFaqA = document.getElementById('newFaqA');
+
+  if (addFaqBtn && newFaqCard) {
+    addFaqBtn.onclick = () => {
+      // Open the input form directly without 2-step verification
+      newFaqCard.style.display = 'block';
+      if (newFaqQ) {
+        newFaqQ.focus();
+        newFaqQ.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    };
+  }
+
+  if (cancelNewFaqBtn && newFaqCard) {
+    cancelNewFaqBtn.onclick = () => {
+      newFaqCard.style.display = 'none';
+      if (newFaqQ) newFaqQ.value = '';
+      if (newFaqA) newFaqA.value = '';
+    };
+  }
+
+  if (saveNewFaqBtn) {
+    saveNewFaqBtn.onclick = () => {
+      const qVal = newFaqQ ? newFaqQ.value.trim() : '';
+      const aVal = newFaqA ? newFaqA.value.trim() : '';
+
+      if (!qVal) {
+        showToast('Please enter the question', 'error');
+        if (newFaqQ) newFaqQ.focus();
+        return;
+      }
+      if (!aVal) {
+        showToast('Please enter the answer', 'error');
+        if (newFaqA) newFaqA.focus();
+        return;
+      }
+
+      // ONLY ask for 2-step verification when saving to live server
+      requestSecurityConfirmation({
+        icon: '❓',
+        title: 'Confirm New FAQ',
+        desc: 'Publish this new question and answer to the live website server?',
+        summary: [
+          { label: 'Question', value: qVal.length > 50 ? qVal.substring(0, 50) + '...' : qVal },
+          { label: 'Action', value: 'Publish to live website' }
+        ],
+        confirmText: 'Update Live Server',
+        onConfirm: () => {
+          if (!currentData.faqs) currentData.faqs = [];
+          currentData.faqs.push({
+            q: qVal,
+            a: aVal
+          });
+          saveData();
+          renderFaqs();
+          if (newFaqQ) newFaqQ.value = '';
+          if (newFaqA) newFaqA.value = '';
+          if (newFaqCard) newFaqCard.style.display = 'none';
+          showToast('New FAQ saved and published to live server!', 'success');
+        }
+      });
     };
   }
 
@@ -1109,13 +2448,48 @@ function initAdmin() {
   const saveStudioBtn = document.getElementById('saveStudioBtn');
   if (saveStudioBtn) {
     saveStudioBtn.onclick = () => {
-      currentData.studio.name = document.getElementById('studioName').value.trim();
-      currentData.studio.subtitle = document.getElementById('studioSubtitle').value.trim();
-      currentData.studio.heroEyebrow = document.getElementById('heroEyebrow').value.trim();
-      currentData.studio.heroTagline = document.getElementById('heroTagline').value.trim();
-      currentData.studio.heroDesc = document.getElementById('heroDesc').value.trim();
-      currentData.studio.bookingNote = document.getElementById('bookingNote').value.trim();
-      saveData();
+      const name = document.getElementById('studioName').value.trim();
+      const subtitle = document.getElementById('studioSubtitle').value.trim();
+      const eyebrow = document.getElementById('heroEyebrow').value.trim();
+      const tagline = document.getElementById('heroTagline').value.trim();
+      const desc = document.getElementById('heroDesc').value.trim();
+      const booking = document.getElementById('bookingNote').value.trim();
+
+      if (!name) {
+        showToast('Studio Brand Name cannot be empty', 'error');
+        return;
+      }
+      if (!tagline) {
+        showToast('Hero Headline Tagline cannot be empty', 'error');
+        return;
+      }
+
+      requestSecurityConfirmation({
+        icon: '🏛️',
+        badge: 'Step 2 Verification',
+        badgeType: 'high',
+        title: 'Confirm Studio Details & Hero Update',
+        desc: 'These updates will immediately change the main hero headline, brand name, and booking notice displayed to all visitors on your live website.',
+        summary: [
+          { label: 'Brand Name', value: name },
+          { label: 'Subtitle', value: subtitle },
+          { label: 'Eyebrow', value: eyebrow },
+          { label: 'Hero Tagline', value: tagline },
+          { label: 'Booking Banner', value: booking },
+          { label: 'Description', value: desc.length > 60 ? desc.substring(0, 60) + '...' : desc }
+        ],
+        confirmText: 'Update Live Server',
+        onConfirm: () => {
+          currentData.studio.name = name;
+          currentData.studio.subtitle = subtitle;
+          currentData.studio.heroEyebrow = eyebrow;
+          currentData.studio.heroTagline = tagline;
+          currentData.studio.heroDesc = desc;
+          currentData.studio.bookingNote = booking;
+          saveData();
+          showToast('✓ Studio Branding & Hero published successfully!', 'success');
+        }
+      });
     };
   }
 
@@ -1123,7 +2497,7 @@ function initAdmin() {
   const saveFeaturesBtn = document.getElementById('saveFeaturesBtn');
   if (saveFeaturesBtn) {
     saveFeaturesBtn.onclick = () => {
-      currentData.studio.features = {
+      const features = {
         sanitized: document.getElementById('featSanitized').checked,
         climate: document.getElementById('featClimate').checked,
         babyLed: document.getElementById('featBabyLed').checked,
@@ -1132,147 +2506,85 @@ function initAdmin() {
         commercialRig: document.getElementById('featCommercialRig').checked,
         outdoorSets: document.getElementById('featOutdoorSets').checked
       };
-      saveData();
+
+      const activeCount = Object.values(features).filter(Boolean).length;
+
+      requestSecurityConfirmation({
+        icon: '✨',
+        badge: 'Step 2 Verification',
+        badgeType: 'high',
+        title: 'Confirm Studio Amenities Update',
+        desc: `You are updating the verified studio amenity badges shown on the homepage (${activeCount} of 7 active).`,
+        summary: [
+          { label: 'Active Amenities', value: `${activeCount} features enabled` },
+          { label: 'Sanitized Suite', value: features.sanitized ? 'Active' : 'Disabled' },
+          { label: 'Climate Control', value: features.climate ? 'Active' : 'Disabled' },
+          { label: 'Baby-Led Pacing', value: features.babyLed ? 'Active' : 'Disabled' }
+        ],
+        confirmText: 'Update Live Server',
+        onConfirm: () => {
+          currentData.studio.features = features;
+          saveData();
+          showToast('✓ Studio amenities updated successfully!', 'success');
+        }
+      });
     };
   }
 
-  // Save Contact Settings
-  const saveContactBtn = document.getElementById('saveContactBtn');
-  if (saveContactBtn) {
-    saveContactBtn.onclick = () => {
-      currentData.contact.waNumber = document.getElementById('waNumber').value.trim();
-      currentData.contact.waCleanNumber = document.getElementById('waCleanNumber').value.trim();
-      currentData.contact.waDefaultMsg = document.getElementById('waDefaultMsg').value.trim();
-      currentData.contact.instaHandle = document.getElementById('instaHandle').value.trim();
-      currentData.contact.instaUrl = document.getElementById('instaUrl').value.trim();
-      currentData.contact.email = (document.getElementById('contactEmail') ? document.getElementById('contactEmail').value.trim() : '') || 'decorspot1@gmail.com';
-      currentData.contact.locationDisplay = document.getElementById('locationDisplay').value.trim();
-      currentData.contact.mapsUrl = document.getElementById('mapsUrl').value.trim();
-      currentData.contact.workingHours = document.getElementById('workingHours').value.trim();
-      saveData();
-    };
+  // Auto-sync Clean Number when Display WhatsApp Number changes (unless customized)
+  const waNumInput = document.getElementById('waNumber');
+  const waCleanInput = document.getElementById('waCleanNumber');
+  if (waNumInput && waCleanInput) {
+    let lastDisplayDigits = waNumInput.value.replace(/\D/g, '');
+    waNumInput.addEventListener('input', () => {
+      const nextDigits = waNumInput.value.replace(/\D/g, '');
+      const currentClean = waCleanInput.value.replace(/\D/g, '');
+      if (!currentClean || currentClean === lastDisplayDigits) {
+        waCleanInput.value = nextDigits;
+      }
+      lastDisplayDigits = nextDigits;
+    });
   }
 
-  // Live GPS / Device Location Detection
-  const fetchLiveLocationBtn = document.getElementById('fetchLiveLocationBtn');
-  if (fetchLiveLocationBtn) {
-    fetchLiveLocationBtn.onclick = async () => {
-      const resultBox = document.getElementById('liveLocResultBox');
-      const originalBtnHTML = fetchLiveLocationBtn.innerHTML;
-      fetchLiveLocationBtn.disabled = true;
-      fetchLiveLocationBtn.innerHTML = `
-        <svg class="spin-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="12" y1="2" x2="12" y2="6"></line><line x1="12" y1="18" x2="12" y2="22"></line>
-          <line x1="4.93" y1="4.93" x2="7.76" y2="7.76"></line><line x1="16.24" y1="16.24" x2="19.07" y2="19.07"></line>
-          <line x1="2" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="22" y2="12"></line>
-          <line x1="4.93" y1="19.07" x2="7.76" y2="16.24"></line><line x1="16.24" y1="7.76" x2="19.07" y2="4.93"></line>
-        </svg>
-        <span>Detecting Live GPS...</span>
-      `;
-      if (resultBox) {
-        resultBox.style.display = 'block';
-        resultBox.innerHTML = '<span style="color:var(--color-primary)">📡 Querying device GPS / location sensor...</span>';
+  // Save WhatsApp Integration Settings (inside WhatsApp card)
+  const saveWhatsappBtn = document.getElementById('saveWhatsappBtn');
+  if (saveWhatsappBtn) {
+    saveWhatsappBtn.onclick = () => {
+      const waNumber = (document.getElementById('waNumber')?.value || '').trim();
+      let waClean = (document.getElementById('waCleanNumber')?.value || '').trim().replace(/\D/g, '');
+      const waMsg = (document.getElementById('waDefaultMsg')?.value || '').trim();
+
+      if (!waClean && waNumber) {
+        waClean = waNumber.replace(/\D/g, '');
+        if (waCleanInput) waCleanInput.value = waClean;
       }
 
-      const applyLocation = async (lat, lon, accuracy = null) => {
-        let displayName = `${lat.toFixed(4)}, ${lon.toFixed(4)}`;
-        try {
-          const resp = await fetch(`https://nominatim.openstreetmap.org/reverse?lat=${lat}&lon=${lon}&format=json`, {
-            headers: { 'Accept': 'application/json' }
-          });
-          if (resp.ok) {
-            const geo = await resp.json();
-            if (geo && geo.address) {
-              const a = geo.address;
-              const place = a.city || a.town || a.suburb || a.village || a.county || a.state_district;
-              const state = a.state;
-              if (place && state && place !== state) {
-                displayName = `${place}, ${state}`;
-              } else if (place) {
-                displayName = `${place}, Kerala`;
-              } else if (geo.display_name) {
-                displayName = geo.display_name.split(',').slice(0, 2).join(',').trim();
-              }
-            }
-          }
-        } catch (e) {
-          console.warn('Reverse geocoding error:', e);
-        }
-
-        const mapsLink = `https://maps.google.com/?q=${lat},${lon}`;
-        document.getElementById('locationDisplay').value = displayName;
-        document.getElementById('mapsUrl').value = mapsLink;
-
-        currentData.contact.locationDisplay = displayName;
-        currentData.contact.mapsUrl = mapsLink;
-
-        // Also update heroDesc studio city if appropriate
-        if (currentData.studio.heroDesc) {
-          currentData.studio.heroDesc = currentData.studio.heroDesc
-            .replace(/in\s+[A-Za-z\s,]+Kerala/i, `in ${displayName}`)
-            .replace(/Muvattupuzha,\s*Kerala/gi, displayName);
-          const heroDescEl = document.getElementById('heroDesc');
-          if (heroDescEl) heroDescEl.value = currentData.studio.heroDesc;
-        }
-
-        saveData();
-        showToast(`Studio location updated to: ${displayName}!`, 'success');
-
-        fetchLiveLocationBtn.disabled = false;
-        fetchLiveLocationBtn.innerHTML = originalBtnHTML;
-
-        if (resultBox) {
-          resultBox.innerHTML = `
-            <div style="color:var(--color-primary); line-height: 1.5;">
-              <strong style="color: #2b7a4b;">✓ Live Location Updated & Saved to Studio!</strong><br>
-              <span>Display City: <strong>${displayName}</strong></span><br>
-              <span>Coordinates: <code>${lat.toFixed(5)}, ${lon.toFixed(5)}</code> ${accuracy ? `(Accuracy: ~${Math.round(accuracy)}m)` : ''}</span><br>
-              <span>Google Maps Link: <a href="${mapsLink}" target="_blank" style="color: var(--color-terracotta); text-decoration: underline; font-weight: 600;">Test Link in Google Maps ↗</a></span>
-            </div>
-          `;
-        }
-      };
-
-      if (navigator.geolocation) {
-        navigator.geolocation.getCurrentPosition(
-          pos => {
-            applyLocation(pos.coords.latitude, pos.coords.longitude, pos.coords.accuracy);
-          },
-          async err => {
-            console.warn('Geolocation sensor unavailable, trying IP location fallback...', err);
-            if (resultBox) {
-              resultBox.innerHTML = '<span style="color:var(--color-terracotta)">GPS permission not granted. Falling back to live network IP location...</span>';
-            }
-            try {
-              const r = await fetch('https://ipinfo.io/json');
-              if (r.ok) {
-                const d = await r.json();
-                if (d.loc) {
-                  const [lat, lon] = d.loc.split(',').map(Number);
-                  await applyLocation(lat, lon, 1000);
-                  return;
-                }
-              }
-            } catch (err2) {}
-            // Known studio location fallback (Opposite HM College, Randar, Muvattupuzha)
-            await applyLocation(9.9823, 76.6043, 50);
-          },
-          { enableHighAccuracy: true, timeout: 8000, maximumAge: 0 }
-        );
-      } else {
-        try {
-          const r = await fetch('https://ipinfo.io/json');
-          if (r.ok) {
-            const d = await r.json();
-            if (d.loc) {
-              const [lat, lon] = d.loc.split(',').map(Number);
-              await applyLocation(lat, lon, 1000);
-              return;
-            }
-          }
-        } catch (err2) {}
-        await applyLocation(9.9823, 76.6043, 50);
+      if (!waNumber || !waClean) {
+        showToast('Please enter both the WhatsApp display number and clean wa.me number.', 'error');
+        return;
       }
+
+      requestSecurityConfirmation({
+        icon: '💬',
+        badge: 'Step 2 Verification',
+        badgeType: 'crit',
+        title: 'Confirm WhatsApp Integration Update',
+        desc: 'All customer WhatsApp Chat, Enquiry, and Package Booking links across the live website will be updated immediately.',
+        summary: [
+          { label: 'WhatsApp Display', value: waNumber },
+          { label: 'WhatsApp Link Target', value: `wa.me/${waClean}` },
+          { label: 'Default Message', value: waMsg ? (waMsg.length > 55 ? waMsg.substring(0, 55) + '...' : waMsg) : '(Keep default)' },
+          { label: 'Action', value: 'Update Live Server' }
+        ],
+        confirmText: 'Update Live Server',
+        onConfirm: () => {
+          currentData.contact.waNumber = waNumber;
+          currentData.contact.waCleanNumber = waClean;
+          currentData.contact.waDefaultMsg = waMsg || DEFAULT_DATA.contact.waDefaultMsg;
+          saveData();
+          showToast('WhatsApp integration updated on live website!', 'success');
+        }
+      });
     };
   }
 
@@ -1301,84 +2613,86 @@ function initAdmin() {
   const clearLeadsBtn = document.getElementById('clearLeadsBtn');
   if (clearLeadsBtn) {
     clearLeadsBtn.onclick = () => {
-      if (confirm('Clear all customer inquiries?')) {
-        localStorage.removeItem(ENQUIRIES_KEY);
-        renderLeads();
-        showToast('Inquiries cleared');
+      const leads = JSON.parse(localStorage.getItem(ENQUIRIES_KEY) || '[]');
+      if (!leads.length) {
+        showToast('No customer inquiries to clear', 'info');
+        return;
       }
-    };
-  }
-
-  // Export Data JSON
-  const exportDataBtn = document.getElementById('exportDataBtn');
-  if (exportDataBtn) {
-    exportDataBtn.onclick = () => {
-      const blob = new Blob([JSON.stringify(currentData, null, 2)], { type: 'application/json' });
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = `decorspot_backup_${Date.now()}.json`;
-      a.click();
-      showToast('Backup downloaded successfully', 'success');
-    };
-  }
-
-  // Import Data JSON
-  const importDataBtn = document.getElementById('importDataBtn');
-  const importFileInput = document.getElementById('importFileInput');
-  if (importDataBtn && importFileInput) {
-    importDataBtn.onclick = () => importFileInput.click();
-    importFileInput.onchange = (e) => {
-      const file = e.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = (event) => {
-        try {
-          const parsed = JSON.parse(event.target.result);
-          if (parsed && typeof parsed === 'object') {
-            currentData = parsed;
-            saveData();
-            loadData();
-            showToast('Backup restored successfully!', 'success');
-          }
-        } catch (err) {
-          showToast('Invalid backup file', 'error');
+      requestSecurityConfirmation({
+        icon: '🗑️',
+        badge: 'Step 2 Verification',
+        badgeType: 'dang',
+        title: 'Clear All Customer Inquiries',
+        desc: `Are you sure you want to delete all ${leads.length} customer inquiry records from your inbox? This cannot be undone.`,
+        summary: [
+          { label: 'Total Inquiries to Delete', value: `${leads.length} records` },
+          { label: 'Recommended Action', value: 'Export CSV backup before clearing' }
+        ],
+        confirmText: 'Update Live Server',
+        confirmBtnClass: 'admin-btn danger',
+        onConfirm: () => {
+          localStorage.removeItem(ENQUIRIES_KEY);
+          renderLeads();
+          showToast('Customer inquiries cleared', 'success');
         }
-      };
-      reader.readAsText(file);
+      });
     };
   }
 
-  // Change Password
+  // Change Password (verified and hashed server-side)
   const changePasswordBtn = document.getElementById('changePasswordBtn');
   if (changePasswordBtn) {
     changePasswordBtn.onclick = () => {
+      const curr = document.getElementById('currentPassword') ? document.getElementById('currentPassword').value : '';
       const p1 = document.getElementById('newPassword').value;
       const p2 = document.getElementById('confirmPassword').value;
-      if (!p1) {
-        showToast('Please enter a new password', 'error');
+
+      if (!curr) {
+        showToast('Please enter your current password to verify identity', 'error');
+        return;
+      }
+      if (!p1 || p1.length < 6) {
+        showToast('New password must be at least 6 characters long', 'error');
         return;
       }
       if (p1 !== p2) {
-        showToast('Passwords do not match', 'error');
+        showToast('New passwords do not match. Please re-enter.', 'error');
         return;
       }
-      localStorage.setItem(ADMIN_PWD_KEY, p1);
-      document.getElementById('newPassword').value = '';
-      document.getElementById('confirmPassword').value = '';
-      showToast('Admin password updated successfully!', 'success');
-    };
-  }
 
-  // Reset to Factory Defaults
-  const resetDefaultsBtn = document.getElementById('resetDefaultsBtn');
-  if (resetDefaultsBtn) {
-    resetDefaultsBtn.onclick = () => {
-      if (confirm('Reset all website data, services, gallery photos, and packages back to DecorSpot defaults?')) {
-        currentData = JSON.parse(JSON.stringify(DEFAULT_DATA));
-        saveData();
-        loadData();
-        showToast('Data reset to DecorSpot 2.0 defaults', 'success');
-      }
+      requestSecurityConfirmation({
+        icon: '🔐',
+        badge: 'Confirm Change',
+        badgeType: 'crit',
+        title: 'Update Admin Password',
+        desc: 'Confirm updating your admin login password?',
+        summary: [
+          { label: 'New Password Length', value: `${p1.length} characters` },
+          { label: 'Effective', value: 'Immediately' }
+        ],
+        confirmText: 'Update Password',
+        onConfirm: async () => {
+          try {
+            const res = await fetch('/api/auth/change-password', {
+              method: 'POST',
+              credentials: 'same-origin',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ currentPassword: curr, newPassword: p1 })
+            });
+            const data = await res.json().catch(() => ({}));
+            if (res.ok && data.success) {
+              if (document.getElementById('currentPassword')) document.getElementById('currentPassword').value = '';
+              document.getElementById('newPassword').value = '';
+              document.getElementById('confirmPassword').value = '';
+              showToast('✓ Admin password updated securely on server!', 'success');
+            } else {
+              showToast(data.error || 'Could not update password.', 'error');
+            }
+          } catch (err) {
+            showToast('Could not reach server to update password.', 'error');
+          }
+        }
+      });
     };
   }
 

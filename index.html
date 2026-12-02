@@ -118,7 +118,7 @@
     <div class="container">
       <div class="nav-inner">
         <!-- Brand Logo -->
-        <a href="#top" class="brand-logo-link" title="DecorSpot 2.0 - Home">
+        <a href="index.html" class="brand-logo-link" title="DecorSpot 2.0 - Home">
           <img src="logo.jpg" alt="decorspot 2.0 logo" class="brand-avatar" />
           <div class="brand-text-wrap">
             <span class="brand-title">DecorSpot 2.0 </span>
@@ -128,13 +128,12 @@
 
         <!-- Desktop Navigation Links -->
         <nav class="nav-links-desktop" aria-label="Primary navigation">
-          <a href="#services" class="nav-item">Photoshoot Services</a>
-          <a href="#story" class="nav-item">Our approach</a>
-          <a href="#gallery" class="nav-item">Gallery</a>
-          <a href="#packages" class="nav-item">Packages</a>
-          <a href="#faq" class="nav-item">Good to know</a>
+          <a href="index.html" class="nav-item active">Home</a>
+          <a href="services.html" class="nav-item">Photoshoot Services</a>
+          <a href="gallery.html" class="nav-item">Gallery</a>
+          <a href="packages.html" class="nav-item">Packages</a>
           
-          <!-- Instagram Tag Link -->
+          <!-- Instagram Tag Link (Direct to Instagram) -->
           <a href="https://www.instagram.com/decorspot2.0?stkn=cG9yaDgxZTJtbzA1&utm_source=qr" target="_blank" rel="noopener noreferrer" class="nav-insta-tag" title="Follow @decorspot2.0 on Instagram">
             <svg class="nav-insta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
@@ -144,7 +143,7 @@
             <span>@decorspot2.0</span>
           </a>
 
-          <!-- WhatsApp Direct Enquire Button -->
+          <!-- WhatsApp Direct Enquire Button (Direct to WhatsApp) -->
           <a href="https://wa.me/918891236399?text=Hello%20DecorSpot%20Studio!%20I%20would%20love%20to%20enquire%20about%20booking%20a%20photoshoot." target="_blank" rel="noopener noreferrer" class="btn-nav-whatsapp" title="Chat on WhatsApp">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
@@ -154,11 +153,6 @@
               <line x1="7" y1="17" x2="17" y2="7"></line>
               <polyline points="7 7 17 7 17 17"></polyline>
             </svg>
-          </a>
-
-          <!-- Admin Portal Link -->
-          <a href="admin.html" class="nav-item" style="opacity: 0.65; font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.12em;" title="Studio Admin Dashboard">
-            Admin
           </a>
         </nav>
 
@@ -175,13 +169,10 @@
 
     <!-- Mobile Slide-Down Drawer -->
     <div class="mobile-menu-drawer" id="mobileMenuDrawer" aria-label="Mobile navigation">
-      <a href="#services" class="mobile-nav-link">Photoshoot Services</a>
-      <a href="#story" class="mobile-nav-link">Our approach</a>
-      <a href="#gallery" class="mobile-nav-link">Gallery</a>
-      <a href="#packages" class="mobile-nav-link">Packages</a>
-      <a href="#faq" class="mobile-nav-link">Good to know</a>
-      <a href="#enquire" class="mobile-nav-link">Contact studio</a>
-      <a href="admin.html" class="mobile-nav-link" style="color: var(--color-terracotta); font-weight: 600;">Studio Admin Panel ↗</a>
+      <a href="index.html" class="mobile-nav-link active">Home</a>
+      <a href="services.html" class="mobile-nav-link">Photoshoot Services</a>
+      <a href="gallery.html" class="mobile-nav-link">Gallery</a>
+      <a href="packages.html" class="mobile-nav-link">Packages</a>
 
       <a href="https://www.instagram.com/decorspot2.0?stkn=cG9yaDgxZTJtbzA1&utm_source=qr" target="_blank" rel="noopener noreferrer" class="mobile-insta-tag">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -238,7 +229,7 @@
             </a>
 
             <!-- Services Anchor Link -->
-            <a href="#services" class="btn-hero-gallery">
+            <a href="services.html" class="btn-hero-gallery">
               <span>View Services</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
@@ -272,10 +263,10 @@
     </div>
 
     <!-- Scroll Indicator -->
-    <a href="#services" class="scroll-indicator">
+    <div class="scroll-indicator">
       <span class="scroll-line"></span>
       <span>scroll gently</span>
-    </a>
+    </div>
   </section>
 
   <!-- ========================================================================
@@ -423,540 +414,40 @@
     </div>
   </section>
 
+  
   <!-- ========================================================================
-       PHOTOSHOOT SERVICES / SPECIALIZATIONS (#services)
+       PHYSICAL STUDIO SPACES & AMBIENCE TOUR
        ======================================================================== -->
-  <section class="services-section" id="services">
+  <section style="padding: 70px 0; background: #fff; border-top: 1px solid rgba(37,63,53,0.08);">
     <div class="container">
-      <div class="services-header">
-        <p class="services-eyebrow">studio specializations</p>
-        <h2 class="services-headline">
-          All Types of Photoshoots.<br>
-          <span class="services-headline-highlight">One Timeless Style.</span>
-        </h2>
-        <p class="services-sub">
-          While our baby &amp; newborn sanctuary remains deeply cherished, our studio brings the same gentle warmth, masterclass lighting, and artistic eye to every milestone in your life and business.
-        </p>
+      <div style="text-align: center; max-width: 680px; margin: 0 auto 40px;">
+        <p style="font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-terracotta); font-weight: 700;">Our Physical Haven</p>
+        <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 4vw, 2.6rem); color: var(--color-primary); margin-top: 8px;">Explore DecorSpot 2.0 Studio</h2>
+        <p style="color: var(--color-text-muted); font-size: 0.95rem; margin-top: 10px;">Visit us at Parolil Building, Near HM Training School, Randarkara, Muvattupuzha. Equipped with Godox professional lighting, client lounge, and sanitized props suite.</p>
       </div>
 
-      <div class="services-grid" id="servicesGrid">
-        <!-- 1. Newborn & Baby -->
-        <article class="service-card" data-service-id="newborn">
-          <div class="service-card-media">
-            <img src="img1.JPG" alt="Newborn & Baby Portraits" class="service-card-img" loading="lazy" />
-            <span class="service-badge-pill">Signature Sanctuary</span>
-            <span class="service-tag-pill">Hospital-Grade Clean</span>
-          </div>
-          <div class="service-card-content">
-            <div>
-              <h3 class="service-card-title">Newborn &amp; Baby Portraits</h3>
-              <p class="service-card-desc">Our tranquil, 28°C climate-controlled haven for babies 5 to 21 days old and milestone sitters. Purely baby-led, unhurried, and extraordinarily safe.</p>
-              <ul class="service-card-highlights">
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Cozy 28°C climate-controlled newborn suite</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Hospital-grade sanitized organic wraps &amp; bonnets</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>100% baby-led pacing with feeding &amp; cuddling pauses</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Includes delicate parent &amp; sibling cuddle portraits</span></li>
-              </ul>
-            </div>
-            <a href="https://wa.me/918891236399?text=Hello%20DecorSpot!%20I'd%20love%20to%20enquire%20about%20a%20Newborn%20/%20Baby%20Photoshoot." target="_blank" rel="noopener noreferrer" class="btn-primary-whatsapp service-card-cta">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-              <span>Enquire for Newborn</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </a>
-          </div>
-        </article>
-
-        <!-- 2. Maternity & Motherhood -->
-        <article class="service-card" data-service-id="maternity">
-          <div class="service-card-media">
-            <img src="maternity_arch.jpg" alt="Maternity & Motherhood Portraits" class="service-card-img" loading="lazy" onerror="this.src='img1.JPG'" />
-            <span class="service-badge-pill">Motherhood Journey</span>
-            <span class="service-tag-pill">Designer Gowns</span>
-          </div>
-          <div class="service-card-content">
-            <div>
-              <h3 class="service-card-title">Maternity &amp; Motherhood</h3>
-              <p class="service-card-desc">Honoring the beauty, strength, and quiet glow of motherhood. Artful fine-art portraits celebrating your baby bump with your partner and family.</p>
-              <ul class="service-card-highlights">
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Curated designer maternity gowns &amp; flowing silk wraps</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Artful studio lighting or golden-hour outdoor glow</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Recommended between 28 to 34 weeks of pregnancy</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Partner &amp; older siblings warmly included in sessions</span></li>
-              </ul>
-            </div>
-            <a href="https://wa.me/918891236399?text=Hello%20DecorSpot!%20I'd%20love%20to%20enquire%20about%20a%20Maternity%20Photoshoot." target="_blank" rel="noopener noreferrer" class="btn-primary-whatsapp service-card-cta">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-              <span>Enquire for Maternity</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </a>
-          </div>
-        </article>
-
-        <!-- 3. Pre-Wedding & Couples -->
-        <article class="service-card" data-service-id="prewedding">
-          <div class="service-card-media">
-            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Pre-Wedding & Couples" class="service-card-img" loading="lazy" onerror="this.src='img1.JPG'" />
-            <span class="service-badge-pill">Love Stories</span>
-            <span class="service-tag-pill">Cinematic &amp; Candid</span>
-          </div>
-          <div class="service-card-content">
-            <div>
-              <h3 class="service-card-title">Pre-Wedding &amp; Couples</h3>
-              <p class="service-card-desc">Cinematic love stories crafted with genuine laughter, quiet intimacy, and romantic Kerala outdoor landscapes or minimalist editorial studio sets.</p>
-              <ul class="service-card-highlights">
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Picturesque outdoor scenic spots or editorial studio backdrops</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Direction that feels spontaneous, natural, and joyful</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Multiple styling &amp; wardrobe changes allowed</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>High-definition portrait edits &amp; cinematic short reel</span></li>
-              </ul>
-            </div>
-            <a href="https://wa.me/918891236399?text=Hello%20DecorSpot!%20I'd%20love%20to%20enquire%20about%20a%20Pre-Wedding%20/%20Couple%20Photoshoot." target="_blank" rel="noopener noreferrer" class="btn-primary-whatsapp service-card-cta">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-              <span>Enquire for Pre-Wedding</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </a>
-          </div>
-        </article>
-
-        <!-- 4. Pre-Birthday Shoot -->
-        <article class="service-card" data-service-id="birthday">
-          <div class="service-card-media">
-            <img src="prebirthday_toddler.jpg" alt="Pre-Birthday Shoot" class="service-card-img" loading="lazy" onerror="this.src='img1.JPG'" />
-            <span class="service-badge-pill">Pre-Birthday Magic</span>
-            <span class="service-tag-pill">Custom Theme Sets</span>
-          </div>
-          <div class="service-card-content">
-            <div>
-              <h3 class="service-card-title">Pre-Birthday Shoot</h3>
-              <p class="service-card-desc">Pre-birthday milestone magic, custom theme backdrops, joyful celebration setups, and lively milestone portraits for your growing little one.</p>
-              <ul class="service-card-highlights">
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Custom themed floral, balloon &amp; vintage sets</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Playful celebration sets &amp; warm clean styling</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Sibling &amp; family celebratory portraits included</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>High-res digital gallery delivered within days</span></li>
-              </ul>
-            </div>
-            <a href="https://wa.me/918891236399?text=Hello%20DecorSpot!%20I'd%20love%20to%20enquire%20about%20a%20Pre-Birthday%20Shoot." target="_blank" rel="noopener noreferrer" class="btn-primary-whatsapp service-card-cta">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-              <span>Enquire for Pre-Birthday</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </a>
-          </div>
-        </article>
-
-        <!-- 5. Commercial & Brand -->
-        <article class="service-card" data-service-id="commercial">
-          <div class="service-card-media">
-            <img src="commercial_beauty.jpg" alt="Commercial & Brand Imagery" class="service-card-img" loading="lazy" onerror="this.src='img1.JPG'" />
-            <span class="service-badge-pill">Brand &amp; Fashion</span>
-            <span class="service-tag-pill">Studio 4K Rig</span>
-          </div>
-          <div class="service-card-content">
-            <div>
-              <h3 class="service-card-title">Commercial &amp; Brand Imagery</h3>
-              <p class="service-card-desc">Impactful visual narratives for brands, fashion labels, jewellery, e-commerce, culinary arts, and professional executive profiles.</p>
-              <ul class="service-card-highlights">
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Full studio strobe lighting &amp; calibrated color profiles</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Lookbook, flat-lay &amp; high-fashion model shoots</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>High-volume e-commerce catalog turnaround</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Full commercial usage rights included</span></li>
-              </ul>
-            </div>
-            <a href="https://wa.me/918891236399?text=Hello%20DecorSpot!%20I'd%20love%20to%20enquire%20about%20a%20Commercial%20/%20Brand%20/%20Product%20Shoot." target="_blank" rel="noopener noreferrer" class="btn-primary-whatsapp service-card-cta">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-              <span>Enquire for Commercial</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </a>
-          </div>
-        </article>
-
-        <!-- 6. Family & Generational Portraits -->
-        <article class="service-card" data-service-id="family">
-          <div class="service-card-media">
-            <img src="family_joy.jpg" alt="Family & Generational Portraits" class="service-card-img" loading="lazy" />
-            <span class="service-badge-pill">Heirloom Stories</span>
-            <span class="service-tag-pill">Timeless Keepsake</span>
-          </div>
-          <div class="service-card-content">
-            <div>
-              <h3 class="service-card-title">Family &amp; Generational Portraits</h3>
-              <p class="service-card-desc">Generations together under soft light. Documenting parents, children, and grandparents with honesty, warmth, and enduring grace.</p>
-              <ul class="service-card-highlights">
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Generations gathered in natural, loving connection</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Unhurried family pacing for kids &amp; elders</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Handcrafted fine art album options</span></li>
-                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Archival wall frames ready to hang</span></li>
-              </ul>
-            </div>
-            <a href="https://wa.me/918891236399?text=Hello%20DecorSpot!%20I'd%20love%20to%20enquire%20about%20a%20Family%20Portrait%20session." target="_blank" rel="noopener noreferrer" class="btn-primary-whatsapp service-card-cta">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-              <span>Enquire for Family</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       GALLERY SECTION (#gallery)
-       ======================================================================== -->
-  <section class="gallery-section" id="gallery">
-    <div class="container">
-      <div class="gallery-header">
-        <div>
-          <p class="gallery-eyebrow">a small collection</p>
-          <h2 class="gallery-headline">
-            The quiet<br>
-            <span class="gallery-headline-gold">kind of magic.</span>
-          </h2>
-        </div>
-
-        <p class="gallery-header-sub">
-          A glimpse at the honest, tactile stories we make across newborn, maternity, pre-wedding, pre-birthday, and commercial shoots.
-        </p>
-      </div>
-
-      <!-- Category Filter Buttons -->
-      <div class="gallery-filters">
-        <button type="button" class="filter-btn active" data-filter="all">All Stories</button>
-        <button type="button" class="filter-btn" data-filter="newborn">Newborn &amp; Baby</button>
-        <button type="button" class="filter-btn" data-filter="maternity">Maternity &amp; Motherhood</button>
-        <button type="button" class="filter-btn" data-filter="prewedding">Pre-Wedding &amp; Couples</button>
-        <button type="button" class="filter-btn" data-filter="birthday">Pre-Birthday</button>
-        <button type="button" class="filter-btn" data-filter="commercial">Commercial &amp; Brand</button>
-        <button type="button" class="filter-btn" data-filter="family">Family &amp; Details</button>
-      </div>
-
-      <!-- Bento Masonry Grid -->
-      <div class="gallery-grid">
-        <!-- 1. The quiet hour (Featured large portrait) -->
-        <figure class="gallery-item col-span-7-row-2" data-category="newborn">
-          <img src="img1.JPG" alt="Sleeping newborn wrapped in an oat-colored knit blanket" class="gallery-img" loading="lazy" />
-          <div class="gallery-vignette"></div>
-          <figcaption class="gallery-caption">
-            <span>the quiet hour</span>
-            <svg class="gallery-zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              <line x1="11" y1="8" x2="11" y2="14"></line>
-              <line x1="8" y1="11" x2="14" y2="11"></line>
-            </svg>
-          </figcaption>
-        </figure>
-
-        <!-- 2. Soft beginnings (Feet detail) -->
-        <figure class="gallery-item col-span-5" data-category="details">
-          <img src="img2.JPG" alt="Newborn tiny feet resting softly on an ivory linen blanket" class="gallery-img" loading="lazy" />
-          <div class="gallery-vignette"></div>
-          <figcaption class="gallery-caption">
-            <span>soft beginnings</span>
-            <svg class="gallery-zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-          </figcaption>
-        </figure>
-
-        <!-- 3. Small wonder (Baby swaddle in flowers) -->
-        <figure class="gallery-item col-span-5" data-category="newborn">
-          <img src="img3.JPG" alt="Swaddled newborn resting peacefully beside delicate florals" class="gallery-img" loading="lazy" />
-          <div class="gallery-vignette"></div>
-          <figcaption class="gallery-caption">
-            <span>small wonder</span>
-            <svg class="gallery-zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-          </figcaption>
-        </figure>
-
-        <!-- 4. Held close (Parent and newborn hands) -->
-        <figure class="gallery-item col-span-12" data-category="family">
-          <img src="img4.JPG" alt="Parent gently holding a newborn hand" class="gallery-img" loading="lazy" />
-          <div class="gallery-vignette"></div>
-          <figcaption class="gallery-caption">
-            <span>held close — parent &amp; baby</span>
-            <svg class="gallery-zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-          </figcaption>
-        </figure>
-
-        <!-- 5. First smile (Baby with knit bonnet) -->
-        <figure class="gallery-item col-span-6" data-category="newborn">
-          <img src="img5.JPG" alt="Baby smiling in gentle dream in organic knit bonnet" class="gallery-img" loading="lazy" />
-          <div class="gallery-vignette"></div>
-          <figcaption class="gallery-caption">
-            <span>gentle dream</span>
-            <svg class="gallery-zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-          </figcaption>
-        </figure>
-
-        <!-- 6. Motherhood embrace -->
-        <figure class="gallery-item col-span-6" data-category="family">
-          <img src="img6.JPG" alt="Mother gently cradling new baby in quiet morning light" class="gallery-img" loading="lazy" />
-          <div class="gallery-vignette"></div>
-          <figcaption class="gallery-caption">
-            <span>motherhood quietude</span>
-            <svg class="gallery-zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-          </figcaption>
-        </figure>
-
-        <!-- 7. Botanical Bloom (Maternity arch) -->
-        <figure class="gallery-item col-span-6" data-category="maternity">
-          <img src="maternity_arch.jpg" alt="Radiant maternity portrait in olive gown with botanical floral arch" class="gallery-img" loading="lazy" />
-          <div class="gallery-vignette"></div>
-          <figcaption class="gallery-caption">
-            <span>botanical bloom — maternity</span>
-            <svg class="gallery-zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-          </figcaption>
-        </figure>
-
-        <!-- 8. Serene Anticipation (Maternity studio) -->
-        <figure class="gallery-item col-span-6" data-category="maternity">
-          <img src="maternity_studio.jpg" alt="Minimalist studio maternity portrait in cozy cream knit dress" class="gallery-img" loading="lazy" />
-          <div class="gallery-vignette"></div>
-          <figcaption class="gallery-caption">
-            <span>serene anticipation — maternity</span>
-            <svg class="gallery-zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-          </figcaption>
-        </figure>
-
-        <!-- 9. Luxe Aesthetics (Commercial beauty) -->
-        <figure class="gallery-item col-span-6" data-category="commercial">
-          <img src="commercial_beauty.jpg" alt="Editorial commercial brand &amp; cosmetic product styling" class="gallery-img" loading="lazy" />
-          <div class="gallery-vignette"></div>
-          <figcaption class="gallery-caption">
-            <span>luxe aesthetics — commercial</span>
-            <svg class="gallery-zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-          </figcaption>
-        </figure>
-
-        <!-- 10. Boundless Joy (Family) -->
-        <figure class="gallery-item col-span-6" data-category="family">
-          <img src="family_joy.jpg" alt="Joyful family maternity portrait with dad lifting daughter" class="gallery-img" loading="lazy" />
-          <div class="gallery-vignette"></div>
-          <figcaption class="gallery-caption">
-            <span>boundless joy — family</span>
-            <svg class="gallery-zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-          </figcaption>
-        </figure>
-
-        <!-- 11. Boho Explorer (Pre-Birthday) -->
-        <figure class="gallery-item col-span-6" data-category="birthday">
-          <img src="prebirthday_toddler.jpg" alt="Little girl sitting on wicker chair with sunglasses in outdoor boho teepee set" class="gallery-img" loading="lazy" />
-          <div class="gallery-vignette"></div>
-          <figcaption class="gallery-caption">
-            <span>boho explorer — pre-birthday</span>
-            <svg class="gallery-zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-          </figcaption>
-        </figure>
-
-        <!-- 12. Teddy & Teepee Magic (Pre-Birthday) -->
-        <figure class="gallery-item col-span-6" data-category="birthday">
-          <img src="prebirthday_teddy.jpg" alt="Giant plush teddy bear and macrame teepee celebration backdrop" class="gallery-img" loading="lazy" />
-          <div class="gallery-vignette"></div>
-          <figcaption class="gallery-caption">
-            <span>teddy &amp; teepee magic — pre-birthday</span>
-            <svg class="gallery-zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-          </figcaption>
-        </figure>
-
-        <!-- 13. Sweet Milestones (Pre-Birthday) -->
-        <figure class="gallery-item col-span-6" data-category="birthday">
-          <img src="prebirthday_cake.jpg" alt="Bespoke milestone celebration cake with teddy bear toppers and cupcakes" class="gallery-img" loading="lazy" />
-          <div class="gallery-vignette"></div>
-          <figcaption class="gallery-caption">
-            <span>sweet milestones — pre-birthday</span>
-            <svg class="gallery-zoom-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-          </figcaption>
-        </figure>
-      </div>
-
-      <!-- Instagram Community Showcase Banner -->
-      <div class="gallery-insta-banner">
-        <div class="gallery-insta-info">
-          <h4>See our latest newborn stories on Instagram</h4>
-          <p>Tag your session moments with <strong>#DecorSpotBabies</strong> and <strong>@decorspot2.0</strong> to be featured.</p>
-        </div>
-
-        <a href="https://www.instagram.com/decorspot2.0?stkn=cG9yaDgxZTJtbzA1&utm_source=qr" target="_blank" rel="noopener noreferrer" class="btn-gallery-insta">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-          </svg>
-          <span>Follow @decorspot2.0</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       PACKAGES & SESSIONS (#packages)
-       ======================================================================== -->
-  <section class="story-section" id="packages" style="background-color: #fbf6f0; border-top: 1px solid rgba(37,63,53,0.08);">
-    <div class="container">
-      <div style="text-align: center; max-width: 720px; margin: 0 auto 36px;">
-        <p class="story-eyebrow" style="color: var(--color-terracotta);">considered collections</p>
-        <h2 class="story-headline" style="font-size: clamp(2.4rem, 4.5vw, 4.5rem); margin-top: 14px;">
-          Simple, honest packages.
-        </h2>
-        <p style="margin-top: 16px; color: var(--color-text-muted); font-size: 1rem;">
-          Transparent collections across Newborn, Maternity, Pre-Wedding, Pre-Birthday, Commercial, Custom Mades, and Outdoor shoots. Custom bespoke sessions are always available.
-        </p>
-      </div>
-
-      <!-- Package Category Filter Pills -->
-      <div class="package-filters" id="packageFilters">
-        <button type="button" class="package-filter-btn active" data-pkg-filter="all">All Collections</button>
-        <button type="button" class="package-filter-btn" data-pkg-filter="newborn">Newborn &amp; Baby</button>
-        <button type="button" class="package-filter-btn" data-pkg-filter="maternity">Maternity</button>
-        <button type="button" class="package-filter-btn" data-pkg-filter="prewedding">Pre-Wedding</button>
-        <button type="button" class="package-filter-btn" data-pkg-filter="birthday">Pre-Birthday</button>
-        <button type="button" class="package-filter-btn" data-pkg-filter="commercial">Commercial</button>
-        <button type="button" class="package-filter-btn" data-pkg-filter="custom">Custom Mades</button>
-        <button type="button" class="package-filter-btn" data-pkg-filter="outdoor">Outdoors</button>
-      </div>
-
-      <div class="process-grid" id="packagesListGrid" style="border: none; padding-top: 0; margin-top: 0;">
-        <!-- Package 1: Newborn Mini -->
-        <div style="background: rgba(255, 255, 255, 0.85); border: 1px solid rgba(37, 63, 53, 0.12); border-radius: 24px; padding: 36px 30px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-soft); position: relative;">
-          <div>
-            <span style="font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--color-primary); background: rgba(37, 63, 53, 0.08); padding: 4px 12px; border-radius: 999px;">Newborn Mini</span>
-            <h3 style="font-family: var(--font-display); font-size: 1.9rem; margin-top: 18px; color: var(--color-primary);">Little Dreamer</h3>
-            <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-top: 8px;">Ideal for parents seeking clean, classic newborn portraits of baby alone.</p>
-            <ul style="margin-top: 24px; display: flex; flex-direction: column; gap: 12px; font-size: 0.88rem; color: var(--color-text-main); list-style: none;">
-              <li style="display: flex; align-items: center; gap: 8px;">✓ 1.5 to 2 unhurried hours in 28°C warm suite</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ 2 bespoke setups &amp; sanitized organic wraps</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ 12 high-resolution retouched digital files</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ Private online viewing gallery</li>
-            </ul>
-          </div>
-          <div style="margin-top: 36px;">
-            <a href="https://wa.me/918891236399?text=Hello%20DecorSpot%20Studio!%20I%20would%20love%20to%20enquire%20about%20the%20Little%20Dreamer%20Package." target="_blank" rel="noopener noreferrer" class="btn-primary-whatsapp" style="width: 100%; justify-content: center; padding: 12px 20px; font-size: 0.85rem;">
-              <span>Enquire on WhatsApp</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </a>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+        <div style="border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-soft);">
+          <img src="studio_exterior.jpg" alt="DecorSpot Studio Exterior" style="width: 100%; height: 230px; object-fit: cover;" onerror="this.src='img1.JPG'" />
+          <div style="padding: 16px; background: #faf6f0;">
+            <h4 style="color: var(--color-primary); font-family: var(--font-display); font-size: 1.15rem;">Storefront &amp; Building</h4>
+            <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-top: 4px;">Parolil Building on Randarkara main route with easy access &amp; parking.</p>
           </div>
         </div>
 
-        <!-- Package 2: Signature Newborn -->
-        <div style="background: #fff; border: 2px solid var(--color-terracotta); border-radius: 24px; padding: 36px 30px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-elevated); position: relative;">
-          <div style="position: absolute; top: -14px; right: 28px; background: var(--color-terracotta); color: #fff; font-family: var(--font-mono); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.15em; padding: 4px 14px; border-radius: 999px; font-weight: 700;">Most Cherished</div>
-          <div>
-            <span style="font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--color-terracotta); background: rgba(198, 133, 109, 0.12); padding: 4px 12px; border-radius: 999px;">Signature Newborn</span>
-            <h3 style="font-family: var(--font-display); font-size: 1.9rem; margin-top: 18px; color: var(--color-primary);">Cherished Miracle</h3>
-            <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-top: 8px;">Our complete family experience capturing baby, parents, and siblings together.</p>
-            <ul style="margin-top: 24px; display: flex; flex-direction: column; gap: 12px; font-size: 0.88rem; color: var(--color-text-main); list-style: none;">
-              <li style="display: flex; align-items: center; gap: 8px; font-weight: 600;">✓ 2.5 to 3 unhurried hours</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ 4 bespoke setups + Parent &amp; Sibling portraits</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ 25 high-resolution fine art retouched files</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ Handcrafted premium keepsake photo album</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ Priority WhatsApp scheduling</li>
-            </ul>
-          </div>
-          <div style="margin-top: 36px;">
-            <a href="https://wa.me/918891236399?text=Hello%20DecorSpot%20Studio!%20I%20would%20love%20to%20enquire%20about%20the%20Cherished%20Miracle%20Package." target="_blank" rel="noopener noreferrer" class="btn-primary-whatsapp" style="width: 100%; justify-content: center; background: var(--color-terracotta); padding: 13px 20px; font-size: 0.88rem;">
-              <span>Enquire on WhatsApp</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </a>
+        <div style="border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-soft);">
+          <img src="studio_interior_lights.jpg" alt="DecorSpot Studio 4K Lighting Rig &amp; Private Lounge" style="width: 100%; height: 230px; object-fit: cover;" onerror="this.src='img3.JPG'" />
+          <div style="padding: 16px; background: #faf6f0;">
+            <h4 style="color: var(--color-primary); font-family: var(--font-display); font-size: 1.15rem;">4K Lighting Rig &amp; Private Lounge</h4>
+            <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-top: 4px;">Godox commercial strobe lights and soft diffusers paired with a peaceful private lounge for feeding &amp; rest.</p>
           </div>
         </div>
 
-        <!-- Package 3: Pre-Wedding Cinematic -->
-        <div style="background: rgba(255, 255, 255, 0.85); border: 1px solid rgba(37, 63, 53, 0.12); border-radius: 24px; padding: 36px 30px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-soft); position: relative;">
-          <div>
-            <span style="font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--color-primary); background: rgba(37, 63, 53, 0.08); padding: 4px 12px; border-radius: 999px;">Pre-Wedding Cinematic</span>
-            <h3 style="font-family: var(--font-display); font-size: 1.9rem; margin-top: 18px; color: var(--color-primary);">The Eternal Love Story</h3>
-            <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-top: 8px;">A romantic, editorial photo session telling your unique couple journey.</p>
-            <ul style="margin-top: 24px; display: flex; flex-direction: column; gap: 12px; font-size: 0.88rem; color: var(--color-text-main); list-style: none;">
-              <li style="display: flex; align-items: center; gap: 8px;">✓ Half-day shoot (Studio + Outdoor Scenic)</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ 3 wardrobe &amp; styling changes</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ 35 signature retouched portraits</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ Short cinematic 4K video teaser reel</li>
-            </ul>
-          </div>
-          <div style="margin-top: 36px;">
-            <a href="https://wa.me/918891236399?text=Hello%20DecorSpot%20Studio!%20I%20would%20love%20to%20enquire%20about%20the%20Pre-Wedding%20Package." target="_blank" rel="noopener noreferrer" class="btn-primary-whatsapp" style="width: 100%; justify-content: center; padding: 12px 20px; font-size: 0.85rem;">
-              <span>Enquire on WhatsApp</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </a>
-          </div>
-        </div>
-
-        <!-- Package 4: Custom Made -->
-        <div style="background: #fff; border: 2px solid var(--color-terracotta); border-radius: 24px; padding: 36px 30px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-elevated); position: relative;">
-          <div style="position: absolute; top: -14px; right: 28px; background: var(--color-terracotta); color: #fff; font-family: var(--font-mono); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.15em; padding: 4px 14px; border-radius: 999px; font-weight: 700;">Most Cherished</div>
-          <div>
-            <span style="font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--color-terracotta); background: rgba(198, 133, 109, 0.12); padding: 4px 12px; border-radius: 999px;">Custom Made</span>
-            <h3 style="font-family: var(--font-display); font-size: 1.9rem; margin-top: 18px; color: var(--color-primary);">Bespoke Creative Concept</h3>
-            <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-top: 8px;">A tailor-made portrait experience crafted entirely around your unique creative vision, themes, and personal milestones.</p>
-            <ul style="margin-top: 24px; display: flex; flex-direction: column; gap: 12px; font-size: 0.88rem; color: var(--color-text-main); list-style: none;">
-              <li style="display: flex; align-items: center; gap: 8px; font-weight: 600;">✓ Dedicated concept consultation &amp; moodboard curation</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ Custom studio set building &amp; specialized thematic props</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ Curated wardrobe styling guidance &amp; luxury wraps</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ 25 signature fine-art retouched deliverables</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ Private high-resolution online proofing gallery</li>
-            </ul>
-          </div>
-          <div style="margin-top: 36px;">
-            <a href="https://wa.me/918891236399?text=Hello%20DecorSpot%20Studio!%20I%20would%20love%20to%20enquire%20about%20the%20Bespoke%20Creative%20Concept%20(Custom%20Made)%20Package." target="_blank" rel="noopener noreferrer" class="btn-primary-whatsapp" style="width: 100%; justify-content: center; background: var(--color-terracotta); padding: 13px 20px; font-size: 0.88rem;">
-              <span>Enquire on WhatsApp</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </a>
-          </div>
-        </div>
-
-        <!-- Package 5: Outdoors -->
-        <div style="background: rgba(255, 255, 255, 0.85); border: 1px solid rgba(37, 63, 53, 0.12); border-radius: 24px; padding: 36px 30px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-soft); position: relative;">
-          <div>
-            <span style="font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--color-primary); background: rgba(37, 63, 53, 0.08); padding: 4px 12px; border-radius: 999px;">Outdoors</span>
-            <h3 style="font-family: var(--font-display); font-size: 1.9rem; margin-top: 18px; color: var(--color-primary);">Golden Hour Landscape</h3>
-            <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-top: 8px;">Sun-drenched, natural light storytelling across scenic outdoor locations in Kerala—lush gardens, serene riversides, and golden fields.</p>
-            <ul style="margin-top: 24px; display: flex; flex-direction: column; gap: 12px; font-size: 0.88rem; color: var(--color-text-main); list-style: none;">
-              <li style="display: flex; align-items: center; gap: 8px;">✓ 2 to 3 unhurried golden-hour shooting hours</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ Handpicked scenic outdoor locations across Kerala</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ Spontaneous, candid and authentic interactive moments</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ 30 high-resolution color-graded signature portraits</li>
-              <li style="display: flex; align-items: center; gap: 8px;">✓ Full travel &amp; equipment setup included</li>
-            </ul>
-          </div>
-          <div style="margin-top: 36px;">
-            <a href="https://wa.me/918891236399?text=Hello%20DecorSpot%20Studio!%20I%20would%20love%20to%20enquire%20about%20the%20Golden%20Hour%20Landscape%20(Outdoors)%20Package." target="_blank" rel="noopener noreferrer" class="btn-primary-whatsapp" style="width: 100%; justify-content: center; padding: 12px 20px; font-size: 0.85rem;">
-              <span>Enquire on WhatsApp</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </a>
+        <div style="border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-soft);">
+          <img src="studio_interior_reception.jpg" alt="DecorSpot Studio Properties &amp; Reception" style="width: 100%; height: 230px; object-fit: cover;" onerror="this.src='img2.JPG'" />
+          <div style="padding: 16px; background: #faf6f0;">
+            <h4 style="color: var(--color-primary); font-family: var(--font-display); font-size: 1.15rem;">Studio Properties &amp; Reception</h4>
+            <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-top: 4px;">Welcoming client reception area and curated collection of props, thematic sets &amp; milestone accessories.</p>
           </div>
         </div>
       </div>
@@ -964,7 +455,7 @@
   </section>
 
   <!-- ========================================================================
-       FAQ ACCORDION SECTION (#faq)
+       GOOD TO KNOW / FAQ SECTION (#faq)
        ======================================================================== -->
   <section class="faq-section" id="faq">
     <div class="container">
@@ -977,12 +468,12 @@
           </h2>
 
           <p class="faq-sub">
-            There is no perfect way to do a newborn session. There is only your way, on this particular day.
+            There is no perfect way to do a photoshoot session. There is only your way, on this particular day. Explore common questions below or chat directly on WhatsApp.
           </p>
 
           <div style="margin-top: 36px;">
-            <a href="https://wa.me/918891236399?text=Hello%20decorspot%2C%20I%20have%20a%20question%20about%20your%20photography%20sessions." target="_blank" rel="noopener noreferrer" class="btn-nav-whatsapp" style="background: rgba(255,255,255,0.7);">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <a href="https://wa.me/918891236399?text=Hello%20decorspot%2C%20I%20have%20a%20question%20about%20your%20photography%20sessions." target="_blank" rel="noopener noreferrer" class="btn-faq-whatsapp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
               </svg>
               <span>Have a question? Ask on WhatsApp</span>
@@ -1033,12 +524,12 @@
           <!-- Question 4 -->
           <div class="faq-item">
             <button type="button" class="faq-question-btn" aria-expanded="false">
-              <span class="faq-question-text">Do you provide all props and outfits?</span>
+              <span class="faq-question-text">Do you provide newborn wardrobe and dresses?</span>
               <span class="faq-toggle-circle">+</span>
             </button>
             <div class="faq-answer-wrap">
               <p class="faq-answer-text">
-                Yes! We have an extensive collection of heirloom organic swaddles, hand-knitted mohair bonnets, vintage wooden bowls, and delicate headbands. Everything is laundered with hypoallergenic baby-safe detergent before every session.
+                Yes! We provide newborn wardrobe and theme-based baby dresses for photoshoots, along with sanitized organic wraps, handmade mohair bonnets, and theme props. Please note that we do not provide maternity wardrobe.
               </p>
             </div>
           </div>
@@ -1130,22 +621,20 @@
 
             <div class="form-group">
               <label class="form-label" for="parentPhone">Phone or WhatsApp number</label>
-              <input type="tel" id="parentPhone" class="form-input" placeholder="e.g. +91 98765 43210" required />
+              <input type="number" id="parentPhone" class="form-input" placeholder="e.g. 9876543210" required />
             </div>
 
             <div class="form-group">
               <label class="form-label" for="sessionType">We are enquiring about</label>
               <div class="select-wrapper">
                 <select id="sessionType" class="form-select">
-                  <option value="Newborn &amp; Baby Session (5–21 days)">Newborn &amp; Baby Session (5–21 days)</option>
-                  <option value="Maternity &amp; Motherhood Portraits">Maternity &amp; Motherhood Portraits</option>
-                  <option value="Pre-Wedding &amp; Couple Story">Pre-Wedding &amp; Couple Story</option>
+                  <option value="Newborn or Baby Shoot">Newborn or Baby Shoot</option>
                   <option value="Pre-Birthday Shoot">Pre-Birthday Shoot</option>
-                  <option value="Commercial / Product / Brand Shoot">Commercial / Product / Brand Shoot</option>
-                  <option value="Family &amp; Generational Portraits">Family &amp; Generational Portraits</option>
-                  <option value="Custom Made / Bespoke Creative Session">Custom Made / Bespoke Creative Session</option>
-                  <option value="Outdoors / Golden Hour Shoot">Outdoors / Golden Hour Shoot</option>
-                  <option value="Baby Milestone Session (3–12 months)">Baby Milestone Session (3–12 months)</option>
+                  <option value="Maternity Shoot">Maternity Shoot</option>
+                  <option value="Family Shoot">Family Shoot</option>
+                  <option value="Pre-Wedding Shoot">Pre-Wedding Shoot</option>
+                  <option value="Commercial Shoot">Commercial Shoot</option>
+                  <option value="Other / General Enquiry">Other / General Enquiry</option>
                 </select>
                 <svg class="select-caret" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <polyline points="6 9 12 15 18 9"></polyline>
@@ -1211,53 +700,6 @@
        ======================================================================== -->
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-inner">
-        <div>
-          <div class="footer-brand">
-            <img src="logo.jpg" alt="decorspot emblem" class="footer-avatar" />
-            <div>
-              <p class="footer-brand-title">decorspot</p>
-              <p class="footer-brand-sub">portrait studio / 2.0</p>
-            </div>
-          </div>
-
-          <p class="footer-promise">
-            Soft light. Slow mornings. Photographs that feel like home.
-          </p>
-        </div>
-
-        <div class="footer-links-group">
-          <a href="https://maps.app.goo.gl/cPeBJjtVVJp8Q8dy6" target="_blank" rel="noopener noreferrer" class="footer-link footer-location-link" title="Open Google Maps Location">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            <span class="footer-location-text">Parolil Building, Near HM Training School, Randarkara, Muvattupuzha P.O. – 686673</span>
-          </a>
-          
-          <a href="https://www.instagram.com/decorspot2.0?stkn=cG9yaDgxZTJtbzA1&utm_source=qr" target="_blank" rel="noopener noreferrer" class="footer-link" style="color: #e8c86e; font-weight: 600;">
-            Instagram: @decorspot2.0
-          </a>
-
-          <a href="https://wa.me/918891236399?text=Hello%20DecorSpot%20Studio!%20I%20would%20love%20to%20enquire%20about%20booking%20a%20photoshoot." target="_blank" rel="noopener noreferrer" class="footer-link">
-            WhatsApp Hotline
-          </a>
-
-          <a href="mailto:decorspot1@gmail.com" class="footer-link" style="color: #8ec3f8;">
-            decorspot1@gmail.com
-          </a>
-
-          <a href="#top" class="footer-link" style="display: inline-flex; align-items: center; gap: 4px;">
-            <span>Back to top</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="12" y1="19" x2="12" y2="5"></line>
-              <polyline points="5 12 12 5 19 12"></polyline>
-            </svg>
-          </a>
-
-          <a href="admin.html" class="footer-link admin-access-link" style="opacity: 0.9; font-size: 0.8rem; font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.15em; color: var(--color-terracotta); font-weight: 700; transition: opacity 0.3s;" title="Studio Admin Panel">
-            ⚙️ Studio Admin Panel ↗
-          </a>
-        </div>
-      </div>
-
       <div class="footer-bottom-bar">
         <p>&copy; 2026 DecorSpot 2.0 Studio. All rights reserved. Designed for timeless newborn, maternity, pre-wedding, pre-birthday &amp; commercial photography.</p>
         <p>Email: <a href="mailto:decorspot1@gmail.com" style="text-decoration: underline;">decorspot1@gmail.com</a> | Instagram: <a href="https://www.instagram.com/decorspot2.0?stkn=cG9yaDgxZTJtbzA1&utm_source=qr" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">@decorspot2.0</a> | WhatsApp: <a href="https://wa.me/918891236399" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">+91 88912 36399</a> | Location: <a href="https://maps.app.goo.gl/cPeBJjtVVJp8Q8dy6" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;" class="footer-maps-bottom-link">Parolil Building, Randarkara – Google Maps ↗</a></p>
@@ -1297,6 +739,6 @@
   <div class="toast-notice" id="toastNotice"></div>
 
   <!-- Main Interaction Scripts -->
-  <script src="script.js?v=2.2"></script>
+  <script src="script.js?v=4.5"></script>
 </body>
 </html>

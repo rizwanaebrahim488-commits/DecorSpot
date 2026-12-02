@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DecorSpot 2.0 — Studio Admin Panel & CMS</title>
   <meta name="description" content="Admin CMS panel for DecorSpot 2.0 Portrait Studio" />
+  <meta name="robots" content="noindex, nofollow" />
   <link rel="icon" type="image/svg+xml" href="logo.jpg" />
   <link rel="stylesheet" href="style.css?v=2.2" />
   <style>
@@ -253,6 +254,185 @@
     .category-tag.birthday { background: rgba(250, 230, 158, 0.5); color: #8e6812; }
     .category-tag.commercial { background: rgba(37, 63, 53, 0.14); color: var(--color-primary-dark); }
     .category-tag.family { background: rgba(216, 225, 214, 0.4); color: var(--color-forest); }
+    /* Caption Presets & Chips */
+    .caption-presets-box {
+      margin-top: -6px;
+      margin-bottom: 16px;
+      background: #fbf9f6;
+      border: 1px dashed rgba(37, 63, 53, 0.2);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .caption-presets-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .caption-presets-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .caption-presets-badge {
+      font-size: 0.74rem;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--color-primary);
+    }
+    .caption-cat-name {
+      font-size: 0.72rem;
+      color: var(--color-terracotta);
+      font-weight: 600;
+      font-family: var(--font-mono);
+    }
+    .caption-presets-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .caption-select-compact {
+      padding: 5px 10px !important;
+      font-size: 0.78rem !important;
+      height: auto !important;
+      width: auto !important;
+      min-width: 200px;
+      border-radius: 8px !important;
+      background: #fff;
+    }
+    .caption-clear-btn {
+      background: #fff;
+      border: 1px solid rgba(37, 63, 53, 0.2);
+      border-radius: 6px;
+      color: var(--color-text-muted);
+      font-size: 0.72rem;
+      font-family: var(--font-mono);
+      padding: 4px 10px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .caption-clear-btn:hover {
+      background: rgba(220, 39, 67, 0.1);
+      color: #dc2743;
+      border-color: #dc2743;
+    }
+    .caption-chips-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .caption-chip {
+      background: #fff;
+      border: 1px solid rgba(37, 63, 53, 0.18);
+      border-radius: 9999px;
+      padding: 5px 12px;
+      font-size: 0.78rem;
+      color: var(--color-primary);
+      cursor: pointer;
+      font-family: var(--font-body);
+      transition: all 0.2s ease;
+      line-height: 1.3;
+      user-select: none;
+    }
+    .caption-chip:hover {
+      background: rgba(37, 63, 53, 0.08);
+      border-color: var(--color-primary);
+      transform: translateY(-1px);
+    }
+    .caption-chip.active {
+      background: var(--color-primary);
+      color: #fff;
+      border-color: var(--color-primary);
+      box-shadow: 0 2px 6px rgba(37, 63, 53, 0.25);
+    }
+
+    /* Selected Images Simple Preview Strip */
+    .selected-queue-section {
+      margin-top: 14px;
+      margin-bottom: 18px;
+    }
+    .selected-queue-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .selected-queue-title {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--color-primary);
+    }
+    .selected-queue-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .selected-photo-card {
+      position: relative;
+      width: 140px;
+      height: 140px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--color-biscuit);
+      border: 2px solid rgba(37, 63, 53, 0.15);
+      box-shadow: 0 4px 12px rgba(37, 63, 53, 0.08);
+      transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+      flex-shrink: 0;
+    }
+    .selected-photo-card.size-col-span-7-row-2 {
+      width: 130px;
+      height: 185px;
+    }
+    .selected-photo-card.size-col-span-6 {
+      width: 160px;
+      height: 120px;
+    }
+    .selected-photo-card.size-col-span-5 {
+      width: 135px;
+      height: 160px;
+    }
+    .selected-photo-card.size-col-span-12 {
+      width: 240px;
+      height: 105px;
+    }
+    .selected-photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: all 0.25s ease;
+    }
+    .selected-photo-del-btn {
+      position: absolute;
+      top: 6px;
+      right: 6px;
+      width: 24px;
+      height: 24px;
+      background: rgba(220, 39, 67, 0.9);
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      line-height: 1;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+      transition: all 0.2s;
+      z-index: 5;
+    }
+    .selected-photo-del-btn:hover {
+      background: #dc2743;
+      transform: scale(1.15);
+    }
+
     .photo-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
@@ -333,6 +513,109 @@
       height: 18px;
       accent-color: var(--color-primary);
     }
+    /* Visual Gallery Photo Picker (Services & Packages) */
+    .admin-photo-picker-box {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: #fff;
+      border: 1.5px solid rgba(37, 63, 53, 0.14);
+      border-radius: 12px;
+      padding: 10px 14px;
+      flex-wrap: wrap;
+    }
+    .admin-photo-picker-thumb {
+      width: 68px;
+      height: 68px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid rgba(37, 63, 53, 0.12);
+      background: var(--color-biscuit);
+      flex-shrink: 0;
+    }
+    .admin-photo-picker-thumb.portrait {
+      width: 60px;
+      height: 75px;
+    }
+    .admin-photo-picker-info {
+      flex: 1;
+      min-width: 140px;
+    }
+    .admin-photo-picker-status {
+      font-size: 0.78rem;
+      color: var(--color-primary);
+      font-weight: 600;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .admin-photo-picker-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .gallery-picker-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(125px, 1fr));
+      gap: 12px;
+      max-height: 52vh;
+      overflow-y: auto;
+      padding: 4px 2px 10px;
+    }
+    .gallery-picker-item {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 2.5px solid transparent;
+      background: var(--color-biscuit);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 3px 10px rgba(37, 63, 53, 0.08);
+    }
+    .gallery-picker-item:hover {
+      transform: translateY(-2px);
+      border-color: var(--color-terracotta);
+    }
+    .gallery-picker-item.selected {
+      border-color: var(--color-primary);
+      box-shadow: 0 0 0 3px rgba(37, 63, 53, 0.22);
+    }
+    .gallery-picker-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .gallery-picker-item-cap {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(transparent, rgba(15, 28, 23, 0.85));
+      color: #fff;
+      font-size: 0.68rem;
+      padding: 16px 8px 6px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .gallery-picker-selected-check {
+      position: absolute;
+      top: 6px;
+      right: 6px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--color-primary);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+
     /* Leads Table */
     .leads-table-wrap {
       overflow-x: auto;
@@ -422,6 +705,150 @@
       border: 3px solid var(--color-terracotta);
       margin: 0 auto 16px;
     }
+
+    /* Security Confirmation Modal */
+    .security-modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 4000;
+      background: rgba(10, 25, 18, 0.72);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      animation: secFadeIn 0.2s ease;
+    }
+    @keyframes secFadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .security-modal-card {
+      background: #fff;
+      border-radius: 20px;
+      max-width: 540px;
+      width: 100%;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(37, 63, 53, 0.15);
+      overflow: hidden;
+      animation: secScaleUp 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes secScaleUp {
+      from { transform: scale(0.94); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+    .security-modal-header {
+      padding: 20px 24px;
+      border-bottom: 1px solid rgba(37, 63, 53, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #faf8f5;
+    }
+    .security-modal-icon {
+      font-size: 1.5rem;
+      line-height: 1;
+    }
+    .security-modal-badge {
+      font-size: 0.68rem;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 2px 8px;
+      border-radius: 999px;
+      display: inline-block;
+      margin-bottom: 4px;
+    }
+    .security-modal-badge.high { background: rgba(198, 133, 109, 0.18); color: var(--color-terracotta); }
+    .security-modal-badge.crit { background: rgba(30, 190, 93, 0.15); color: #0f7a3a; }
+    .security-modal-badge.dang { background: rgba(220, 39, 67, 0.15); color: #dc2743; }
+    .security-modal-title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--color-primary);
+      margin: 0;
+    }
+    .security-modal-close {
+      background: none;
+      border: none;
+      font-size: 1.6rem;
+      color: var(--color-primary);
+      cursor: pointer;
+      line-height: 1;
+      padding: 0 4px;
+    }
+    .security-modal-body {
+      padding: 22px 24px;
+    }
+    .security-modal-desc {
+      font-size: 0.9rem;
+      color: var(--color-text-muted);
+      margin-top: 0;
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+    .security-summary-box {
+      background: #fbf9f6;
+      border: 1px solid rgba(37, 63, 53, 0.14);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+    .security-summary-title {
+      font-size: 0.74rem;
+      font-family: var(--font-mono);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--color-primary);
+      margin: 0 0 10px 0;
+      font-weight: 700;
+    }
+    .security-summary-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.85rem;
+    }
+    .security-summary-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px dashed rgba(37, 63, 53, 0.1);
+      padding-bottom: 6px;
+    }
+    .security-summary-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .security-summary-label {
+      font-family: var(--font-mono);
+      color: var(--color-text-muted);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+    }
+    .security-summary-value {
+      font-weight: 600;
+      color: var(--color-primary);
+      text-align: right;
+      word-break: break-word;
+      max-width: 65%;
+    }
+    .security-danger-confirm {
+      margin-top: 14px;
+      background: rgba(220, 39, 67, 0.06);
+      border: 1px solid rgba(220, 39, 67, 0.2);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .security-modal-footer {
+      padding: 16px 24px;
+      border-top: 1px solid rgba(37, 63, 53, 0.1);
+      background: #faf8f5;
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+    }
   </style>
 </head>
 <body class="admin-page-wrap">
@@ -474,8 +901,8 @@
         <button class="admin-tab" role="tab" data-tab="faqs">
           ❓ FAQs
         </button>
-        <button class="admin-tab" role="tab" data-tab="backup">
-          ⚙️ Backup & Security
+        <button class="admin-tab" role="tab" data-tab="security">
+          🔒 Password & Security
         </button>
       </nav>
 
@@ -521,8 +948,63 @@
             <button class="admin-btn terracotta small" id="addServiceBtn">+ Add New Service</button>
           </div>
           <p style="font-size:0.9rem;color:var(--color-text-muted);margin-bottom:20px;">
-            DecorSpot 2.0 covers all photoshoot categories: Newborn, Maternity, Pre-Wedding, Pre-Birthday, Commercial & Brand, and Family Portraits. Edit details, images, and highlight bullets below:
+            DecorSpot 2.0 covers all photoshoot categories: Newborn, Maternity, Pre-Wedding, Pre-Birthday, Commercial & Brand, and Family Portraits. Edit details, pick photos from your computer, and save updates below:
           </p>
+
+          <!-- Draft New Photoshoot Service Form (Shown on '+ Add New Service') -->
+          <div id="newServiceCard" style="display:none;background:var(--color-biscuit);border:1.5px solid var(--color-terracotta);padding:20px;border-radius:14px;margin-bottom:24px;box-shadow:0 6px 18px rgba(37,63,53,0.08);">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+              <span style="font-family:var(--font-display);font-size:1.15rem;color:var(--color-primary);font-weight:700;">Add New Photoshoot Service</span>
+              <span style="font-size:0.75rem;padding:3px 10px;border-radius:20px;background:rgba(196,112,75,0.15);color:var(--color-terracotta);font-weight:600;">New Draft</span>
+            </div>
+            <div class="form-row tri-col">
+              <div>
+                <label class="admin-label">Service Title *</label>
+                <input type="text" class="admin-input" id="newSvcTitle" placeholder="e.g. Cake Smash & Toddler Shoot" />
+              </div>
+              <div>
+                <label class="admin-label">Category Pill Label</label>
+                <input type="text" class="admin-input" id="newSvcCategory" placeholder="e.g. Milestone Magic" />
+              </div>
+              <div>
+                <label class="admin-label">Tag Badge (Top Right)</label>
+                <input type="text" class="admin-input" id="newSvcBadge" placeholder="e.g. Custom Sets" />
+              </div>
+            </div>
+            <div class="form-row" style="align-items:stretch;">
+              <div>
+                <label class="admin-label">Service Photo (From Your Computer)</label>
+                <input type="hidden" id="newSvcImage" value="" />
+                <div class="admin-photo-picker-box">
+                  <img id="newSvcPreviewImg" src="" alt="Selected photo" class="admin-photo-picker-thumb" style="display:none;" />
+                  <div class="admin-photo-picker-info">
+                    <span id="newSvcPhotoLabel" class="admin-photo-picker-status">No photo chosen yet</span>
+                    <div class="admin-photo-picker-actions">
+                      <button type="button" class="admin-btn secondary small" id="newSvcPickBtn">Choose Photo from Computer</button>
+                      <input type="file" id="newSvcFileInput" accept="image/*" style="display:none;" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <label class="admin-label">WhatsApp Enquiry Template</label>
+                <input type="text" class="admin-input" id="newSvcWaMsg" placeholder="e.g. Hello DecorSpot! I'd love to enquire about..." />
+              </div>
+            </div>
+            <div class="form-group full-width" style="margin-bottom:14px;">
+              <label class="admin-label">Service Description *</label>
+              <textarea class="admin-textarea" id="newSvcDesc" rows="2" placeholder="Describe what happens in this photoshoot session..."></textarea>
+            </div>
+            <div class="form-group full-width" style="margin-bottom:18px;">
+              <label class="admin-label">Highlights / Inclusions (one per line)</label>
+              <textarea class="admin-textarea" id="newSvcHighlights" rows="3" style="font-family:var(--font-mono);font-size:0.82rem;" placeholder="Warm studio setup&#10;Props & outfits included&#10;Family portraits included"></textarea>
+            </div>
+            <div style="display:flex;gap:10px;justify-content:flex-end;">
+              <button type="button" class="admin-btn secondary small" id="cancelNewServiceBtn">Cancel</button>
+              <button type="button" class="admin-btn terracotta small" id="saveNewServiceBtn">Save Service &amp; Update Live Server</button>
+            </div>
+          </div>
+
           <div id="servicesList">
             <!-- Dynamically populated -->
           </div>
@@ -536,9 +1018,21 @@
           <div class="photo-upload-area" id="uploadArea">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40" style="margin:0 auto 10px;color:var(--color-terracotta);display:block;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
             <p style="font-weight:600;color:var(--color-primary);">Drag & drop photo files here or click to browse</p>
-            <p style="font-size:0.8rem;color:var(--color-text-muted);margin-top:4px;">Supports JPG, PNG, WebP • Auto-stored in browser memory</p>
+            <p style="font-size:0.8rem;color:var(--color-text-muted);margin-top:4px;">Supports JPG, PNG, WebP • Auto-detects portrait/landscape fit</p>
             <input type="file" id="photoInput" multiple accept="image/*" style="display:none;" />
           </div>
+
+          <!-- Selected Images Live Preview Strip -->
+          <div id="selectedQueueSection" class="selected-queue-section" style="display:none;">
+            <div class="selected-queue-header">
+              <span class="selected-queue-title">Selected Images (<span id="selectedQueueCount">0</span>)</span>
+              <button type="button" class="admin-btn secondary small" id="clearSelectedPhotosBtn" style="padding:2px 8px;font-size:0.75rem;">Clear All</button>
+            </div>
+            <div id="selectedQueueGrid" class="selected-queue-grid">
+              <!-- Dynamically populated selected photo cards with image preview and delete cross button -->
+            </div>
+          </div>
+
           <div class="form-row tri-col" style="margin-top:16px;">
             <div>
               <label class="admin-label">Category</label>
@@ -562,8 +1056,31 @@
               </select>
             </div>
             <div>
-              <label class="admin-label">Caption / Story Name</label>
-              <input type="text" class="admin-input" id="newPhotoCaption" placeholder="e.g. golden hour embrace" />
+              <label class="admin-label" style="display:flex;justify-content:space-between;align-items:center;">
+                <span>Caption / Story Name</span>
+                <span style="font-size:0.7rem;color:var(--color-terracotta);text-transform:none;letter-spacing:normal;font-weight:600;">Click suggestion or type</span>
+              </label>
+              <input type="text" class="admin-input" id="newPhotoCaption" placeholder="e.g. golden hour embrace" list="captionSuggestions" />
+              <datalist id="captionSuggestions"></datalist>
+            </div>
+          </div>
+
+          <!-- Suggested Captions Quick-Picker -->
+          <div class="caption-presets-box">
+            <div class="caption-presets-header">
+              <div class="caption-presets-title">
+                <span class="caption-presets-badge">Suggested Captions</span>
+                <span id="captionCategoryLabel" class="caption-cat-name">(Newborn & Baby)</span>
+              </div>
+              <div class="caption-presets-controls">
+                <select id="captionPresetSelect" class="admin-select caption-select-compact">
+                  <option value="">— Or browse all 6 photoshoot types —</option>
+                </select>
+                <button type="button" id="captionClearBtn" class="caption-clear-btn" title="Clear caption field">Clear</button>
+              </div>
+            </div>
+            <div id="captionChipsContainer" class="caption-chips-wrap">
+              <!-- Dynamically populated chips -->
             </div>
           </div>
           <div style="display:flex;gap:12px;margin-top:8px;">
@@ -595,12 +1112,85 @@
       <section class="admin-tab-panel" role="tabpanel" id="tab-packages">
         <div class="admin-card">
           <div class="admin-card-title">
-            <span>Pricing Packages & Collections</span>
+            <span>Theme-Based Packages &amp; Pricing</span>
             <button class="admin-btn terracotta small" id="addPackageBtn">+ Add New Package</button>
           </div>
           <p style="font-size:0.9rem;color:var(--color-text-muted);margin-bottom:20px;">
-            Create packages for Newborn, Maternity, Pre-Wedding, Pre-Birthday, Commercial, Custom Mades, and Outdoors. Clients will see these categorized in the "Packages" section on your website.
+            Manage studio theme packages, pricing, descriptions, and choose theme photos directly from your computer.
           </p>
+
+          <!-- NEW PACKAGE DRAFT FORM (hidden until + Add New Package is clicked) -->
+          <div id="newPackageCard" class="admin-service-card" style="display:none;background:var(--color-biscuit);border:1.5px solid var(--color-terracotta);padding:20px;border-radius:14px;margin-bottom:24px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+              <h4 style="font-size:1.05rem;font-weight:700;color:var(--color-deep-brown);margin:0;">Create New Theme Package</h4>
+              <button type="button" class="admin-btn outline small" id="cancelNewPackageBtn">Cancel</button>
+            </div>
+            <div class="admin-grid-2">
+              <div class="admin-form-group">
+                <label for="newPkgCategory">Category</label>
+                <select id="newPkgCategory" class="admin-input">
+                  <option value="newborn">Newborn</option>
+                  <option value="birthday">Pre-Birthday &amp; Birthday</option>
+                  <option value="family">Family &amp; Milestone</option>
+                  <option value="maternity">Maternity</option>
+                  <option value="prewedding">Pre-Wedding</option>
+                  <option value="commercial">Commercial</option>
+                  <option value="custom">Custom Theme</option>
+                </select>
+              </div>
+              <div class="admin-form-group">
+                <label for="newPkgLabel">Theme Badge Label</label>
+                <input type="text" id="newPkgLabel" class="admin-input" placeholder="e.g., Newborn Theme, Pre-Birthday Theme">
+              </div>
+              <div class="admin-form-group">
+                <label for="newPkgTitle">Theme Package Title</label>
+                <input type="text" id="newPkgTitle" class="admin-input" placeholder="e.g., Little Starfish Mermaid">
+              </div>
+              <div class="admin-form-group">
+                <label for="newPkgPrice">Package Price</label>
+                <input type="text" id="newPkgPrice" class="admin-input" placeholder="e.g., ₹4,999">
+              </div>
+            </div>
+            <div class="admin-form-group" style="margin-top:8px;">
+              <label>Theme Photo (Choose from your computer)</label>
+              <input type="hidden" id="newPkgImage" value="">
+              <div class="admin-photo-picker-box">
+                <img src="" alt="" id="newPkgPreviewImg" class="admin-photo-picker-thumb portrait" style="display:none;">
+                <div class="admin-photo-picker-info">
+                  <div class="admin-photo-picker-status" id="newPkgPhotoLabel">No photo selected yet</div>
+                  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
+                    <button type="button" class="admin-btn outline small" id="newPkgPickBtn">Choose Photo from Computer</button>
+                    <input type="file" id="newPkgFileInput" accept="image/*" style="display:none;">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="admin-form-group" style="margin-top:8px;">
+              <label for="newPkgDesc">Theme Description &amp; Ambience Details</label>
+              <textarea id="newPkgDesc" class="admin-textarea" rows="3" placeholder="Describe the theme setup, props, costumes, lighting, and atmosphere..."></textarea>
+            </div>
+            <div class="admin-grid-2" style="margin-top:8px;">
+              <div class="admin-form-group">
+                <label for="newPkgCtaText">Primary Button Text</label>
+                <input type="text" id="newPkgCtaText" class="admin-input" value="Book This Theme">
+              </div>
+              <div class="admin-form-group">
+                <label for="newPkgCtaStyle">Button Color</label>
+                <select id="newPkgCtaStyle" class="admin-input">
+                  <option value="primary">Warm Sand / Gold</option>
+                  <option value="terracotta">Terracotta</option>
+                </select>
+              </div>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;padding-top:14px;border-top:1px solid rgba(58,46,38,0.12);flex-wrap:wrap;">
+              <label style="display:flex;align-items:center;gap:8px;font-size:0.9rem;cursor:pointer;">
+                <input type="checkbox" id="newPkgPopular">
+                <strong>Highlight as Popular Theme</strong>
+              </label>
+              <button type="button" class="admin-btn terracotta small" id="saveNewPackageBtn">Save Package &amp; Update Live Server</button>
+            </div>
+          </div>
+
           <div id="packagesList"></div>
         </div>
       </section>
@@ -673,70 +1263,10 @@
             <label class="admin-label">Default WhatsApp Enquiry Message</label>
             <textarea class="admin-textarea" id="waDefaultMsg" rows="2" placeholder="Hello decorspot, I'd love to know more about a photography session."></textarea>
           </div>
-        </div>
-
-        <div class="admin-card">
-          <div class="admin-card-title">
-            <span>Instagram & Studio Location</span>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;padding-top:14px;border-top:1px solid rgba(58,46,38,0.12);flex-wrap:wrap;">
+            <span style="font-size:0.82rem;color:var(--color-text-muted);">Applies to all WhatsApp Chat, Enquire &amp; Book buttons across the live website.</span>
+            <button type="button" class="admin-btn terracotta" id="saveWhatsappBtn">Save WhatsApp &amp; Update Live Server</button>
           </div>
-
-          <!-- Live Location Detection Box -->
-          <div style="background: rgba(42, 75, 59, 0.05); border: 1px solid rgba(42, 75, 59, 0.15); border-radius: 12px; padding: 16px; margin-bottom: 20px;">
-            <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
-              <div>
-                <strong style="color: var(--color-primary); font-size: 0.95rem; display: flex; align-items: center; gap: 6px;">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="12" cy="12" r="10"></circle>
-                    <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
-                  </svg>
-                  Live GPS / Device Studio Location
-                </strong>
-                <p id="liveLocNote" style="font-size: 0.85rem; color: var(--color-text-muted); margin-top: 4px; margin-bottom: 0;">
-                  Click to auto-detect current device location (phone/PC) and sync coordinates with Google Maps.
-                </p>
-              </div>
-              <button type="button" class="admin-btn terracotta" id="fetchLiveLocationBtn" style="white-space: nowrap; display: inline-flex; align-items: center; gap: 8px;">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                  <circle cx="12" cy="10" r="3"></circle>
-                </svg>
-                <span>📍 Fetch &amp; Use Live Location</span>
-              </button>
-            </div>
-            <div id="liveLocResultBox" style="display: none; margin-top: 12px; padding: 10px 14px; background: #fff; border-radius: 8px; font-size: 0.86rem; border-left: 3px solid var(--color-terracotta);"></div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label class="admin-label">Instagram Handle</label>
-              <input type="text" class="admin-input" id="instaHandle" placeholder="@decorspot2.0" />
-            </div>
-            <div class="form-group">
-              <label class="admin-label">Instagram Profile URL</label>
-              <input type="url" class="admin-input" id="instaUrl" placeholder="https://www.instagram.com/decorspot2.0" />
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label class="admin-label">Location / City Display</label>
-              <input type="text" class="admin-input" id="locationDisplay" placeholder="Parolil Building, Near HM Training School, Randarkara, Muvattupuzha P.O. – 686673" />
-            </div>
-            <div class="form-group">
-              <label class="admin-label">Google Maps URL</label>
-              <input type="url" class="admin-input" id="mapsUrl" placeholder="https://maps.app.goo.gl/cPeBJjtVVJp8Q8dy6" />
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label class="admin-label">Business Email Address (Google Search &amp; Maps)</label>
-              <input type="email" class="admin-input" id="contactEmail" placeholder="decorspot1@gmail.com" />
-            </div>
-            <div class="form-group">
-              <label class="admin-label">Studio Working Hours</label>
-              <input type="text" class="admin-input" id="workingHours" placeholder="Tue – Sun: 9:00 AM – 6:30 PM (Mondays by appointment)" />
-            </div>
-          </div>
-          <button class="admin-btn" id="saveContactBtn" style="margin-top:12px;">Save Contact &amp; Social Details</button>
         </div>
       </section>
 
@@ -750,45 +1280,57 @@
           <p style="font-size:0.9rem;color:var(--color-text-muted);margin-bottom:20px;">
             Answers to client queries across newborn, maternity, pre-wedding, pre-birthday, props, and turnaround times.
           </p>
+
+          <!-- Dedicated Add New FAQ Input Box (Shows upon clicking '+ Add New FAQ') -->
+          <div id="newFaqCard" style="display:none;background:var(--color-biscuit);border:1.5px solid var(--color-terracotta);padding:18px;border-radius:12px;margin-bottom:24px;box-shadow:0 4px 14px rgba(37,63,53,0.06);">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+              <span style="font-family:var(--font-display);font-size:1.05rem;color:var(--color-primary);font-weight:700;">Add New Question & Answer</span>
+              <span style="font-size:0.75rem;padding:3px 10px;border-radius:20px;background:rgba(196,112,75,0.15);color:var(--color-terracotta);font-weight:600;">Draft</span>
+            </div>
+            <div class="form-group" style="margin-bottom:12px;">
+              <label class="admin-label">Question</label>
+              <input type="text" class="admin-input" id="newFaqQ" placeholder="e.g. How far in advance should we book a session?" />
+            </div>
+            <div class="form-group" style="margin-bottom:16px;">
+              <label class="admin-label">Answer</label>
+              <textarea class="admin-textarea" id="newFaqA" rows="3" placeholder="e.g. We recommend booking 2 to 4 weeks in advance to secure your preferred date and studio setup..."></textarea>
+            </div>
+            <div style="display:flex;gap:10px;justify-content:flex-end;">
+              <button type="button" class="admin-btn secondary small" id="cancelNewFaqBtn">Cancel</button>
+              <button type="button" class="admin-btn terracotta small" id="saveNewFaqBtn">Save & Update Live Server</button>
+            </div>
+          </div>
+
           <div id="faqsList"></div>
         </div>
       </section>
 
-      <!-- TAB 8: BACKUP & SECURITY -->
-      <section class="admin-tab-panel" role="tabpanel" id="tab-backup">
+      <!-- TAB 8: PASSWORD & SECURITY -->
+      <section class="admin-tab-panel" role="tabpanel" id="tab-security">
         <div class="admin-card">
-          <h2 class="admin-card-title">Data Backup & Restore</h2>
-          <p style="font-size:0.9rem;color:var(--color-text-muted);margin-bottom:16px;">
-            Export a full JSON backup of all your photos, services, packages, and studio settings. You can restore this backup anytime on any device.
-          </p>
-          <div style="display:flex;gap:12px;flex-wrap:wrap;">
-            <button class="admin-btn" id="exportDataBtn">Download Full Backup (JSON)</button>
-            <button class="admin-btn secondary" id="importDataBtn">Restore From Backup (JSON)</button>
-            <input type="file" id="importFileInput" accept=".json" style="display:none;" />
+          <div class="admin-card-title">
+            <span>Change Admin Password</span>
           </div>
-        </div>
-
-        <div class="admin-card">
-          <h2 class="admin-card-title">Security & Password</h2>
+          <p style="font-size:0.9rem;color:var(--color-text-muted);margin-bottom:16px;">
+            Enter your current password and choose a new password to update your admin login.
+          </p>
+          <div class="form-group" style="margin-bottom:16px;">
+            <label class="admin-label">Current Password</label>
+            <input type="password" class="admin-input" id="currentPassword" placeholder="Enter current password" autocomplete="current-password" />
+          </div>
           <div class="form-row">
             <div class="form-group">
-              <label class="admin-label">New Admin Password</label>
-              <input type="password" class="admin-input" id="newPassword" placeholder="Enter new password" />
+              <label class="admin-label">New Password (min. 6 chars)</label>
+              <input type="password" class="admin-input" id="newPassword" placeholder="Enter new password" autocomplete="new-password" />
             </div>
             <div class="form-group">
-              <label class="admin-label">Confirm Password</label>
-              <input type="password" class="admin-input" id="confirmPassword" placeholder="Confirm new password" />
+              <label class="admin-label">Confirm New Password</label>
+              <input type="password" class="admin-input" id="confirmPassword" placeholder="Confirm new password" autocomplete="new-password" />
             </div>
           </div>
-          <button class="admin-btn" id="changePasswordBtn">Update Password</button>
-        </div>
-
-        <div class="admin-card" style="border-color:rgba(220, 39, 67, 0.3);">
-          <h2 class="admin-card-title" style="color:#dc2743;">Reset to Factory Defaults</h2>
-          <p style="font-size:0.9rem;color:var(--color-text-muted);margin-bottom:16px;">
-            Reset all studio text, photos, services, and packages back to original DecorSpot 2.0 defaults.
-          </p>
-          <button class="admin-btn danger" id="resetDefaultsBtn">Reset All Data to Defaults</button>
+          <div style="margin-top:8px;">
+            <button type="button" class="admin-btn" id="changePasswordBtn">Update Password</button>
+          </div>
         </div>
       </section>
     </div>
@@ -798,25 +1340,65 @@
   <div class="login-screen" id="loginScreen" role="dialog" aria-modal="true">
     <div class="login-card">
       <img src="logo.jpg" alt="DecorSpot Logo" class="login-logo" />
-      <h2 style="font-family:var(--font-display);color:var(--color-primary);font-size:1.8rem;margin-bottom:6px;">Studio Admin Portal</h2>
-      <p style="font-size:0.88rem;color:var(--color-text-muted);margin-bottom:24px;">Sign in to customize your DecorSpot 2.0 website</p>
+      <h2 id="loginTitle" style="font-family:var(--font-display);color:var(--color-primary);font-size:1.8rem;margin-bottom:6px;">Studio Admin Portal</h2>
+      <p id="loginSubtitle" style="font-size:0.88rem;color:var(--color-text-muted);margin-bottom:16px;">Secure authentication for DecorSpot 2.0 Studio CMS</p>
+      <div id="loginNoticeBanner" style="display:none;background:rgba(198,133,109,0.12);border:1px solid rgba(198,133,109,0.35);color:var(--color-primary);font-size:0.82rem;padding:10px 12px;border-radius:10px;margin-bottom:16px;text-align:left;line-height:1.45;"></div>
 
       <form id="loginForm">
         <div class="form-group" style="text-align:left;margin-bottom:14px;">
-          <label class="admin-label" for="loginEmail">Email Address</label>
-          <input type="email" class="admin-input" id="loginEmail" placeholder="" value="decorspot1@gmail.com" required />
+          <label class="admin-label" for="loginEmail">Admin Email</label>
+          <input type="email" class="admin-input" id="loginEmail" placeholder="Enter your email" required autocomplete="username" />
         </div>
-        <div class="form-group" style="text-align:left;margin-bottom:20px;">
-          <label class="admin-label" for="loginPassword">Password</label>
-          <input type="password" class="admin-input" id="loginPassword" placeholder="" value="Ashiq@123" required />
+        <div class="form-group" style="text-align:left;margin-bottom:18px;">
+          <label class="admin-label" for="loginPassword" style="margin-bottom:6px;">Master Password</label>
+          <input type="password" class="admin-input" id="loginPassword" placeholder="Enter master password" required autocomplete="current-password" />
         </div>
-        <button type="submit" class="admin-btn" style="width:100%;justify-content:center;padding:13px;">Sign In to Dashboard</button>
+        <div class="form-group" id="loginConfirmWrap" style="display:none;text-align:left;margin-bottom:18px;">
+          <label class="admin-label" for="loginConfirmPassword" style="margin-bottom:6px;">Confirm Master Password</label>
+          <input type="password" class="admin-input" id="loginConfirmPassword" placeholder="Re-enter master password (min. 6 chars)" autocomplete="new-password" />
+        </div>
+        <button type="submit" id="loginSubmitBtn" class="admin-btn" style="width:100%;justify-content:center;padding:13px;font-weight:600;">Sign In to Dashboard</button>
       </form>
 
-      
-
-      <div style="margin-top:16px;">
+      <div style="margin-top:20px;padding-top:16px;border-top:1px solid rgba(37,63,53,0.1);display:flex;flex-direction:column;gap:8px;">
         <a href="index.html" style="font-size:0.85rem;color:var(--color-text-muted);text-decoration:underline;">← Return to Public Website</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Live Server Update 2-Step Confirmation Modal -->
+  <div class="security-modal-overlay" id="securityConfirmModal" style="display:none;" role="dialog" aria-modal="true">
+    <div class="security-modal-card">
+      <div class="security-modal-header">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div class="security-modal-icon" id="secModalIcon">⚡</div>
+          <div>
+            <span class="security-modal-badge" id="secModalBadge" style="font-size:0.68rem;background:rgba(37,63,53,0.1);color:var(--color-primary);font-family:var(--font-mono);font-weight:700;text-transform:uppercase;padding:2px 8px;border-radius:999px;">Step 2 Verification</span>
+            <h3 class="security-modal-title" id="secModalTitle" style="margin:2px 0 0;font-size:1.25rem;">Confirm Update to Live Server</h3>
+          </div>
+        </div>
+        <button type="button" class="security-modal-close" id="secModalCloseBtn">&times;</button>
+      </div>
+
+      <div class="security-modal-body">
+        <p class="security-modal-desc" id="secModalDesc" style="font-size:0.95rem;color:var(--color-text-dark);margin:0 0 16px;line-height:1.5;">Are you sure you want to push these changes to the live website server?</p>
+
+        <!-- Summary Box of Changes -->
+        <div class="security-summary-box" id="secModalSummaryBox" style="display:none;">
+          <h4 class="security-summary-title">Summary of Updates:</h4>
+          <div id="secModalSummaryList" class="security-summary-list"></div>
+        </div>
+
+        <!-- Danger Verification Input (used for Factory Reset if needed) -->
+        <div class="security-danger-confirm" id="secModalDangerBox" style="display:none;">
+          <label class="admin-label" style="color:#dc2743;" id="secModalDangerLabel">Type <strong>RESET</strong> to authorize:</label>
+          <input type="text" class="admin-input" id="secModalDangerInput" placeholder="Type RESET here" autocomplete="off" />
+        </div>
+      </div>
+
+      <div class="security-modal-footer">
+        <button type="button" class="admin-btn secondary" id="secModalCancelBtn">Cancel</button>
+        <button type="button" class="admin-btn" id="secModalConfirmBtn">Update Live Server</button>
       </div>
     </div>
   </div>
@@ -825,6 +1407,6 @@
   <div class="toast" id="toast" role="alert" aria-live="polite"></div>
 
   <!-- Scripts -->
-  <script src="admin.js?v=2.2"></script>
+  <script src="admin.js?v=4.11"></script>
 </body>
 </html>
