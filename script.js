@@ -303,7 +303,16 @@ const DEFAULT_DATA = {
 
 let currentPackageFilter = 'all';
 
-const SCHEMA_VERSION = '4.4';
+const SCHEMA_VERSION = '4.5';
+
+function isLegacySevenFaqs(faqs) {
+  return Array.isArray(faqs) && faqs.length === 7 && faqs.some(f =>
+    f && f.q && (
+      f.q.includes('What types of photoshoots does DecorSpot 2.0 specialize in') ||
+      f.q.includes('Do you undertake commercial and product shoots')
+    )
+  );
+}
 
 function loadConfigFromStorage() {
   try {
@@ -312,8 +321,9 @@ function loadConfigFromStorage() {
     if (stored) {
       let parsed = JSON.parse(stored);
 
-      // Preserve existing user customizations
-      const userFaqs = (parsed.faqs && Array.isArray(parsed.faqs) && parsed.faqs.length > 0) ? parsed.faqs : DEFAULT_DATA.faqs;
+      // Preserve existing user customizations while replacing stale 7-question legacy defaults
+      const hasValidCustomFaqs = parsed.faqs && Array.isArray(parsed.faqs) && parsed.faqs.length > 0 && !isLegacySevenFaqs(parsed.faqs);
+      const userFaqs = hasValidCustomFaqs ? parsed.faqs : DEFAULT_DATA.faqs;
       const userPhotos = (parsed.photos && Array.isArray(parsed.photos) && parsed.photos.length > 0) ? parsed.photos : DEFAULT_DATA.photos;
       const hasCleanThemePackages = parsed.packages && Array.isArray(parsed.packages) && parsed.packages.some(p => p.price && p.image && (p.image.startsWith('pkg_') || p.image.startsWith('data:')));
       const userPackages = (parsed.packages && Array.isArray(parsed.packages) && parsed.packages.length > 0 && (hasCleanThemePackages || version === SCHEMA_VERSION)) ? parsed.packages : DEFAULT_DATA.packages;

@@ -742,42 +742,50 @@ button, input, select, textarea {
   background: #fbf7f2;
   border-top: 1px solid rgba(37, 63, 53, 0.08);
   border-bottom: 1px solid rgba(37, 63, 53, 0.08);
-  padding: 22px 0;
+  padding: 20px 0;
+  overflow-x: hidden;
 }
 
 .social-strip-inner {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 18px;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   .social-strip-inner {
     flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
   }
 }
 
 .social-strip-left {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px 16px;
   flex-wrap: wrap;
   justify-content: center;
+  max-width: 100%;
 }
 
 .insta-tag-pill {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   background: #fff;
   border: 1.5px solid rgba(220, 39, 67, 0.28);
   border-radius: 9999px;
-  padding: 8px 18px;
+  padding: 8px 16px;
   box-shadow: 0 4px 14px rgba(220, 39, 67, 0.08);
   transition: all 0.25s ease;
   cursor: pointer;
+  max-width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 .insta-tag-pill:hover {
@@ -795,6 +803,7 @@ button, input, select, textarea {
   border-radius: 50%;
   background: var(--color-insta-gradient);
   color: #fff;
+  flex-shrink: 0;
 }
 
 .insta-handle-text {
@@ -818,16 +827,33 @@ button, input, select, textarea {
 
 .social-strip-stats {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 24px;
+  justify-content: center;
+  gap: 10px 16px;
+  width: 100%;
+  max-width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .social-strip-stats {
+    width: auto;
+    justify-content: flex-end;
+    gap: 12px 22px;
+  }
 }
 
 .social-stat-item {
-  display: flex;
+  display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  font-size: 0.85rem;
+  font-size: 0.82rem;
+  line-height: 1.35;
   color: var(--color-text-muted);
+  max-width: 100%;
+  text-align: left;
+  word-break: break-word;
 }
 
 .stat-dot {
@@ -835,6 +861,7 @@ button, input, select, textarea {
   height: 7px;
   border-radius: 50%;
   background-color: var(--color-terracotta);
+  flex-shrink: 0;
 }
 
 /* ==========================================================================
@@ -988,8 +1015,10 @@ button, input, select, textarea {
 @media (min-width: 768px) {
   .safety-highlight-banner {
     flex-direction: row;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
+    gap: 16px 24px;
   }
 }
 
@@ -1006,6 +1035,7 @@ button, input, select, textarea {
   width: 22px;
   height: 22px;
   color: var(--color-terracotta);
+  flex-shrink: 0;
 }
 
 /* ==========================================================================
