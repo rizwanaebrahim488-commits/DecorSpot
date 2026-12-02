@@ -129,6 +129,7 @@ function setSessionCookie(res, req, token, maxAgeSeconds) {
 
 async function readJsonBody(req, maxBytes = 1024 * 1024) {
   if (req.body !== undefined) {
+    if (Buffer.isBuffer(req.body)) return JSON.parse(req.body.toString('utf8') || '{}');
     if (typeof req.body === 'object' && req.body !== null) return req.body;
     if (typeof req.body === 'string') return JSON.parse(req.body || '{}');
   }

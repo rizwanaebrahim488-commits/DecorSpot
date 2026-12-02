@@ -1882,10 +1882,14 @@ async function initAdmin() {
           showAdmin();
           syncFromServerIfAvailable();
           showToast('Welcome to DecorSpot Studio Admin', 'success');
-        } else if (data.needsEnvSetup) {
-          showToast('Set ADMIN_EMAIL & ADMIN_PASSWORD in Vercel Environment Variables and redeploy.', 'error');
-        } else {
+        } else if (data.needsEnvSetup || res.status === 503) {
+          showToast(data.error || 'Set ADMIN_EMAIL & ADMIN_PASSWORD in Vercel Environment Variables and redeploy.', 'error');
+        } else if (res.status === 404 || res.status === 405) {
+          showToast('Login API (/api/auth/login) is not active on this server. Open your live Vercel URL (or run node server.js).', 'error');
+        } else if (res.status === 401) {
           showToast(data.error || 'Invalid email or password.', 'error');
+        } else {
+          showToast(data.error || `Login failed (HTTP ${res.status}).`, 'error');
         }
       } catch (err) {
         showToast('Unable to reach login service. Open via your Vercel deployment URL.', 'error');
